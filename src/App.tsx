@@ -1,4 +1,5 @@
 import { HashRouter, Route, Routes } from 'react-router-dom'
+import { SpeedInsights } from '@vercel/speed-insights/react'
 import { Layout } from './components/Layout'
 import { HomePage } from './pages/HomePage'
 import { ExecutiveDetailPage } from './pages/ExecutiveDetailPage'
@@ -14,6 +15,7 @@ export function App() {
           <Route path="/compare" element={<ComparePage />} />
         </Routes>
       </Layout>
+      <SpeedInsights />
     </HashRouter>
   )
 }
