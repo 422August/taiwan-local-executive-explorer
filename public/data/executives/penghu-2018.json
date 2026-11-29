@@ -1,0 +1,448 @@
+{
+  "slug": "penghu-2018",
+  "citySlug": "penghu",
+  "cityName": "澎湖縣",
+  "cityType": "縣市",
+  "prvCode": "10",
+  "cityCode": "016",
+  "name": "賴峰偉",
+  "title": "澎湖縣縣長",
+  "partyName": "中國國民黨",
+  "partyColor": "#6B6BE4",
+  "termStart": "2018-12-25",
+  "termEnd": "2022-12-25",
+  "termNote": null,
+  "latestElectionYear": 2018,
+  "latestVotes": 17081,
+  "latestVotePercent": 33.33,
+  "latestTurnoutPercent": 58.51,
+  "electionYears": [
+    2022,
+    2018,
+    2001,
+    1997
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E8%B3%B4%E5%B3%B0%E5%81%89%E5%BE%AE%E7%AC%91%E7%85%A7.png?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:%E8%B3%B4%E5%B3%B0%E5%81%89%E5%BE%AE%E7%AC%91%E7%85%A7.png",
+  "birthYear": "1953",
+  "education": "博士",
+  "policyCount": 0,
+  "careerCount": 4,
+  "governanceLinkCount": 0,
+  "officialDocCount": 0,
+  "wikidataId": "Q8279791",
+  "socialLinks": [
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/laifengwei",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q8279791"
+    },
+    {
+      "platform": "instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/drlaifengwei/",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q8279791"
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/channel/UC1uhwzr07YPyh9sLysQcMGg",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q8279791"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "63615098f5afa8ec53159c4a86fc01d3",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "111年縣市長選舉",
+      "electionYear": 2022,
+      "voteDate": "2022-11-26",
+      "office": "澎湖縣縣長",
+      "constituency": "澎湖縣",
+      "isElected": false,
+      "votes": 17081,
+      "votePercent": 33.33,
+      "turnoutPercent": 58.51,
+      "validVotes": 51242,
+      "invalidVotes": 1628,
+      "totalVotesCast": 52870,
+      "electorate": 90360,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 144857,
+          "name": "陳光復",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 18777,
+          "votePercent": 36.64,
+          "isElected": true,
+          "birthYear": "1955",
+          "education": "高中(職)"
+        },
+        {
+          "candNo": 2,
+          "candId": 144858,
+          "name": "賴峰偉",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 17081,
+          "votePercent": 33.33,
+          "isElected": false,
+          "birthYear": "1953",
+          "education": "博士"
+        },
+        {
+          "candNo": 3,
+          "candId": 144859,
+          "name": "葉竹林",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 15384,
+          "votePercent": 30.02,
+          "isElected": false,
+          "birthYear": "1962",
+          "education": "碩士"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/111%E5%B9%B4/01%E7%B4%99%E6%9C%AC%E5%85%AC%E5%A0%B1/%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/2022-penghu-platform.jpg",
+      "bulletinLabel": "中選會 111 年澎湖縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年縣市長選舉（澎湖縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "f75e94cad2958f8764f9d090e72b5567",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "107年縣市長選舉",
+      "electionYear": 2018,
+      "voteDate": "2018-11-24",
+      "office": "澎湖縣縣長",
+      "constituency": "澎湖縣",
+      "isElected": true,
+      "votes": 20570,
+      "votePercent": 38.87,
+      "turnoutPercent": 62.88,
+      "validVotes": 52915,
+      "invalidVotes": 1541,
+      "totalVotesCast": 54456,
+      "electorate": 86603,
+      "candidates": [
+        {
+          "candNo": 5,
+          "candId": 258,
+          "name": "賴峰偉",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 20570,
+          "votePercent": 38.87,
+          "isElected": true,
+          "birthYear": "1953",
+          "education": "博士"
+        },
+        {
+          "candNo": 6,
+          "candId": 259,
+          "name": "陳光復",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 17347,
+          "votePercent": 32.78,
+          "isElected": false,
+          "birthYear": "1955",
+          "education": "高中(職)"
+        },
+        {
+          "candNo": 3,
+          "candId": 256,
+          "name": "陳大松",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 5822,
+          "votePercent": 11.0,
+          "isElected": false,
+          "birthYear": "1958",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 255,
+          "name": "鄭清發",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 4330,
+          "votePercent": 8.18,
+          "isElected": false,
+          "birthYear": "1958",
+          "education": "大學"
+        },
+        {
+          "candNo": 4,
+          "candId": 257,
+          "name": "吳政隆",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 2999,
+          "votePercent": 5.66,
+          "isElected": false,
+          "birthYear": "1966",
+          "education": "博士"
+        },
+        {
+          "candNo": 1,
+          "candId": 254,
+          "name": "翁珍聖",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1379,
+          "votePercent": 2.6,
+          "isElected": false,
+          "birthYear": "1970",
+          "education": "碩士"
+        },
+        {
+          "candNo": 7,
+          "candId": 260,
+          "name": "呂華苑",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 468,
+          "votePercent": 0.88,
+          "isElected": false,
+          "birthYear": "1959",
+          "education": "碩士"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/107%E5%B9%B4/17%E6%BE%8E%E6%B9%96%E7%B8%A3/%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%B8%A3%E9%95%B7%E5%85%AC%E5%A0%B1.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 107 年澎湖縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年縣市長選舉（澎湖縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/f75e94cad2958f8764f9d090e72b5567/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "333346bf02c9949349a6735cebaddf4f",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "90年縣市長選舉",
+      "electionYear": 2001,
+      "voteDate": "2001-12-01",
+      "office": "澎湖縣縣長",
+      "constituency": "澎湖縣",
+      "isElected": true,
+      "votes": 22094,
+      "votePercent": 55.32,
+      "turnoutPercent": 60.53,
+      "validVotes": 39935,
+      "invalidVotes": 770,
+      "totalVotesCast": 40705,
+      "electorate": 67252,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 193516,
+          "name": "賴峰偉",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 22094,
+          "votePercent": 55.32,
+          "isElected": true,
+          "birthYear": "1953",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 193517,
+          "name": "陳光復",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 14477,
+          "votePercent": 36.25,
+          "isElected": false,
+          "birthYear": "1955",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 193518,
+          "name": "許麗音",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 3364,
+          "votePercent": 8.42,
+          "isElected": false,
+          "birthYear": "1948",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 90年縣市長選舉（澎湖縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/333346bf02c9949349a6735cebaddf4f/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "8a062c6eb5089dceb912a02713b136d8",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "86年縣市長選舉",
+      "electionYear": 1997,
+      "voteDate": "1997-11-29",
+      "office": "澎湖縣縣長",
+      "constituency": "澎湖縣",
+      "isElected": true,
+      "votes": 20946,
+      "votePercent": 57.53,
+      "turnoutPercent": 58.29,
+      "validVotes": 36407,
+      "invalidVotes": 677,
+      "totalVotesCast": 37084,
+      "electorate": 63619,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 193428,
+          "name": "賴峰偉",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 20946,
+          "votePercent": 57.53,
+          "isElected": true,
+          "birthYear": "1953",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 193429,
+          "name": "許丕龍",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 15461,
+          "votePercent": 42.47,
+          "isElected": false,
+          "birthYear": "1939",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 86年縣市長選舉（澎湖縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/8a062c6eb5089dceb912a02713b136d8/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "澎湖縣縣長",
+      "organization": "澎湖縣政府",
+      "periodText": "2018-12-25 ～ 2022-12-25（法定任期）",
+      "startDate": "2018-12-25",
+      "endDate": "2022-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年縣市長選舉（澎湖縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/f75e94cad2958f8764f9d090e72b5567/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "澎湖縣縣長",
+      "organization": "澎湖縣政府",
+      "periodText": "2001-12-25 ～ 2005-12-25（法定任期）",
+      "startDate": "2001-12-25",
+      "endDate": "2005-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 90年縣市長選舉（澎湖縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/333346bf02c9949349a6735cebaddf4f/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "澎湖縣縣長",
+      "organization": "澎湖縣政府",
+      "periodText": "1997-12-25 ～ 2001-12-25（法定任期）",
+      "startDate": "1997-12-25",
+      "endDate": "2001-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 86年縣市長選舉（澎湖縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/8a062c6eb5089dceb912a02713b136d8/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "澎湖縣縣長",
+      "organization": "澎湖縣政府",
+      "periodText": "1997-01-01 ～ 2005-01-01",
+      "startDate": "1997-01-01",
+      "endDate": "2005-01-01",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8279791) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8279791",
+        "tier": "third_party"
+      }
+    }
+  ],
+  "officialDocuments": [],
+  "sources": [
+    {
+      "label": "中央選舉委員會選舉資料庫 — 111年縣市長選舉（澎湖縣）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 111 年澎湖縣縣長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/111%E5%B9%B4/01%E7%B4%99%E6%9C%AC%E5%85%AC%E5%A0%B1/%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "Wikidata (Q8279791) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q8279791",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

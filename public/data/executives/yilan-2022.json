@@ -1,0 +1,963 @@
+{
+  "slug": "yilan-2022",
+  "citySlug": "yilan",
+  "cityName": "宜蘭縣",
+  "cityType": "縣市",
+  "prvCode": "10",
+  "cityCode": "002",
+  "name": "林姿妙",
+  "title": "宜蘭縣縣長",
+  "partyName": "中國國民黨",
+  "partyColor": "#6B6BE4",
+  "termStart": "2022-12-25",
+  "termEnd": "2026-12-25",
+  "termNote": "2024年12月31日起依法停職，由副縣長林茂盛代理縣長職務。",
+  "latestElectionYear": 2022,
+  "latestVotes": 119421,
+  "latestVotePercent": 50.76,
+  "latestTurnoutPercent": 64.28,
+  "electionYears": [
+    2022,
+    2018,
+    2014,
+    2009,
+    2005,
+    2002,
+    1998
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%9E%97%E7%BE%85%E6%9D%B1%E9%8E%AE%E9%8E%AE%E9%95%B7%E5%A7%BF%E5%A6%99%20%28%E7%AC%AC%E5%8D%81%E4%B8%83%E5%B1%86%29%20%28cropped%29.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:%E6%9E%97%E7%BE%85%E6%9D%B1%E9%8E%AE%E9%8E%AE%E9%95%B7%E5%A7%BF%E5%A6%99%20%28%E7%AC%AC%E5%8D%81%E4%B8%83%E5%B1%86%29%20%28cropped%29.jpg",
+  "birthYear": "1952",
+  "education": "專科",
+  "policyCount": 0,
+  "careerCount": 11,
+  "governanceLinkCount": 0,
+  "officialDocCount": 0,
+  "wikidataId": "Q11105918",
+  "socialLinks": [
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/LinZiMiaopage",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11105918"
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/channel/UCm36jmPIKyhVEY0qr8hXLdg",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11105918"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "63615098f5afa8ec53159c4a86fc01d3",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "111年縣市長選舉",
+      "electionYear": 2022,
+      "voteDate": "2022-11-26",
+      "office": "宜蘭縣縣長",
+      "constituency": "宜蘭縣",
+      "isElected": true,
+      "votes": 119421,
+      "votePercent": 50.76,
+      "turnoutPercent": 64.28,
+      "validVotes": 235281,
+      "invalidVotes": 5635,
+      "totalVotesCast": 240916,
+      "electorate": 374779,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 144821,
+          "name": "林姿妙",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 119421,
+          "votePercent": 50.76,
+          "isElected": true,
+          "birthYear": "1952",
+          "education": "專科"
+        },
+        {
+          "candNo": 5,
+          "candId": 144825,
+          "name": "江@2F97F@淵",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 96779,
+          "votePercent": 41.13,
+          "isElected": false,
+          "birthYear": "1969",
+          "education": "碩士"
+        },
+        {
+          "candNo": 6,
+          "candId": 144826,
+          "name": "陳琬惠",
+          "partyName": "台灣民眾黨",
+          "partyCode": 350,
+          "partyColor": "#80CED4",
+          "votes": 16412,
+          "votePercent": 6.98,
+          "isElected": false,
+          "birthYear": "1974",
+          "education": "碩士"
+        },
+        {
+          "candNo": 3,
+          "candId": 144823,
+          "name": "許鋐哲",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1036,
+          "votePercent": 0.44,
+          "isElected": false,
+          "birthYear": "1949",
+          "education": "高中(職)"
+        },
+        {
+          "candNo": 2,
+          "candId": 144822,
+          "name": "朱振東",
+          "partyName": "天一黨",
+          "partyCode": 343,
+          "partyColor": "#6B7280",
+          "votes": 919,
+          "votePercent": 0.39,
+          "isElected": false,
+          "birthYear": "1953",
+          "education": "大學"
+        },
+        {
+          "candNo": 4,
+          "candId": 144824,
+          "name": "陳秋境",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 714,
+          "votePercent": 0.3,
+          "isElected": false,
+          "birthYear": "1963",
+          "education": "專科"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/111%E5%B9%B4/01%E7%B4%99%E6%9C%AC%E5%85%AC%E5%A0%B1/%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/2022-yilan-platform.jpg",
+      "bulletinLabel": "中選會 111 年宜蘭縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年縣市長選舉（宜蘭縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "f75e94cad2958f8764f9d090e72b5567",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "107年縣市長選舉",
+      "electionYear": 2018,
+      "voteDate": "2018-11-24",
+      "office": "宜蘭縣縣長",
+      "constituency": "宜蘭縣",
+      "isElected": true,
+      "votes": 123767,
+      "votePercent": 49.48,
+      "turnoutPercent": 69.09,
+      "validVotes": 250121,
+      "invalidVotes": 7927,
+      "totalVotesCast": 258048,
+      "electorate": 373510,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 242,
+          "name": "林姿妙",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 123767,
+          "votePercent": 49.48,
+          "isElected": true,
+          "birthYear": "1952",
+          "education": "專科"
+        },
+        {
+          "candNo": 3,
+          "candId": 243,
+          "name": "陳歐珀",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 95609,
+          "votePercent": 38.22,
+          "isElected": false,
+          "birthYear": "1962",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 241,
+          "name": "林信華",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 27399,
+          "votePercent": 10.95,
+          "isElected": false,
+          "birthYear": "1967",
+          "education": "博士"
+        },
+        {
+          "candNo": 4,
+          "candId": 244,
+          "name": "林錦坤",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1922,
+          "votePercent": 0.76,
+          "isElected": false,
+          "birthYear": "1964",
+          "education": "高中(職)"
+        },
+        {
+          "candNo": 5,
+          "candId": 245,
+          "name": "陳秋境",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1424,
+          "votePercent": 0.56,
+          "isElected": false,
+          "birthYear": "1963",
+          "education": "專科"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/107%E5%B9%B4/14%E5%AE%9C%E8%98%AD%E7%B8%A3/01%E7%B8%A3%E9%95%B7%E5%85%AC%E5%A0%B1.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 107 年宜蘭縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年縣市長選舉（宜蘭縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/f75e94cad2958f8764f9d090e72b5567/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "86cecbfc1f34decd0f283331496c1a75",
+      "typeId": "ELC",
+      "subjectId": "D2",
+      "legislatorTypeId": "00",
+      "electionName": "103年鄉鎮市長選舉",
+      "electionYear": 2014,
+      "voteDate": "2014-11-29",
+      "office": "鄉鎮市長",
+      "constituency": "宜蘭縣羅東鎮",
+      "isElected": true,
+      "votes": 19745,
+      "votePercent": 57.01,
+      "turnoutPercent": 64.95,
+      "validVotes": 34633,
+      "invalidVotes": 527,
+      "totalVotesCast": 35160,
+      "electorate": 54133,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 960,
+          "name": "林姿妙",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 19745,
+          "votePercent": 57.01,
+          "isElected": true,
+          "birthYear": "1952",
+          "education": "專科"
+        },
+        {
+          "candNo": 2,
+          "candId": 961,
+          "name": "林世奇",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 14888,
+          "votePercent": 42.98,
+          "isElected": false,
+          "birthYear": "1968",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年鄉鎮市長選舉（宜蘭縣羅東鎮）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/86cecbfc1f34decd0f283331496c1a75/D/10_002_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "7c61e665a3315cc23d1c4b7896e6b0fb",
+      "typeId": "ELC",
+      "subjectId": "D2",
+      "legislatorTypeId": "00",
+      "electionName": "98年鄉鎮市長選舉",
+      "electionYear": 2009,
+      "voteDate": "2009-12-05",
+      "office": "鄉鎮市長",
+      "constituency": "宜蘭縣羅東鎮",
+      "isElected": true,
+      "votes": 20167,
+      "votePercent": 56.49,
+      "turnoutPercent": 69.57,
+      "validVotes": 35698,
+      "invalidVotes": 823,
+      "totalVotesCast": 36521,
+      "electorate": 52493,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 196717,
+          "name": "林姿妙",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 20167,
+          "votePercent": 56.49,
+          "isElected": true,
+          "birthYear": "1952",
+          "education": "高中(職)"
+        },
+        {
+          "candNo": 2,
+          "candId": 196718,
+          "name": "陳淑暖",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 15531,
+          "votePercent": 43.5,
+          "isElected": false,
+          "birthYear": "1954",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 98年鄉鎮市長選舉（宜蘭縣羅東鎮）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/7c61e665a3315cc23d1c4b7896e6b0fb/D/10_002_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "b7242ac7d8f160998b8e2d07293c9785",
+      "typeId": "ELC",
+      "subjectId": "T2",
+      "legislatorTypeId": "T1",
+      "electionName": "94年縣市議員選舉 - 區域",
+      "electionYear": 2005,
+      "voteDate": "2005-12-03",
+      "office": "縣市議員",
+      "constituency": "宜蘭縣第06選舉區",
+      "isElected": true,
+      "votes": 6633,
+      "votePercent": 19.7,
+      "turnoutPercent": 67.91,
+      "validVotes": 33664,
+      "invalidVotes": 689,
+      "totalVotesCast": 34353,
+      "electorate": 50585,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 191725,
+          "name": "林姿妙",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 6633,
+          "votePercent": 19.7,
+          "isElected": true,
+          "birthYear": "1952",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 191729,
+          "name": "吳秋齡",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 5698,
+          "votePercent": 16.93,
+          "isElected": true,
+          "birthYear": "1957",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 191727,
+          "name": "劉添梧",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 5527,
+          "votePercent": 16.42,
+          "isElected": true,
+          "birthYear": "1948",
+          "education": null
+        },
+        {
+          "candNo": 8,
+          "candId": 191732,
+          "name": "謝志得",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 5447,
+          "votePercent": 16.18,
+          "isElected": true,
+          "birthYear": "1968",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 191726,
+          "name": "陳鴻禧",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 4002,
+          "votePercent": 11.89,
+          "isElected": true,
+          "birthYear": "1959",
+          "education": null
+        },
+        {
+          "candNo": 7,
+          "candId": 191731,
+          "name": "林傳泉",
+          "partyName": "親民黨",
+          "partyCode": 90,
+          "partyColor": "#F68D55",
+          "votes": 2850,
+          "votePercent": 8.47,
+          "isElected": false,
+          "birthYear": "1953",
+          "education": null
+        },
+        {
+          "candNo": 6,
+          "candId": 191730,
+          "name": "李錫参",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 2295,
+          "votePercent": 6.82,
+          "isElected": false,
+          "birthYear": "1953",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 191728,
+          "name": "游德全",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 1212,
+          "votePercent": 3.6,
+          "isElected": false,
+          "birthYear": "1940",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 94年縣市議員選舉 - 區域（宜蘭縣第06選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/b7242ac7d8f160998b8e2d07293c9785/A/10_002_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "8178fcf3d7aabd51203614f208b75031",
+      "typeId": "ELC",
+      "subjectId": "T2",
+      "legislatorTypeId": "T1",
+      "electionName": "91年縣市議員選舉 - 區域",
+      "electionYear": 2002,
+      "voteDate": "2002-01-26",
+      "office": "縣市議員",
+      "constituency": "宜蘭縣第06選舉區",
+      "isElected": true,
+      "votes": 4737,
+      "votePercent": 18.07,
+      "turnoutPercent": 55.46,
+      "validVotes": 26217,
+      "invalidVotes": 221,
+      "totalVotesCast": 26438,
+      "electorate": 47672,
+      "candidates": [
+        {
+          "candNo": 3,
+          "candId": 25770,
+          "name": "林姿妙",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 4737,
+          "votePercent": 18.07,
+          "isElected": true,
+          "birthYear": "1952",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 25772,
+          "name": "謝志得",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 4614,
+          "votePercent": 17.6,
+          "isElected": true,
+          "birthYear": "1968",
+          "education": null
+        },
+        {
+          "candNo": 6,
+          "candId": 25773,
+          "name": "魏炎輝",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 4367,
+          "votePercent": 16.66,
+          "isElected": true,
+          "birthYear": "1958",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 25769,
+          "name": "劉添梧",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 3869,
+          "votePercent": 14.76,
+          "isElected": true,
+          "birthYear": "1948",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 25768,
+          "name": "林傳泉",
+          "partyName": "親民黨",
+          "partyCode": 90,
+          "partyColor": "#F68D55",
+          "votes": 2920,
+          "votePercent": 11.14,
+          "isElected": true,
+          "birthYear": "1953",
+          "education": null
+        },
+        {
+          "candNo": 8,
+          "candId": 25775,
+          "name": "賴陳淑英",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 2639,
+          "votePercent": 10.07,
+          "isElected": false,
+          "birthYear": "1951",
+          "education": null
+        },
+        {
+          "candNo": 9,
+          "candId": 25776,
+          "name": "林萬來",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1873,
+          "votePercent": 7.14,
+          "isElected": false,
+          "birthYear": "1956",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 25771,
+          "name": "許文川",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 797,
+          "votePercent": 3.04,
+          "isElected": false,
+          "birthYear": "1960",
+          "education": null
+        },
+        {
+          "candNo": 7,
+          "candId": 25774,
+          "name": "李易旻",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 401,
+          "votePercent": 1.53,
+          "isElected": false,
+          "birthYear": "1964",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 91年縣市議員選舉 - 區域（宜蘭縣第06選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/A/01_002_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "3912e98c630d7b5d4fcaec36aac02178",
+      "typeId": "ELC",
+      "subjectId": "T2",
+      "legislatorTypeId": "T1",
+      "electionName": "87年縣市議員選舉 - 區域",
+      "electionYear": 1998,
+      "voteDate": "1998-01-24",
+      "office": "縣市議員",
+      "constituency": "宜蘭縣第06選舉區",
+      "isElected": true,
+      "votes": 3617,
+      "votePercent": 14.39,
+      "turnoutPercent": 57.13,
+      "validVotes": 25137,
+      "invalidVotes": 306,
+      "totalVotesCast": 25443,
+      "electorate": 44533,
+      "candidates": [
+        {
+          "candNo": 4,
+          "candId": 207531,
+          "name": "魏炎輝",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 3930,
+          "votePercent": 15.63,
+          "isElected": true,
+          "birthYear": "1958",
+          "education": null
+        },
+        {
+          "candNo": 8,
+          "candId": 207535,
+          "name": "劉添梧",
+          "partyName": "民主進步黨",
+          "partyCode": 2,
+          "partyColor": "#CDCDCD",
+          "votes": 3772,
+          "votePercent": 15.01,
+          "isElected": true,
+          "birthYear": "1948",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 207528,
+          "name": "林姿妙",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 3617,
+          "votePercent": 14.39,
+          "isElected": true,
+          "birthYear": "1952",
+          "education": null
+        },
+        {
+          "candNo": 6,
+          "candId": 207533,
+          "name": "林傳泉",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 3309,
+          "votePercent": 13.16,
+          "isElected": true,
+          "birthYear": "1953",
+          "education": null
+        },
+        {
+          "candNo": 9,
+          "candId": 207536,
+          "name": "賴翰霆",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 3159,
+          "votePercent": 12.57,
+          "isElected": true,
+          "birthYear": "1950",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 207529,
+          "name": "謝志得",
+          "partyName": "民主進步黨",
+          "partyCode": 2,
+          "partyColor": "#CDCDCD",
+          "votes": 2978,
+          "votePercent": 11.85,
+          "isElected": false,
+          "birthYear": "1968",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 207532,
+          "name": "謝榮洲",
+          "partyName": "民主進步黨",
+          "partyCode": 2,
+          "partyColor": "#CDCDCD",
+          "votes": 2803,
+          "votePercent": 11.15,
+          "isElected": false,
+          "birthYear": "1955",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 207530,
+          "name": "張哲瑋",
+          "partyName": "民主進步黨",
+          "partyCode": 2,
+          "partyColor": "#CDCDCD",
+          "votes": 1062,
+          "votePercent": 4.22,
+          "isElected": false,
+          "birthYear": "1961",
+          "education": null
+        },
+        {
+          "candNo": 7,
+          "candId": 207534,
+          "name": "黃呈浦",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 99,
+          "partyColor": "#9D9D9D",
+          "votes": 507,
+          "votePercent": 2.02,
+          "isElected": false,
+          "birthYear": "1932",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 87年縣市議員選舉 - 區域（宜蘭縣第06選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/3912e98c630d7b5d4fcaec36aac02178/A/10_002_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "宜蘭縣縣長",
+      "organization": "宜蘭縣政府",
+      "periodText": "2022-12-25 ～ 2026-12-25（法定任期）",
+      "startDate": "2022-12-25",
+      "endDate": "2026-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年縣市長選舉（宜蘭縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "宜蘭縣縣長",
+      "organization": "宜蘭縣政府",
+      "periodText": "2018-12-25 ～ 2022-12-25（法定任期）",
+      "startDate": "2018-12-25",
+      "endDate": "2022-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年縣市長選舉（宜蘭縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/f75e94cad2958f8764f9d090e72b5567/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "鄉鎮市長",
+      "organization": "宜蘭縣羅東鎮",
+      "periodText": "2014年當選（詳見選舉紀錄）",
+      "startDate": "2014-11-29",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年鄉鎮市長選舉（宜蘭縣羅東鎮）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/86cecbfc1f34decd0f283331496c1a75/D/10_002_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "市長",
+      "organization": "市镇",
+      "periodText": "2010-03-01 ～ 2018-12-24",
+      "startDate": "2010-03-01",
+      "endDate": "2018-12-24",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q11105918) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q11105918",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "鄉鎮市長",
+      "organization": "宜蘭縣羅東鎮",
+      "periodText": "2009年當選（詳見選舉紀錄）",
+      "startDate": "2009-12-05",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 98年鄉鎮市長選舉（宜蘭縣羅東鎮）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/7c61e665a3315cc23d1c4b7896e6b0fb/D/10_002_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "宜蘭縣議員",
+      "organization": "宜蘭縣議會",
+      "periodText": "2006-03-01 ～ 2010-02-28",
+      "startDate": "2006-03-01",
+      "endDate": "2010-02-28",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q11105918) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q11105918",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "縣市議員",
+      "organization": "宜蘭縣第06選舉區",
+      "periodText": "2005年當選（詳見選舉紀錄）",
+      "startDate": "2005-12-03",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 94年縣市議員選舉 - 區域（宜蘭縣第06選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/b7242ac7d8f160998b8e2d07293c9785/A/10_002_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "宜蘭縣議員",
+      "organization": "宜蘭縣",
+      "periodText": "2002-03-01 ～ 2006-02-28",
+      "startDate": "2002-03-01",
+      "endDate": "2006-02-28",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q11105918) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q11105918",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "縣市議員",
+      "organization": "宜蘭縣第06選舉區",
+      "periodText": "2002年當選（詳見選舉紀錄）",
+      "startDate": "2002-01-26",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 91年縣市議員選舉 - 區域（宜蘭縣第06選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/A/01_002_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "宜蘭縣議員",
+      "organization": "宜蘭縣",
+      "periodText": "1998-03-01 ～ 2002-02-28",
+      "startDate": "1998-03-01",
+      "endDate": "2002-02-28",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q11105918) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q11105918",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "縣市議員",
+      "organization": "宜蘭縣第06選舉區",
+      "periodText": "1998年當選（詳見選舉紀錄）",
+      "startDate": "1998-01-24",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 87年縣市議員選舉 - 區域（宜蘭縣第06選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/3912e98c630d7b5d4fcaec36aac02178/A/10_002_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "officialDocuments": [],
+  "sources": [
+    {
+      "label": "中央選舉委員會選舉資料庫 — 111年縣市長選舉（宜蘭縣）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 111 年宜蘭縣縣長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/111%E5%B9%B4/01%E7%B4%99%E6%9C%AC%E5%85%AC%E5%A0%B1/%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "Wikidata (Q11105918) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q11105918",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

@@ -1,0 +1,1088 @@
+{
+  "slug": "changhua-2022",
+  "citySlug": "changhua",
+  "cityName": "彰化縣",
+  "cityType": "縣市",
+  "prvCode": "10",
+  "cityCode": "007",
+  "name": "王惠美",
+  "title": "彰化縣縣長",
+  "partyName": "中國國民黨",
+  "partyColor": "#6B6BE4",
+  "termStart": "2022-12-25",
+  "termEnd": "2026-12-25",
+  "termNote": null,
+  "latestElectionYear": 2022,
+  "latestVotes": 369133,
+  "latestVotePercent": 56.75,
+  "latestTurnoutPercent": 64.9,
+  "electionYears": [
+    2022,
+    2018,
+    2016,
+    2012,
+    2009,
+    2005,
+    2002,
+    1998
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E7%8E%8B%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1%E6%83%A0%E7%BE%8E%20%28%E7%AC%AC%E4%B9%9D%E5%B1%86%29.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:%E7%8E%8B%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1%E6%83%A0%E7%BE%8E%20%28%E7%AC%AC%E4%B9%9D%E5%B1%86%29.jpg",
+  "birthYear": "1968",
+  "education": "碩士",
+  "policyCount": 0,
+  "careerCount": 13,
+  "governanceLinkCount": 0,
+  "officialDocCount": 5,
+  "wikidataId": "Q8279684",
+  "socialLinks": [
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/wang.huimei",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q8279684"
+    },
+    {
+      "platform": "instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/wanghuimei1122/",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q8279684"
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/channel/UCm9I09nmFdG74aSVsg2k7Wg",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q8279684"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "63615098f5afa8ec53159c4a86fc01d3",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "111年縣市長選舉",
+      "electionYear": 2022,
+      "voteDate": "2022-11-26",
+      "office": "彰化縣縣長",
+      "constituency": "彰化縣",
+      "isElected": true,
+      "votes": 369133,
+      "votePercent": 56.75,
+      "turnoutPercent": 64.9,
+      "validVotes": 650424,
+      "invalidVotes": 17095,
+      "totalVotesCast": 667519,
+      "electorate": 1028606,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 144837,
+          "name": "王惠美",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 369133,
+          "votePercent": 56.75,
+          "isElected": true,
+          "birthYear": "1968",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 144838,
+          "name": "黃秀芳",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 272817,
+          "votePercent": 41.94,
+          "isElected": false,
+          "birthYear": "1971",
+          "education": "大學"
+        },
+        {
+          "candNo": 3,
+          "candId": 144839,
+          "name": "蕭仁正",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 8474,
+          "votePercent": 1.3,
+          "isElected": false,
+          "birthYear": "1953",
+          "education": "高中(職)以下"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/111%E5%B9%B4/01%E7%B4%99%E6%9C%AC%E5%85%AC%E5%A0%B1/%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/2022-changhua-platform.jpg",
+      "bulletinLabel": "中選會 111 年彰化縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年縣市長選舉（彰化縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "f75e94cad2958f8764f9d090e72b5567",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "107年縣市長選舉",
+      "electionYear": 2018,
+      "voteDate": "2018-11-24",
+      "office": "彰化縣縣長",
+      "constituency": "彰化縣",
+      "isElected": true,
+      "votes": 377795,
+      "votePercent": 53.17,
+      "turnoutPercent": 70.9,
+      "validVotes": 710419,
+      "invalidVotes": 20717,
+      "totalVotesCast": 731136,
+      "electorate": 1031222,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 224,
+          "name": "王惠美",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 377795,
+          "votePercent": 53.17,
+          "isElected": true,
+          "birthYear": "1968",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 223,
+          "name": "魏明谷",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 283269,
+          "votePercent": 39.87,
+          "isElected": false,
+          "birthYear": "1963",
+          "education": "碩士"
+        },
+        {
+          "candNo": 4,
+          "candId": 226,
+          "name": "黃文玲",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 34690,
+          "votePercent": 4.88,
+          "isElected": false,
+          "birthYear": "1969",
+          "education": "碩士"
+        },
+        {
+          "candNo": 3,
+          "candId": 225,
+          "name": "白雅燦",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 7402,
+          "votePercent": 1.04,
+          "isElected": false,
+          "birthYear": "1945",
+          "education": "大學"
+        },
+        {
+          "candNo": 5,
+          "candId": 227,
+          "name": "洪敏雄",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 7263,
+          "votePercent": 1.02,
+          "isElected": false,
+          "birthYear": "1961",
+          "education": "碩士"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年縣市長選舉（彰化縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/f75e94cad2958f8764f9d090e72b5567/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "d6a7beec795ae3988e9f8d5d6615d931",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第09屆立法委員選舉 - 區域",
+      "electionYear": 2016,
+      "voteDate": "2016-01-16",
+      "office": "區域立法委員",
+      "constituency": "彰化縣第01選舉區",
+      "isElected": true,
+      "votes": 92373,
+      "votePercent": 56.19,
+      "turnoutPercent": 68.23,
+      "validVotes": 164376,
+      "invalidVotes": 4487,
+      "totalVotesCast": 168863,
+      "electorate": 247505,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 6792,
+          "name": "王惠美",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 92373,
+          "votePercent": 56.19,
+          "isElected": true,
+          "birthYear": "1968",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 6788,
+          "name": "陳文彬",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 72003,
+          "votePercent": 43.8,
+          "isElected": false,
+          "birthYear": "1969",
+          "education": "碩士"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第09屆立法委員選舉 - 區域（彰化縣第01選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d6a7beec795ae3988e9f8d5d6615d931/A/10_007_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "081e3c257ceca0979fd3f92797ce4b8a",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第08屆立法委員選舉 - 區域",
+      "electionYear": 2012,
+      "voteDate": "2012-01-14",
+      "office": "區域立法委員",
+      "constituency": "彰化縣第01選舉區",
+      "isElected": true,
+      "votes": 63026,
+      "votePercent": 35.21,
+      "turnoutPercent": 75.96,
+      "validVotes": 178998,
+      "invalidVotes": 2977,
+      "totalVotesCast": 181975,
+      "electorate": 239563,
+      "candidates": [
+        {
+          "candNo": 4,
+          "candId": 6666,
+          "name": "王惠美",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 63026,
+          "votePercent": 35.21,
+          "isElected": true,
+          "birthYear": "1968",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 6657,
+          "name": "陳進丁",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 62640,
+          "votePercent": 34.99,
+          "isElected": false,
+          "birthYear": "1946",
+          "education": "高中(職)"
+        },
+        {
+          "candNo": 3,
+          "candId": 6665,
+          "name": "林益邦",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 50615,
+          "votePercent": 28.27,
+          "isElected": false,
+          "birthYear": "1974",
+          "education": "大學"
+        },
+        {
+          "candNo": 2,
+          "candId": 6661,
+          "name": "施月英",
+          "partyName": "綠黨",
+          "partyCode": 79,
+          "partyColor": "#66CC66",
+          "votes": 2717,
+          "votePercent": 1.51,
+          "isElected": false,
+          "birthYear": "1975",
+          "education": "碩士"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第08屆立法委員選舉 - 區域（彰化縣第01選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/A/06_005_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "7c61e665a3315cc23d1c4b7896e6b0fb",
+      "typeId": "ELC",
+      "subjectId": "D2",
+      "legislatorTypeId": "00",
+      "electionName": "98年鄉鎮市長選舉",
+      "electionYear": 2009,
+      "voteDate": "2009-12-05",
+      "office": "鄉鎮市長",
+      "constituency": "彰化縣鹿港鎮",
+      "isElected": true,
+      "votes": 31249,
+      "votePercent": 80.74,
+      "turnoutPercent": 64.46,
+      "validVotes": 38699,
+      "invalidVotes": 2092,
+      "totalVotesCast": 40791,
+      "electorate": 63277,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 196851,
+          "name": "王惠美",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 31249,
+          "votePercent": 80.74,
+          "isElected": true,
+          "birthYear": "1968",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 196852,
+          "name": "許振烓",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 7450,
+          "votePercent": 19.25,
+          "isElected": false,
+          "birthYear": "1960",
+          "education": "其他"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 98年鄉鎮市長選舉（彰化縣鹿港鎮）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/7c61e665a3315cc23d1c4b7896e6b0fb/D/10_007_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "01d4e5b37a39e04e65f1f7ab79cc5be4",
+      "typeId": "ELC",
+      "subjectId": "D2",
+      "legislatorTypeId": "00",
+      "electionName": "94年鄉鎮市長選舉",
+      "electionYear": 2005,
+      "voteDate": "2005-12-03",
+      "office": "鄉鎮市長",
+      "constituency": "彰化縣鹿港鎮",
+      "isElected": true,
+      "votes": 25856,
+      "votePercent": 60.86,
+      "turnoutPercent": 71.58,
+      "validVotes": 42486,
+      "invalidVotes": 976,
+      "totalVotesCast": 43462,
+      "electorate": 60722,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 200610,
+          "name": "王惠美",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 25856,
+          "votePercent": 60.86,
+          "isElected": true,
+          "birthYear": "1968",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 200609,
+          "name": "黃正隆",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 99,
+          "partyColor": "#9D9D9D",
+          "votes": 16630,
+          "votePercent": 39.14,
+          "isElected": false,
+          "birthYear": "1958",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 94年鄉鎮市長選舉（彰化縣鹿港鎮）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/D/10_007_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "8178fcf3d7aabd51203614f208b75031",
+      "typeId": "ELC",
+      "subjectId": "T2",
+      "legislatorTypeId": "T1",
+      "electionName": "91年縣市議員選舉 - 區域",
+      "electionYear": 2002,
+      "voteDate": "2002-01-26",
+      "office": "縣市議員",
+      "constituency": "彰化縣第02選舉區",
+      "isElected": true,
+      "votes": 12164,
+      "votePercent": 16.26,
+      "turnoutPercent": 65.39,
+      "validVotes": 74822,
+      "invalidVotes": 1205,
+      "totalVotesCast": 76027,
+      "electorate": 116268,
+      "candidates": [
+        {
+          "candNo": 8,
+          "candId": 26287,
+          "name": "王惠美",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 12164,
+          "votePercent": 16.26,
+          "isElected": true,
+          "birthYear": "1968",
+          "education": null
+        },
+        {
+          "candNo": 6,
+          "candId": 26285,
+          "name": "葉寧鋒",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 9204,
+          "votePercent": 12.3,
+          "isElected": true,
+          "birthYear": "1951",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 26282,
+          "name": "粘禮淞",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 9156,
+          "votePercent": 12.24,
+          "isElected": true,
+          "birthYear": "1957",
+          "education": null
+        },
+        {
+          "candNo": 9,
+          "candId": 26288,
+          "name": "梁禎祥",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 8856,
+          "votePercent": 11.84,
+          "isElected": true,
+          "birthYear": "1947",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 26280,
+          "name": "林聖哲",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 8360,
+          "votePercent": 11.17,
+          "isElected": true,
+          "birthYear": "1953",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 26284,
+          "name": "粘明隆",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 7868,
+          "votePercent": 10.52,
+          "isElected": true,
+          "birthYear": "1945",
+          "education": null
+        },
+        {
+          "candNo": 7,
+          "candId": 26286,
+          "name": "涂淑媚",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 6499,
+          "votePercent": 8.69,
+          "isElected": true,
+          "birthYear": "1964",
+          "education": null
+        },
+        {
+          "candNo": 10,
+          "candId": 26289,
+          "name": "李棟樑",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 4635,
+          "votePercent": 6.19,
+          "isElected": false,
+          "birthYear": "1939",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 26283,
+          "name": "林明海",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 4514,
+          "votePercent": 6.03,
+          "isElected": false,
+          "birthYear": "1949",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 26281,
+          "name": "郭炎彬",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 2164,
+          "votePercent": 2.89,
+          "isElected": false,
+          "birthYear": "1950",
+          "education": null
+        },
+        {
+          "candNo": 11,
+          "candId": 26290,
+          "name": "楊日行",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1402,
+          "votePercent": 1.87,
+          "isElected": false,
+          "birthYear": "1957",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 91年縣市議員選舉 - 區域（彰化縣第02選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/A/01_007_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "3912e98c630d7b5d4fcaec36aac02178",
+      "typeId": "ELC",
+      "subjectId": "T2",
+      "legislatorTypeId": "T1",
+      "electionName": "87年縣市議員選舉 - 區域",
+      "electionYear": 1998,
+      "voteDate": "1998-01-24",
+      "office": "縣市議員",
+      "constituency": "彰化縣第02選舉區",
+      "isElected": true,
+      "votes": 10848,
+      "votePercent": 13.21,
+      "turnoutPercent": 77.93,
+      "validVotes": 82136,
+      "invalidVotes": 1655,
+      "totalVotesCast": 83791,
+      "electorate": 107516,
+      "candidates": [
+        {
+          "candNo": 9,
+          "candId": 208008,
+          "name": "韓幼慧",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 99,
+          "partyColor": "#9D9D9D",
+          "votes": 11984,
+          "votePercent": 14.59,
+          "isElected": true,
+          "birthYear": "1965",
+          "education": null
+        },
+        {
+          "candNo": 10,
+          "candId": 208009,
+          "name": "粘禮淞",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 99,
+          "partyColor": "#9D9D9D",
+          "votes": 11069,
+          "votePercent": 13.48,
+          "isElected": true,
+          "birthYear": "1957",
+          "education": null
+        },
+        {
+          "candNo": 8,
+          "candId": 208007,
+          "name": "王惠美",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 10848,
+          "votePercent": 13.21,
+          "isElected": true,
+          "birthYear": "1968",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 208004,
+          "name": "黃正隆",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 99,
+          "partyColor": "#9D9D9D",
+          "votes": 10210,
+          "votePercent": 12.43,
+          "isElected": true,
+          "birthYear": "1958",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 208002,
+          "name": "葉寧鋒",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 8792,
+          "votePercent": 10.7,
+          "isElected": true,
+          "birthYear": "1951",
+          "education": null
+        },
+        {
+          "candNo": 7,
+          "candId": 208006,
+          "name": "涂淑媚",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 8389,
+          "votePercent": 10.21,
+          "isElected": true,
+          "birthYear": "1964",
+          "education": null
+        },
+        {
+          "candNo": 11,
+          "candId": 208010,
+          "name": "梁禎祥",
+          "partyName": "民主進步黨",
+          "partyCode": 2,
+          "partyColor": "#CDCDCD",
+          "votes": 7715,
+          "votePercent": 9.39,
+          "isElected": true,
+          "birthYear": "1947",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 208003,
+          "name": "陳益昌",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 99,
+          "partyColor": "#9D9D9D",
+          "votes": 6916,
+          "votePercent": 8.42,
+          "isElected": false,
+          "birthYear": "1960",
+          "education": null
+        },
+        {
+          "candNo": 6,
+          "candId": 208005,
+          "name": "施祥方",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 99,
+          "partyColor": "#9D9D9D",
+          "votes": 2199,
+          "votePercent": 2.68,
+          "isElected": false,
+          "birthYear": "1945",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 208000,
+          "name": "黃錫仁",
+          "partyName": "民主進步黨",
+          "partyCode": 2,
+          "partyColor": "#CDCDCD",
+          "votes": 2159,
+          "votePercent": 2.63,
+          "isElected": false,
+          "birthYear": "1956",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 208001,
+          "name": "黃世州",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 99,
+          "partyColor": "#9D9D9D",
+          "votes": 1054,
+          "votePercent": 1.28,
+          "isElected": false,
+          "birthYear": "1968",
+          "education": null
+        },
+        {
+          "candNo": 12,
+          "candId": 208011,
+          "name": "董明火棠",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 801,
+          "votePercent": 0.98,
+          "isElected": false,
+          "birthYear": "1953",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 87年縣市議員選舉 - 區域（彰化縣第02選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/3912e98c630d7b5d4fcaec36aac02178/A/10_007_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "彰化縣縣長",
+      "organization": "彰化縣政府",
+      "periodText": "2022-12-25 ～ 2026-12-25（法定任期）",
+      "startDate": "2022-12-25",
+      "endDate": "2026-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年縣市長選舉（彰化縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "彰化縣縣長",
+      "organization": "彰化縣政府",
+      "periodText": "2018-12-25 ～ 2022-12-25（法定任期）",
+      "startDate": "2018-12-25",
+      "endDate": "2022-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年縣市長選舉（彰化縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/f75e94cad2958f8764f9d090e72b5567/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "2016-02-01 ～ 2018-12-24",
+      "startDate": "2016-02-01",
+      "endDate": "2018-12-24",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8279684) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8279684",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "彰化縣第01選舉區",
+      "periodText": "2016年當選（詳見選舉紀錄）",
+      "startDate": "2016-01-16",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第09屆立法委員選舉 - 區域（彰化縣第01選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d6a7beec795ae3988e9f8d5d6615d931/A/10_007_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "2012-02-01 ～ 2016-01-31",
+      "startDate": "2012-02-01",
+      "endDate": "2016-01-31",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8279684) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8279684",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "彰化縣第01選舉區",
+      "periodText": "2012年當選（詳見選舉紀錄）",
+      "startDate": "2012-01-14",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第08屆立法委員選舉 - 區域（彰化縣第01選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/A/06_005_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "鄉鎮市長",
+      "organization": "彰化縣鹿港鎮",
+      "periodText": "2009年當選（詳見選舉紀錄）",
+      "startDate": "2009-12-05",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 98年鄉鎮市長選舉（彰化縣鹿港鎮）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/7c61e665a3315cc23d1c4b7896e6b0fb/D/10_007_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "鄉鎮市長",
+      "organization": "彰化縣鹿港鎮",
+      "periodText": "2005年當選（詳見選舉紀錄）",
+      "startDate": "2005-12-03",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 94年鄉鎮市長選舉（彰化縣鹿港鎮）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/D/10_007_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "彰化縣議員",
+      "organization": "彰化縣議會",
+      "periodText": "2002-03-01 ～ 2006-02-28",
+      "startDate": "2002-03-01",
+      "endDate": "2006-02-28",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8279684) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8279684",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "縣市議員",
+      "organization": "彰化縣第02選舉區",
+      "periodText": "2002年當選（詳見選舉紀錄）",
+      "startDate": "2002-01-26",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 91年縣市議員選舉 - 區域（彰化縣第02選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/A/01_007_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "彰化縣議員",
+      "organization": "彰化縣議會",
+      "periodText": "1998-03-01 ～ 2002-02-28",
+      "startDate": "1998-03-01",
+      "endDate": "2002-02-28",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8279684) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8279684",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "縣市議員",
+      "organization": "彰化縣第02選舉區",
+      "periodText": "1998年當選（詳見選舉紀錄）",
+      "startDate": "1998-01-24",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 87年縣市議員選舉 - 區域（彰化縣第02選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/3912e98c630d7b5d4fcaec36aac02178/A/10_007_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "彰化縣議員",
+      "organization": "彰化縣議會",
+      "periodText": "1994-03-01 ～ 1998-02-28",
+      "startDate": "1994-03-01",
+      "endDate": "1998-02-28",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8279684) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8279684",
+        "tier": "third_party"
+      }
+    }
+  ],
+  "officialDocuments": [
+    {
+      "datasetId": "27775",
+      "title": "彰化縣總決算歲入歲出決算審定數簡明比較表",
+      "publisher": "彰化縣政府主計處",
+      "publishedDate": "2016-02-19",
+      "updatedDate": "2026-10-16",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/27775",
+      "downloadUrl": "https://email.chcg.gov.tw/df/giwp8r12y578pamusisijdso5x5foc",
+      "description": "總決算歲入歲出決算審定數簡明比較表"
+    },
+    {
+      "datasetId": "27839",
+      "title": "歲入歲出性質及餘絀簡明比較分析表",
+      "publisher": "彰化縣政府主計處",
+      "publishedDate": "2016-02-22",
+      "updatedDate": "2026-04-15",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/27839",
+      "downloadUrl": "https://email.chcg.gov.tw/dr/ipgkaxi96uqlqqzw8ho4xtsuqo1qt4/1b3db068f376a538809e8e955789ae6e",
+      "description": "歲入歲出性質及餘絀簡明比較分析表。"
+    },
+    {
+      "datasetId": "27843",
+      "title": "歲出政事別預算總表",
+      "publisher": "彰化縣政府主計處",
+      "publishedDate": "2016-02-22",
+      "updatedDate": "2026-04-15",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/27843",
+      "downloadUrl": "https://email.chcg.gov.tw/dr/ipgkaxi96uqlqqzw8ho4xtsuqo1qt4/8a387563701c3411050aa07d7efe9e6e",
+      "description": "歲出政事別預算總表。"
+    },
+    {
+      "datasetId": "27845",
+      "title": "歲出機關別預算總表",
+      "publisher": "彰化縣政府主計處",
+      "publishedDate": "2016-02-22",
+      "updatedDate": "2026-04-15",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/27845",
+      "downloadUrl": "https://email.chcg.gov.tw/dr/ipgkaxi96uqlqqzw8ho4xtsuqo1qt4/9552a4e977e4fa028f02d1141634f735",
+      "description": "歲出機關別預算總表。"
+    },
+    {
+      "datasetId": "27842",
+      "title": "歲入歲出簡明比較分析表",
+      "publisher": "彰化縣政府主計處",
+      "publishedDate": "2016-02-22",
+      "updatedDate": "2026-04-15",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/27842",
+      "downloadUrl": "https://email.chcg.gov.tw/dr/ipgkaxi96uqlqqzw8ho4xtsuqo1qt4/db8a9d16b6cbb5102690199b3f78ed14",
+      "description": "歲入歲出簡明比較分析表。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "中央選舉委員會選舉資料庫 — 111年縣市長選舉（彰化縣）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 111 年彰化縣縣長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/111%E5%B9%B4/01%E7%B4%99%E6%9C%AC%E5%85%AC%E5%A0%B1/%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "政府資料開放平台 — 彰化縣政府開放資料集",
+      "url": "https://data.gov.tw/datasets/search?p=1&size=10&s=_score_desc&rft=%E5%BD%B0%E5%8C%96%E7%B8%A3",
+      "tier": "official"
+    },
+    {
+      "label": "Wikidata (Q8279684) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q8279684",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

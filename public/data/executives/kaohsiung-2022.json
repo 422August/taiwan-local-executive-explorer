@@ -1,0 +1,2355 @@
+{
+  "slug": "kaohsiung-2022",
+  "citySlug": "kaohsiung",
+  "cityName": "高雄市",
+  "cityType": "直轄市",
+  "prvCode": "64",
+  "cityCode": "000",
+  "name": "陳其邁",
+  "title": "高雄市市長",
+  "partyName": "民主進步黨",
+  "partyColor": "#76BC89",
+  "termStart": "2022-12-25",
+  "termEnd": "2026-12-25",
+  "termNote": null,
+  "latestElectionYear": 2022,
+  "latestVotes": 766147,
+  "latestVotePercent": 58.1,
+  "latestTurnoutPercent": 58.61,
+  "electionYears": [
+    2022,
+    2020,
+    2018,
+    2001,
+    1998,
+    1995
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chen%20Chi-Mai%20from%20VOA%20%281%29.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:Chen%20Chi-Mai%20from%20VOA%20%281%29.jpg",
+  "birthYear": "1964",
+  "education": "碩士",
+  "policyCount": 20,
+  "careerCount": 15,
+  "governanceLinkCount": 54,
+  "officialDocCount": 10,
+  "wikidataId": "Q5090717",
+  "socialLinks": [
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/chenchimai",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5090717"
+    },
+    {
+      "platform": "instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/chenchimai/",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5090717"
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/channel/UCaW9FAblwjbP-1Fycl28C1A",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5090717"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "05cc7b904c7a30cc7c88d5b10898c98e",
+      "typeId": "ELC",
+      "subjectId": "C1",
+      "legislatorTypeId": "00",
+      "electionName": "111年直轄市長選舉",
+      "electionYear": 2022,
+      "voteDate": "2022-11-26",
+      "office": "高雄市市長",
+      "constituency": "高雄市",
+      "isElected": true,
+      "votes": 766147,
+      "votePercent": 58.1,
+      "turnoutPercent": 58.61,
+      "validVotes": 1318733,
+      "invalidVotes": 19086,
+      "totalVotesCast": 1337819,
+      "electorate": 2282623,
+      "candidates": [
+        {
+          "candNo": 4,
+          "candId": 120948,
+          "name": "陳其邁",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 766147,
+          "votePercent": 58.1,
+          "isElected": true,
+          "birthYear": "1964",
+          "education": "碩士"
+        },
+        {
+          "candNo": 3,
+          "candId": 120947,
+          "name": "柯志恩",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 529607,
+          "votePercent": 40.16,
+          "isElected": false,
+          "birthYear": "1962",
+          "education": "博士"
+        },
+        {
+          "candNo": 2,
+          "candId": 120946,
+          "name": "曾尹儷",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 14585,
+          "votePercent": 1.11,
+          "isElected": false,
+          "birthYear": "1963",
+          "education": "博士"
+        },
+        {
+          "candNo": 1,
+          "candId": 120945,
+          "name": "鄭宇翔",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 8394,
+          "votePercent": 0.64,
+          "isElected": false,
+          "birthYear": "1981",
+          "education": "其他"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/kaohsiung-2022-platform.jpg",
+      "bulletinLabel": "中選會 111 年高雄市市長選舉公報",
+      "policies": [
+        {
+          "id": "kaohsiung-2022-2022-pol-1",
+          "title": "高科技產業帶動優質就業",
+          "content": "吸引國際廠商研發機構進駐五大科學／產業園區，深化產業轉型。",
+          "category": "經濟與產業",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年高雄市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "127127",
+              "title": "高雄市促進產業發展基金補助新增進用勞工人數",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2019-07-01",
+              "updatedDate": "2026-08-17",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/127127",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/e5ff1ca5-70e6-48eb-b48d-c1a65b176655",
+              "description": "促進產業發展基金補助新增進用勞工人數",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：產業）",
+              "matchedKeywords": [
+                "產業"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "104323",
+              "title": "高雄市原住民就業服務站求職登記人數",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2019-06-13",
+              "updatedDate": "2026-09-01",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/104323",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/3d37a969-1503-48e2-b102-dbfd30d47d26",
+              "description": "原住民就業服務站求職登記人數",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：就業）",
+              "matchedKeywords": [
+                "就業"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "127068",
+              "title": "高雄市就業人數",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2019-07-02",
+              "updatedDate": "2026-08-17",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/127068",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/ec7d8d1a-9978-487a-9c86-777ca7277536",
+              "description": "年別、女性就業人數(千人)、男性就業人數(千人)、女性就業者性別比率、男性就業者性別比率、女性農林漁牧業就業者性別比率、男性農林漁牧業就業者性別比率、女性礦業及土石採取業就業者性別比率、男性礦業及土石採取業就業者性別比率、女性製造業就業者性別比率、男性製造業就業者性別比率、女性電力及燃氣供應業就業者性別比率、男性電力及燃氣供應業就業者性別比率、女性用水供應及汙染整治業就業者性別比率、男性用水供應及汙染整治業就業者性別比率、女性營業工程業就業者性別比率、男性營業工程業就業者性別",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：就業）",
+              "matchedKeywords": [
+                "就業"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "kaohsiung-2022-2022-pol-2",
+          "title": "傳統產業轉型高階製造中心",
+          "content": "輔導產業數位與淨零雙軸轉型，提升國際競爭力。",
+          "category": "經濟與產業",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年高雄市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "127127",
+              "title": "高雄市促進產業發展基金補助新增進用勞工人數",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2019-07-01",
+              "updatedDate": "2026-08-17",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/127127",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/e5ff1ca5-70e6-48eb-b48d-c1a65b176655",
+              "description": "促進產業發展基金補助新增進用勞工人數",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：產業）",
+              "matchedKeywords": [
+                "產業"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "127069",
+              "title": "高雄市產業及社福外籍勞工人",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2019-07-02",
+              "updatedDate": "2026-08-17",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/127069",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/7afc5606-a398-48c6-bf50-7685cc86aa1d",
+              "description": "年別、女性產業及社福外籍勞工人數、男性產業及社福外籍勞工人數",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：產業）",
+              "matchedKeywords": [
+                "產業"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "127128",
+              "title": "高雄市產業園區開發管理基金管理會委員人數",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2019-07-01",
+              "updatedDate": "2026-08-11",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/127128",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/cbf024cb-ac6e-4f05-b382-7d8aa183a044",
+              "description": "產業園區開發管理基金管理會委員人數",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：產業）",
+              "matchedKeywords": [
+                "產業"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "kaohsiung-2022-2022-pol-3",
+          "title": "創造青年多元就業機會",
+          "content": "培力青年多元職涯發展；擴大產學合作及強化青年就業求職平台。",
+          "category": "經濟與產業",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年高雄市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "104323",
+              "title": "高雄市原住民就業服務站求職登記人數",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2019-06-13",
+              "updatedDate": "2026-09-01",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/104323",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/3d37a969-1503-48e2-b102-dbfd30d47d26",
+              "description": "原住民就業服務站求職登記人數",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：就業）",
+              "matchedKeywords": [
+                "就業"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "127068",
+              "title": "高雄市就業人數",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2019-07-02",
+              "updatedDate": "2026-08-17",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/127068",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/ec7d8d1a-9978-487a-9c86-777ca7277536",
+              "description": "年別、女性就業人數(千人)、男性就業人數(千人)、女性就業者性別比率、男性就業者性別比率、女性農林漁牧業就業者性別比率、男性農林漁牧業就業者性別比率、女性礦業及土石採取業就業者性別比率、男性礦業及土石採取業就業者性別比率、女性製造業就業者性別比率、男性製造業就業者性別比率、女性電力及燃氣供應業就業者性別比率、男性電力及燃氣供應業就業者性別比率、女性用水供應及汙染整治業就業者性別比率、男性用水供應及汙染整治業就業者性別比率、女性營業工程業就業者性別比率、男性營業工程業就業者性別",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：就業）",
+              "matchedKeywords": [
+                "就業"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "127079",
+              "title": "高雄市年底辦理身心障礙者就業促進運用人力",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2019-07-02",
+              "updatedDate": "2026-08-17",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/127079",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/d4e0fe56-77f0-4db3-a59c-0713ec8b1b02",
+              "description": "年別、女性年底辦理身心障礙者就業促進運用人力、男性年底辦理身心障礙者就業促進運用人力",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：就業）",
+              "matchedKeywords": [
+                "就業"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "kaohsiung-2022-2022-pol-4",
+          "title": "打造多元青年創業基地",
+          "content": "提供文創、農創、青創、新創等資金、技術及資源，在地創業接軌國際。",
+          "category": "經濟與產業",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年高雄市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "127858",
+              "title": "高雄市政府經濟發展局權管新創基地",
+              "publisher": "高雄市政府經濟發展局",
+              "publishedDate": "2020-07-02",
+              "updatedDate": "2025-06-30",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/127858",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/e93b8d9e-d226-4a8b-ae7d-f1931a665ef7",
+              "description": "高雄市政府經濟發展局權管新創基地資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：新創）",
+              "matchedKeywords": [
+                "新創"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "kaohsiung-2022-2022-pol-5",
+          "title": "建構藝文人才友善城市",
+          "content": "扶植在地藝術文化聚落，發展台灣原創 IP，延續歷史文化價值，增進國際藝文展演交流。",
+          "category": "文化",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年高雄市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "155814",
+              "title": "高雄市藝文展演活動",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2021-12-06",
+              "updatedDate": "2026-07-24",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/155814",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/5843728f-51e5-4494-a73c-69f0e5208ac6",
+              "description": "提供高雄市藝文展演活動",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：藝文、展演）",
+              "matchedKeywords": [
+                "藝文",
+                "展演"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "104317",
+              "title": "高雄市文化局補助或委託辦理之各項論壇、研討會參加人數",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2019-06-13",
+              "updatedDate": "2026-07-24",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/104317",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/e7cf39be-54b3-4a4c-9036-f8a426d19772",
+              "description": "文化局補助或委託辦理之各項論壇、研討會參加人數",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化）",
+              "matchedKeywords": [
+                "文化"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "104463",
+              "title": "高雄市歷史建築清冊",
+              "publisher": "高雄市政府文化局",
+              "publishedDate": "2019-07-02",
+              "updatedDate": "2025-06-30",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/104463",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/65c84510-78ce-462a-aafc-17ecaf5935fd",
+              "description": "高雄市歷史建築清冊資訊",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化、歷史）",
+              "matchedKeywords": [
+                "文化",
+                "歷史"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "kaohsiung-2022-2022-pol-6",
+          "title": "邁向 2050 淨零碳排目標",
+          "content": "透過產業、能源、生活及社會轉型四大策略，改善空污、追求環境永續發展。",
+          "category": "環境",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年高雄市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "166345",
+              "title": "高雄市「城鎮風貌及創生環境營造計畫」提案計畫經費核定總表",
+              "publisher": "高雄市政府都市發展局",
+              "publishedDate": "2023-08-18",
+              "updatedDate": "2025-06-30",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/166345",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/f9887583-f335-4576-bc40-ab3cd1b7eb84",
+              "description": "110~112年高雄市「城鎮風貌及創生環境營造計畫」提案計畫經費核定總表",
+              "matchMethod": "領域與關鍵字自動比對（領域：環境；比對關鍵字：環境）",
+              "matchedKeywords": [
+                "環境"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "138223",
+              "title": "高雄市大專校院環境相關科系(所)",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2020-07-03",
+              "updatedDate": "2026-07-24",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/138223",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/34c58eb2-abf6-4280-8346-f65daae4d9a3",
+              "description": "大專校院環境相關科系(所)",
+              "matchMethod": "領域與關鍵字自動比對（領域：環境；比對關鍵字：環境）",
+              "matchedKeywords": [
+                "環境"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "143381",
+              "title": "高雄市107年各區里長報修件數統計-按報修類別分",
+              "publisher": "高雄市政府民政局",
+              "publishedDate": "2021-07-18",
+              "updatedDate": "2025-09-24",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/143381",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/f5d7f192-3c42-4ad7-9ab4-1feb47dce744",
+              "description": "區別、總件數、處理中、已完成、道路不平、路燈故障、公園或人行道或行道樹、溝蓋或人孔蓋、積水或污水管、環境髒亂、噪音或污染、風景區維護、交通號誌、交通違規或路霸或妨害安寧、電力相關、自來水相關、動物保護",
+              "matchMethod": "領域與關鍵字自動比對（領域：環境；比對關鍵字：環境）",
+              "matchedKeywords": [
+                "環境"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "kaohsiung-2022-2022-pol-7",
+          "title": "健全大眾運輸捷運路網",
+          "content": "輕軌成圓、岡山路竹延伸線、小港林園線、捷運黃線四線齊發。",
+          "category": "交通",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年高雄市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "177833",
+              "title": "高雄環狀輕軌捷運系統用地及土地開發辦理都市計畫變更情形—106年度",
+              "publisher": "高雄市政府捷運工程局",
+              "publishedDate": "2024-04-19",
+              "updatedDate": "2026-06-24",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/177833",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/9a3bc734-d3a8-458f-800f-55ac78e1e81c",
+              "description": "環狀輕軌捷運系統用地及土地開發辦理都市計畫變更—106年度",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：捷運、輕軌）",
+              "matchedKeywords": [
+                "捷運",
+                "輕軌"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "106245",
+              "title": "高雄環狀輕軌捷運建設計畫－第二階段工程進度",
+              "publisher": "高雄市政府捷運工程局",
+              "publishedDate": "2019-07-24",
+              "updatedDate": "2025-06-30",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/106245",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/af578259-6114-47fa-a092-6f144ef812ae",
+              "description": "第二階段工程進度月預定總累計執行進度與實際總累計執行進度百分比",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：捷運、輕軌）",
+              "matchedKeywords": [
+                "捷運",
+                "輕軌"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "106199",
+              "title": "高雄輕軌月均運量統計",
+              "publisher": "高雄市政府捷運工程局",
+              "publishedDate": "2019-07-24",
+              "updatedDate": "2026-11-02",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/106199",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/72e2e1e1-ede1-4fc7-a551-b91113154120",
+              "description": "高雄輕軌每月總運量、日均運量、假日均運量等",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：捷運、輕軌）",
+              "matchedKeywords": [
+                "捷運",
+                "輕軌"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "kaohsiung-2022-2022-pol-8",
+          "title": "加速闢建新聯外道路",
+          "content": "包括國 7、國 10 延伸線、岡山第二及橋頭交流道、新台 17 線南段、台 86 延伸線、橋科聯外道路等。並提升交通安全。",
+          "category": "交通",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年高雄市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "77698",
+              "title": "105年度支用道路交通安全預算辦理情形-高市62302運用大眾傳播媒體宣導計畫",
+              "publisher": "高雄市政府新聞局",
+              "publishedDate": "2018-03-07",
+              "updatedDate": "2025-06-30",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/77698",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/4e6c1d5b-6ff7-4c1b-8e16-f847ef201e9e",
+              "description": "105年度-支用道路交通安全預算辦理情形-高市62302運用大眾傳播媒體宣導計畫",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通、道路）",
+              "matchedKeywords": [
+                "交通",
+                "道路"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "77697",
+              "title": "105年度支用道路交通安全預算辦理情形-高市62101運用大眾傳播媒體宣導計畫",
+              "publisher": "高雄市政府新聞局",
+              "publishedDate": "2018-03-07",
+              "updatedDate": "2025-06-30",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/77697",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/13326428-0cfd-443d-98de-440c9de96ec4",
+              "description": "105年度-支用道路交通安全預算辦理情形-高市62101運用大眾傳播媒體宣導計畫",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通、道路）",
+              "matchedKeywords": [
+                "交通",
+                "道路"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "104320",
+              "title": "高雄市A1類道路交通事故性別統計(110年起停止更新)",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2019-06-13",
+              "updatedDate": "2025-06-30",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/104320",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/cf07803b-a690-4c94-bb02-54535939c290",
+              "description": "A1類道路交通事故",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通、道路）",
+              "matchedKeywords": [
+                "交通",
+                "道路"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "kaohsiung-2022-2022-pol-9",
+          "title": "增建社宅擴大辦理租金補貼",
+          "content": "落實居住正義，中央地方合作，減輕青年、育兒、弱勢家庭負擔。",
+          "category": "都市發展",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年高雄市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "128154",
+              "title": "身心障礙者服務-社區居住家園",
+              "publisher": "高雄市政府社會局",
+              "publishedDate": "2020-07-09",
+              "updatedDate": "2025-06-30",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/128154",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/dd12b8ac-fb7a-4127-9c52-e8e83c6ec7f6",
+              "description": "社區居住家園",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：居住）",
+              "matchedKeywords": [
+                "居住"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "166888",
+              "title": "社會住宅包租代管統計",
+              "publisher": "高雄市政府都市發展局",
+              "publishedDate": "2023-12-29",
+              "updatedDate": "2025-06-25",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/166888",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/d0eed3a0-d8ff-46fe-be79-678bab123065",
+              "description": "以活化及利用現有民間住宅，辦理租屋媒合，以低於市場租金包租或代管方式提供給所得較低家庭、弱勢對象及就業、就學有居住需求者之租屋協助",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：居住）",
+              "matchedKeywords": [
+                "居住"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "kaohsiung-2022-2022-pol-10",
+          "title": "優化教育力與教學環境",
+          "content": "擴大學校雙語及母語教育資源，厚植學生數位力，縮短城鄉差距。",
+          "category": "教育",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年高雄市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "104322",
+              "title": "高雄市原住民部落大學教育參與人次",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2019-06-13",
+              "updatedDate": "2026-09-01",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/104322",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/9560ca26-02d8-4511-bbd2-fa3f0409d9a3",
+              "description": "原住民部落大學教育參與人次",
+              "matchMethod": "領域與關鍵字自動比對（領域：教育；比對關鍵字：教育、大學）",
+              "matchedKeywords": [
+                "教育",
+                "大學"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "87262",
+              "title": "高雄市立特殊教育學校通訊資料",
+              "publisher": "高雄市政府教育局",
+              "publishedDate": "2017-01-18",
+              "updatedDate": "2025-06-30",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/87262",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/3110d3b5-72ef-4e67-ba2c-65bd4b6fbe9a",
+              "description": "提供高雄市立特殊教育學校通訊資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：教育；比對關鍵字：教育、學校）",
+              "matchedKeywords": [
+                "教育",
+                "學校"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "86306",
+              "title": "學校通訊資料",
+              "publisher": "高雄市政府",
+              "publishedDate": "2018-06-22",
+              "updatedDate": "2025-06-30",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/86306",
+              "downloadUrl": "https://data.kcg.gov.tw/File/DirectDownload/657098cf-5918-4996-919e-2c3145752cc1",
+              "description": "提供高雄空中大學學校通訊資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：教育；比對關鍵字：學校、大學）",
+              "matchedKeywords": [
+                "學校",
+                "大學"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "kaohsiung-2022-2022-pol-11",
+          "title": "持續佈建長照幼托據點",
+          "content": "廣設公共托嬰及幼兒園；增加社區關懷據點，完成一學區一日照中心目標。",
+          "category": "社會福利",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年高雄市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "104280",
+              "title": "高雄市托嬰中心辦理兒童團體保險補助人數",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2019-06-14",
+              "updatedDate": "2026-08-20",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/104280",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/f0a345ae-0a2e-4ff3-b13b-069220c22857",
+              "description": "托嬰中心辦理兒童團體保險補助人數",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：托嬰）",
+              "matchedKeywords": [
+                "托嬰"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "170868",
+              "title": "112年高雄市長照清冊",
+              "publisher": "高雄市政府研究發展考核委員會",
+              "publishedDate": "2024-09-30",
+              "updatedDate": "2026-06-23",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/170868",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/850f9be8-d658-48ed-aba7-ab2718c1b444",
+              "description": "112年高雄市長照清冊資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：長照）",
+              "matchedKeywords": [
+                "長照"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "128100",
+              "title": "嬰幼兒托育服務-高雄市公設民營托嬰中心",
+              "publisher": "高雄市政府社會局",
+              "publishedDate": "2020-07-09",
+              "updatedDate": "2025-06-30",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/128100",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/51ab0d2f-8a9c-423d-95b0-367202180db1",
+              "description": "高雄市公設民營托嬰中心",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：托嬰）",
+              "matchedKeywords": [
+                "托嬰"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "kaohsiung-2022-2022-pol-12",
+          "title": "營造多元世代共生全齡宜居城市",
+          "content": "持續興建國民運動中心、特色公園、共融式遊戲場及通用無障礙等公共設施。",
+          "category": "都市發展",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年高雄市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "166888",
+              "title": "社會住宅包租代管統計",
+              "publisher": "高雄市政府都市發展局",
+              "publishedDate": "2023-12-29",
+              "updatedDate": "2025-06-25",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/166888",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/d0eed3a0-d8ff-46fe-be79-678bab123065",
+              "description": "以活化及利用現有民間住宅，辦理租屋媒合，以低於市場租金包租或代管方式提供給所得較低家庭、弱勢對象及就業、就學有居住需求者之租屋協助",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：社會住宅、包租代管、居住）",
+              "matchedKeywords": [
+                "社會住宅",
+                "包租代管",
+                "居住"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "136838",
+              "title": "高雄市公告實施都市更新地區計畫",
+              "publisher": "高雄市政府都市發展局",
+              "publishedDate": "2021-01-27",
+              "updatedDate": "2025-06-30",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/136838",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/aa6656c2-7f3a-43c6-8ce1-915093477795",
+              "description": "提供高雄市公告實施都市更新地區計畫",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：都市更新）",
+              "matchedKeywords": [
+                "都市更新"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "128154",
+              "title": "身心障礙者服務-社區居住家園",
+              "publisher": "高雄市政府社會局",
+              "publishedDate": "2020-07-09",
+              "updatedDate": "2025-06-30",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/128154",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/dd12b8ac-fb7a-4127-9c52-e8e83c6ec7f6",
+              "description": "社區居住家園",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：居住）",
+              "matchedKeywords": [
+                "居住"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "kaohsiung-2022-2022-pol-13",
+          "title": "均衡高高平優化基礎建設",
+          "content": "利用智慧科技強化基礎建設與養護品質。",
+          "category": "都市發展",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年高雄市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "104567",
+              "title": "高雄市總預算附屬單位預算-捷運建設基金基金來源、用途及餘絀表",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2019-04-11",
+              "updatedDate": "2026-08-13",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/104567",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/0d54ba2a-9af3-4547-952f-04fae284405e",
+              "description": "捷運建設基金基金來源、用途及餘絀表,單位：新臺幣千元",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：建設）",
+              "matchedKeywords": [
+                "建設"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "172713",
+              "title": "岡山路竹延伸線第二A階段捷運建設－土建工程進度",
+              "publisher": "高雄市政府捷運工程局",
+              "publishedDate": "2025-02-08",
+              "updatedDate": "2026-06-12",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/172713",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/64e790c6-fdac-43a0-86c7-5f6ad82f9d6a",
+              "description": "岡山路竹延伸線第二A階段捷運建設－土建工程總累計執行進度百分比",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：建設）",
+              "matchedKeywords": [
+                "建設"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "100890",
+              "title": "108年度高雄市總預算附屬單位預算及綜計表(預算案)-營業基金固定資產建設改良擴充與資金來源綜計表",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2019-04-11",
+              "updatedDate": "2025-06-30",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/100890",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/cdd8f82b-813a-4d63-ab4e-9be0508acf12",
+              "description": "營業基金固定資產建設改良擴充與資金來源綜計表",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：建設）",
+              "matchedKeywords": [
+                "建設"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "kaohsiung-2022-2022-pol-14",
+          "title": "強化防災救災系統能力",
+          "content": "增加警消預算、加強職安公安管理、加速都市更新危老改建，完善水利設施，打造韌性城市。",
+          "category": "治安",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年高雄市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "87073",
+              "title": "105年高雄市應變中心開設其他天然災害出動救災人員統計",
+              "publisher": "高雄市政府消防局",
+              "publishedDate": "2018-01-09",
+              "updatedDate": "2026-09-11",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/87073",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/c6fcb1e8-178a-45b7-ab3a-71bcfd967356",
+              "description": "105年度應變中心開設其他天然災害出動救災人員統計",
+              "matchMethod": "領域與關鍵字自動比對（領域：治安；比對關鍵字：救災）",
+              "matchedKeywords": [
+                "救災"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "167173",
+              "title": "105年高雄市應變中心開設水患災害出動救災人員統計",
+              "publisher": "高雄市政府消防局",
+              "publishedDate": "2024-01-09",
+              "updatedDate": "2025-06-30",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/167173",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/e852dcab-c51d-4fc5-9a0f-fb53f48a3d03",
+              "description": "高雄市應變中心開設水患災害出動救災人員統計",
+              "matchMethod": "領域與關鍵字自動比對（領域：治安；比對關鍵字：救災）",
+              "matchedKeywords": [
+                "救災"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "167170",
+              "title": "105年高雄市應變中心開設水患災害搶救災民人數統計",
+              "publisher": "高雄市政府消防局",
+              "publishedDate": "2024-01-09",
+              "updatedDate": "2025-06-30",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/167170",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/8601f636-3b4f-4772-8130-672cb5cf4a3e",
+              "description": "高雄市應變中心開設水患災害搶救災民人數統計",
+              "matchMethod": "領域與關鍵字自動比對（領域：治安；比對關鍵字：救災）",
+              "matchedKeywords": [
+                "救災"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "kaohsiung-2022-2022-pol-15",
+          "title": "發展特色商圈夜市提振市民經濟",
+          "content": "以山、海、河及雙港優勢推動國際觀光、會展產業，創造觀光消費收益。",
+          "category": "經濟與產業",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年高雄市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "104357",
+              "title": "高雄市經濟弱勢市民醫療補助辦法補助人數",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2019-06-13",
+              "updatedDate": "2026-08-20",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/104357",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/dc867ed1-562b-460b-a667-c864638ff159",
+              "description": "經濟弱勢市民醫療補助辦法補助人數",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：經濟）",
+              "matchedKeywords": [
+                "經濟"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "127127",
+              "title": "高雄市促進產業發展基金補助新增進用勞工人數",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2019-07-01",
+              "updatedDate": "2026-08-17",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/127127",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/e5ff1ca5-70e6-48eb-b48d-c1a65b176655",
+              "description": "促進產業發展基金補助新增進用勞工人數",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：產業）",
+              "matchedKeywords": [
+                "產業"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "47015",
+              "title": "高雄市促進產業發展自治條例獎助措施核定獎助申請案清冊",
+              "publisher": "高雄市政府經濟發展局",
+              "publishedDate": "2017-05-22",
+              "updatedDate": "2026-06-23",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/47015",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/90f1d837-08c5-4b63-8cc9-0ecb5bb4492f",
+              "description": "高雄市促進產業發展自治條例獎助措施核定獎助申請案清冊資訊",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：產業、經濟）",
+              "matchedKeywords": [
+                "產業",
+                "經濟"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "kaohsiung-2022-2022-pol-16",
+          "title": "開拓高雄農漁業國際市場",
+          "content": "擴大農漁業保險，發展智慧農漁業，開發多元通路，增加農漁民收入。",
+          "category": "經濟與產業",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年高雄市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "136847",
+              "title": "改進傳統市場經營管理-樂活菜市仔競爭力提升計畫",
+              "publisher": "高雄市政府經濟發展局",
+              "publishedDate": "2021-01-20",
+              "updatedDate": "2025-06-30",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/136847",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/43e7f400-f289-4c75-8712-aa84c6a34d83",
+              "description": "提供改進傳統市場經營管理-樂活菜市仔競爭力提升計畫",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：市場）",
+              "matchedKeywords": [
+                "市場"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "159655",
+              "title": "高雄市漁業產值",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2022-11-09",
+              "updatedDate": "2026-08-17",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/159655",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/0294e173-0233-4de8-8e34-20932f0f70e8",
+              "description": "提供高雄市漁業產值資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：漁業）",
+              "matchedKeywords": [
+                "漁業"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "159654",
+              "title": "高雄市漁業產量",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2022-11-09",
+              "updatedDate": "2026-08-17",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/159654",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/33208161-6340-437d-94f6-76f9b39ee621",
+              "description": "提供高雄市漁業產量資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：漁業）",
+              "matchedKeywords": [
+                "漁業"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "kaohsiung-2022-2022-pol-17",
+          "title": "成為性平友善城市",
+          "content": "落實性別主流化及職場性別友善，改善月經貧窮等性別不平等現象。",
+          "category": "社會福利",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年高雄市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "104294",
+              "title": "高雄市補助老人及身心障礙者全民健康保險保費自付額補助人數",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2019-06-13",
+              "updatedDate": "2026-08-20",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/104294",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/473b663f-ce04-4e29-98d1-44a2f84c7b74",
+              "description": "補助老人及身心障礙者全民健康保險保費自付額補助人數",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：老人）",
+              "matchedKeywords": [
+                "老人"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "104291",
+              "title": "高雄市推展老人福利服務補助要點補助人數",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2019-06-13",
+              "updatedDate": "2026-08-20",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/104291",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/4c08092f-a77a-476d-8fb1-15bd213db17d",
+              "description": "推展老人福利服務補助要點補助人數",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：老人）",
+              "matchedKeywords": [
+                "老人"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "104340",
+              "title": "高雄市老人修繕住屋補助申請人數",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2019-06-13",
+              "updatedDate": "2026-08-20",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/104340",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/389974a9-f9f4-42ab-9ebd-611f23917ee8",
+              "description": "老人修繕住屋補助申請人數",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：老人）",
+              "matchedKeywords": [
+                "老人"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "kaohsiung-2022-2022-pol-18",
+          "title": "多元文化共榮發展",
+          "content": "加強原鄉建設；保存及發揚原住民、客家、眷村文化；建構新住民服務網絡。",
+          "category": "文化",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年高雄市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "104317",
+              "title": "高雄市文化局補助或委託辦理之各項論壇、研討會參加人數",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2019-06-13",
+              "updatedDate": "2026-07-24",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/104317",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/e7cf39be-54b3-4a4c-9036-f8a426d19772",
+              "description": "文化局補助或委託辦理之各項論壇、研討會參加人數",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化）",
+              "matchedKeywords": [
+                "文化"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "46953",
+              "title": "高雄市客家社團會員性別統計",
+              "publisher": "高雄市政府客家事務委員會",
+              "publishedDate": "2017-05-31",
+              "updatedDate": "2025-06-30",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/46953",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/f4d659d3-ffe8-49ff-a2cf-e951e343d4cf",
+              "description": "客家社團會員性別統計",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：客家）",
+              "matchedKeywords": [
+                "客家"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "46841",
+              "title": "高雄市政府客家事務委員會委員性別統計",
+              "publisher": "高雄市政府客家事務委員會",
+              "publishedDate": "2017-06-20",
+              "updatedDate": "2025-06-30",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/46841",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/c1d0b32f-bf4b-485c-8b57-edf81119efe0",
+              "description": "高雄市政府客家事務委員會歷屆委員性別統計",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：客家）",
+              "matchedKeywords": [
+                "客家"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "kaohsiung-2022-2022-pol-19",
+          "title": "營造友善動物城市",
+          "content": "成立府層級動保協調會報；增加動檢員人力及預算；持續推動友善動物遊憩空間。",
+          "category": "環境",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年高雄市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "47003",
+              "title": "高雄市動物保護處「為毛小孩找一個家」公益櫥窗計畫合作店家目錄",
+              "publisher": "高雄市政府農業局",
+              "publishedDate": "2017-05-23",
+              "updatedDate": "2025-06-30",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/47003",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/3b63178e-365e-4dc3-8ebf-c0b81feaa73b",
+              "description": "提供為毛小孩找一個家公益櫥窗計畫合作店家目錄",
+              "matchMethod": "領域與關鍵字自動比對（領域：環境；比對關鍵字：動物）",
+              "matchedKeywords": [
+                "動物"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "100818",
+              "title": "高雄市GMP動物用藥廠名冊",
+              "publisher": "高雄市政府農業局",
+              "publishedDate": "2019-04-08",
+              "updatedDate": "2025-09-25",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/100818",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/a37121b6-5fdb-466b-87dc-181976cba555",
+              "description": "高雄市通過GMP動物用藥廠資料，動物用藥廠。",
+              "matchMethod": "領域與關鍵字自動比對（領域：環境；比對關鍵字：動物）",
+              "matchedKeywords": [
+                "動物"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "143381",
+              "title": "高雄市107年各區里長報修件數統計-按報修類別分",
+              "publisher": "高雄市政府民政局",
+              "publishedDate": "2021-07-18",
+              "updatedDate": "2025-09-24",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/143381",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/f5d7f192-3c42-4ad7-9ab4-1feb47dce744",
+              "description": "區別、總件數、處理中、已完成、道路不平、路燈故障、公園或人行道或行道樹、溝蓋或人孔蓋、積水或污水管、環境髒亂、噪音或污染、風景區維護、交通號誌、交通違規或路霸或妨害安寧、電力相關、自來水相關、動物保護",
+              "matchMethod": "領域與關鍵字自動比對（領域：環境；比對關鍵字：動物）",
+              "matchedKeywords": [
+                "動物"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "kaohsiung-2022-2022-pol-20",
+          "title": "開源節流堅守財政紀律",
+          "content": "積極招商、推動民間參與公共建設，市政建設推行兼顧財政紀律。",
+          "category": "其他",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年高雄市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": []
+        }
+      ],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年直轄市長選舉（高雄市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/05cc7b904c7a30cc7c88d5b10898c98e/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "4f9c64c708b10bbee8ff568fcc3529b8",
+      "typeId": "BEL",
+      "subjectId": "C1",
+      "legislatorTypeId": "00",
+      "electionName": "高雄市第3屆市長補選",
+      "electionYear": 2020,
+      "voteDate": "2020-08-15",
+      "office": "高雄市市長",
+      "constituency": "高雄市",
+      "isElected": true,
+      "votes": 671804,
+      "votePercent": 70.03,
+      "turnoutPercent": 41.83,
+      "validVotes": 959242,
+      "invalidVotes": 3584,
+      "totalVotesCast": 962826,
+      "electorate": 2301597,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 120930,
+          "name": "陳其邁",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 671804,
+          "votePercent": 70.03,
+          "isElected": true,
+          "birthYear": "1964",
+          "education": "碩士"
+        },
+        {
+          "candNo": 3,
+          "candId": 120932,
+          "name": "李眉蓁",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 248478,
+          "votePercent": 25.9,
+          "isElected": false,
+          "birthYear": "1979",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 120931,
+          "name": "吳益政",
+          "partyName": "台灣民眾黨",
+          "partyCode": 350,
+          "partyColor": "#80CED4",
+          "votes": 38960,
+          "votePercent": 4.06,
+          "isElected": false,
+          "birthYear": "1963",
+          "education": "碩士"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 高雄市第3屆市長補選（高雄市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/C1/00/4f9c64c708b10bbee8ff568fcc3529b8/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "a0222f6529a3ff2192a1a04f209eaac3",
+      "typeId": "ELC",
+      "subjectId": "C1",
+      "legislatorTypeId": "00",
+      "electionName": "107年直轄市長選舉",
+      "electionYear": 2018,
+      "voteDate": "2018-11-24",
+      "office": "高雄市市長",
+      "constituency": "高雄市",
+      "isElected": false,
+      "votes": 742239,
+      "votePercent": 44.79,
+      "turnoutPercent": 73.54,
+      "validVotes": 1656907,
+      "invalidVotes": 20743,
+      "totalVotesCast": 1677650,
+      "electorate": 2281338,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 83,
+          "name": "韓國瑜",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 892545,
+          "votePercent": 53.86,
+          "isElected": true,
+          "birthYear": "1957",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 84,
+          "name": "陳其邁",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 742239,
+          "votePercent": 44.79,
+          "isElected": false,
+          "birthYear": "1964",
+          "education": "碩士"
+        },
+        {
+          "candNo": 4,
+          "candId": 86,
+          "name": "蘇盈貴",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 14125,
+          "votePercent": 0.85,
+          "isElected": false,
+          "birthYear": "1958",
+          "education": "博士"
+        },
+        {
+          "candNo": 3,
+          "candId": 85,
+          "name": "璩美鳳",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 7998,
+          "votePercent": 0.48,
+          "isElected": false,
+          "birthYear": "1966",
+          "education": "碩士"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 107 年高雄市市長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年直轄市長選舉（高雄市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/a0222f6529a3ff2192a1a04f209eaac3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "dbf33acb7a3fdbef8add05a981734a75",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第05屆立法委員選舉 - 區域",
+      "electionYear": 2001,
+      "voteDate": "2001-12-01",
+      "office": "區域立法委員",
+      "constituency": "高雄市第01選舉區",
+      "isElected": true,
+      "votes": 56550,
+      "votePercent": 14.49,
+      "turnoutPercent": 65.68,
+      "validVotes": 390190,
+      "invalidVotes": 3875,
+      "totalVotesCast": 394065,
+      "electorate": 600021,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 5377,
+          "name": "林進興",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 58019,
+          "votePercent": 14.87,
+          "isElected": true,
+          "birthYear": "1953",
+          "education": null
+        },
+        {
+          "candNo": 8,
+          "candId": 5391,
+          "name": "陳其邁",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 56550,
+          "votePercent": 14.49,
+          "isElected": true,
+          "birthYear": "1964",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 5379,
+          "name": "蘇盈貴",
+          "partyName": "台灣團結聯盟",
+          "partyCode": 95,
+          "partyColor": "#D2AF79",
+          "votes": 44415,
+          "votePercent": 11.38,
+          "isElected": true,
+          "birthYear": "1958",
+          "education": null
+        },
+        {
+          "candNo": 10,
+          "candId": 5395,
+          "name": "羅世雄",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 33517,
+          "votePercent": 8.59,
+          "isElected": true,
+          "birthYear": "1969",
+          "education": null
+        },
+        {
+          "candNo": 7,
+          "candId": 5389,
+          "name": "江綺雯",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 31108,
+          "votePercent": 7.97,
+          "isElected": true,
+          "birthYear": "1949",
+          "education": null
+        },
+        {
+          "candNo": 13,
+          "candId": 5401,
+          "name": "朱星羽",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 29198,
+          "votePercent": 7.48,
+          "isElected": true,
+          "birthYear": "1956",
+          "education": null
+        },
+        {
+          "candNo": 9,
+          "candId": 5393,
+          "name": "楊色玉",
+          "partyName": "親民黨",
+          "partyCode": 90,
+          "partyColor": "#F68D55",
+          "votes": 26887,
+          "votePercent": 6.89,
+          "isElected": false,
+          "birthYear": "1959",
+          "education": null
+        },
+        {
+          "candNo": 11,
+          "candId": 5397,
+          "name": "林壽山",
+          "partyName": "親民黨",
+          "partyCode": 90,
+          "partyColor": "#F68D55",
+          "votes": 25906,
+          "votePercent": 6.64,
+          "isElected": false,
+          "birthYear": "1953",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 5385,
+          "name": "曾長發",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 23507,
+          "votePercent": 6.02,
+          "isElected": false,
+          "birthYear": "1943",
+          "education": null
+        },
+        {
+          "candNo": 17,
+          "candId": 5409,
+          "name": "梅再興",
+          "partyName": "親民黨",
+          "partyCode": 90,
+          "partyColor": "#F68D55",
+          "votes": 17949,
+          "votePercent": 4.6,
+          "isElected": false,
+          "birthYear": "1956",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 5381,
+          "name": "謝啟大",
+          "partyName": "新黨",
+          "partyCode": 74,
+          "partyColor": "#F4D625",
+          "votes": 15172,
+          "votePercent": 3.89,
+          "isElected": false,
+          "birthYear": "1949",
+          "education": null
+        },
+        {
+          "candNo": 14,
+          "candId": 5403,
+          "name": "葉耀鵬",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 9569,
+          "votePercent": 2.45,
+          "isElected": false,
+          "birthYear": "1942",
+          "education": null
+        },
+        {
+          "candNo": 15,
+          "candId": 5405,
+          "name": "王天競",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 7827,
+          "votePercent": 2.01,
+          "isElected": false,
+          "birthYear": "1947",
+          "education": null
+        },
+        {
+          "candNo": 16,
+          "candId": 5407,
+          "name": "黃萬閎",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 5029,
+          "votePercent": 1.29,
+          "isElected": false,
+          "birthYear": "1956",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 5383,
+          "name": "林錦煌",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 4168,
+          "votePercent": 1.07,
+          "isElected": false,
+          "birthYear": "1960",
+          "education": null
+        },
+        {
+          "candNo": 6,
+          "candId": 5387,
+          "name": "趙念渭",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 971,
+          "votePercent": 0.25,
+          "isElected": false,
+          "birthYear": "1956",
+          "education": null
+        },
+        {
+          "candNo": 12,
+          "candId": 5399,
+          "name": "劉明松",
+          "partyName": "建國黨",
+          "partyCode": 82,
+          "partyColor": "#CDCDCD",
+          "votes": 398,
+          "votePercent": 0.1,
+          "isElected": false,
+          "birthYear": "1950",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第05屆立法委員選舉 - 區域（高雄市第01選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/dbf33acb7a3fdbef8add05a981734a75/A/02_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "b09574a77dbe889722955d9fd9f3cb6b",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第04屆立法委員選舉 - 區域",
+      "electionYear": 1998,
+      "voteDate": "1998-12-05",
+      "office": "區域立法委員",
+      "constituency": "高雄市第01選舉區",
+      "isElected": true,
+      "votes": 98553,
+      "votePercent": 22.44,
+      "turnoutPercent": 80.51,
+      "validVotes": 439114,
+      "invalidVotes": 8169,
+      "totalVotesCast": 447283,
+      "electorate": 555547,
+      "candidates": [
+        {
+          "candNo": 3,
+          "candId": 4961,
+          "name": "陳其邁",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 98553,
+          "votePercent": 22.44,
+          "isElected": true,
+          "birthYear": "1964",
+          "education": null
+        },
+        {
+          "candNo": 7,
+          "candId": 4965,
+          "name": "黃昭順",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 72328,
+          "votePercent": 16.47,
+          "isElected": true,
+          "birthYear": "1953",
+          "education": null
+        },
+        {
+          "candNo": 8,
+          "candId": 4966,
+          "name": "朱星羽",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 57619,
+          "votePercent": 13.12,
+          "isElected": true,
+          "birthYear": "1956",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 4960,
+          "name": "劉憲同",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 52343,
+          "votePercent": 11.92,
+          "isElected": true,
+          "birthYear": "1952",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 4959,
+          "name": "王天競",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 51982,
+          "votePercent": 11.84,
+          "isElected": true,
+          "birthYear": "1947",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 4963,
+          "name": "李慶雄",
+          "partyName": "建國黨",
+          "partyCode": 82,
+          "partyColor": "#CDCDCD",
+          "votes": 48182,
+          "votePercent": 10.97,
+          "isElected": true,
+          "birthYear": "1938",
+          "education": null
+        },
+        {
+          "candNo": 11,
+          "candId": 4969,
+          "name": "林郁方",
+          "partyName": "新黨",
+          "partyCode": 74,
+          "partyColor": "#F4D625",
+          "votes": 43159,
+          "votePercent": 9.83,
+          "isElected": false,
+          "birthYear": "1951",
+          "education": null
+        },
+        {
+          "candNo": 6,
+          "candId": 4964,
+          "name": "姚立明",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 8637,
+          "votePercent": 1.97,
+          "isElected": false,
+          "birthYear": "1952",
+          "education": null
+        },
+        {
+          "candNo": 9,
+          "candId": 4967,
+          "name": "朱建華",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 4148,
+          "votePercent": 0.94,
+          "isElected": false,
+          "birthYear": "1967",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 4962,
+          "name": "盧慶瑞",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1628,
+          "votePercent": 0.37,
+          "isElected": false,
+          "birthYear": "1953",
+          "education": null
+        },
+        {
+          "candNo": 10,
+          "candId": 4968,
+          "name": "劉瑞山",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 535,
+          "votePercent": 0.12,
+          "isElected": false,
+          "birthYear": "1951",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第04屆立法委員選舉 - 區域（高雄市第01選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/b09574a77dbe889722955d9fd9f3cb6b/A/02_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "6237bc063b6f73a057e6fc4a0d857f54",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第03屆立法委員選舉 - 區域",
+      "electionYear": 1995,
+      "voteDate": "1995-12-02",
+      "office": "區域立法委員",
+      "constituency": "高雄市第01選舉區",
+      "isElected": true,
+      "votes": 38367,
+      "votePercent": 10.6,
+      "turnoutPercent": 72.42,
+      "validVotes": 361828,
+      "invalidVotes": 5200,
+      "totalVotesCast": 367028,
+      "electorate": 506789,
+      "candidates": [
+        {
+          "candNo": 8,
+          "candId": 4652,
+          "name": "李必賢",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 55385,
+          "votePercent": 15.31,
+          "isElected": true,
+          "birthYear": "1947",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 4638,
+          "name": "朱高正",
+          "partyName": "新黨",
+          "partyCode": 74,
+          "partyColor": "#F4D625",
+          "votes": 45936,
+          "votePercent": 12.7,
+          "isElected": true,
+          "birthYear": "1954",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 4640,
+          "name": "黃昭順",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 42571,
+          "votePercent": 11.77,
+          "isElected": true,
+          "birthYear": "1953",
+          "education": null
+        },
+        {
+          "candNo": 7,
+          "candId": 4650,
+          "name": "陳其邁",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 38367,
+          "votePercent": 10.6,
+          "isElected": true,
+          "birthYear": "1964",
+          "education": null
+        },
+        {
+          "candNo": 11,
+          "candId": 4658,
+          "name": "王天競",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 38054,
+          "votePercent": 10.52,
+          "isElected": true,
+          "birthYear": "1947",
+          "education": null
+        },
+        {
+          "candNo": 10,
+          "candId": 4656,
+          "name": "朱星羽",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 37453,
+          "votePercent": 10.35,
+          "isElected": true,
+          "birthYear": "1956",
+          "education": null
+        },
+        {
+          "candNo": 9,
+          "candId": 4654,
+          "name": "李慶雄",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 35009,
+          "votePercent": 9.68,
+          "isElected": false,
+          "birthYear": "1938",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 4642,
+          "name": "葉耀鵬",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 31670,
+          "votePercent": 8.75,
+          "isElected": false,
+          "birthYear": "1942",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 4644,
+          "name": "趙幸男",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 25039,
+          "votePercent": 6.92,
+          "isElected": false,
+          "birthYear": "1944",
+          "education": null
+        },
+        {
+          "candNo": 12,
+          "candId": 4660,
+          "name": "蘇盈貴",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 9822,
+          "votePercent": 2.71,
+          "isElected": false,
+          "birthYear": "1958",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 4646,
+          "name": "鄭德耀",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 2041,
+          "votePercent": 0.56,
+          "isElected": false,
+          "birthYear": "1951",
+          "education": null
+        },
+        {
+          "candNo": 6,
+          "candId": 4648,
+          "name": "曾景亮",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 481,
+          "votePercent": 0.13,
+          "isElected": false,
+          "birthYear": "1949",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第03屆立法委員選舉 - 區域（高雄市第01選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/6237bc063b6f73a057e6fc4a0d857f54/A/02_000_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "高雄市市長",
+      "organization": "高雄市政府",
+      "periodText": "2022-12-25 ～ 2026-12-25（法定任期）",
+      "startDate": "2022-12-25",
+      "endDate": "2026-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年直轄市長選舉（高雄市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/05cc7b904c7a30cc7c88d5b10898c98e/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "民主進步黨主席",
+      "organization": "中華民國",
+      "periodText": "2022-11-30 ～ 2023-01-18",
+      "startDate": "2022-11-30",
+      "endDate": "2023-01-18",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5090717) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5090717",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "高雄市市長",
+      "organization": "高雄市政府",
+      "periodText": "2020-12-25 ～ 2024-12-25（法定任期）",
+      "startDate": "2020-12-25",
+      "endDate": "2024-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 高雄市第3屆市長補選（高雄市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/C1/00/4f9c64c708b10bbee8ff568fcc3529b8/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "高雄市市長",
+      "organization": "高雄市政府",
+      "periodText": "2020-08-24 ～ 2022-12-24",
+      "startDate": "2020-08-24",
+      "endDate": "2022-12-24",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5090717) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5090717",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "行政院副院長",
+      "organization": "中華民國",
+      "periodText": "2019-01-14 ～ 2020-06-19",
+      "startDate": "2019-01-14",
+      "endDate": "2020-06-19",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5090717) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5090717",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "2016-02-01 ～ 2018-11-03",
+      "startDate": "2016-02-01",
+      "endDate": "2018-11-03",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5090717) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5090717",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "2012-02-01 ～ 2016-01-31",
+      "startDate": "2012-02-01",
+      "endDate": "2016-01-31",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5090717) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5090717",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "高雄市市長",
+      "organization": "高雄市",
+      "periodText": "2005-02-01 ～ 2005-09-26",
+      "startDate": "2005-02-01",
+      "endDate": "2005-09-26",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5090717) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5090717",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "政務委員",
+      "organization": "中華民國",
+      "periodText": "2004-05-20 ～ 2005-02-01",
+      "startDate": "2004-05-20",
+      "endDate": "2005-02-01",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5090717) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5090717",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "2002-02-01 ～ 2004-05-20",
+      "startDate": "2002-02-01",
+      "endDate": "2004-05-20",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5090717) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5090717",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "高雄市第01選舉區",
+      "periodText": "2001年當選（詳見選舉紀錄）",
+      "startDate": "2001-12-01",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第05屆立法委員選舉 - 區域（高雄市第01選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/dbf33acb7a3fdbef8add05a981734a75/A/02_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "1999-02-01 ～ 2002-01-31",
+      "startDate": "1999-02-01",
+      "endDate": "2002-01-31",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5090717) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5090717",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "高雄市第01選舉區",
+      "periodText": "1998年當選（詳見選舉紀錄）",
+      "startDate": "1998-12-05",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第04屆立法委員選舉 - 區域（高雄市第01選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/b09574a77dbe889722955d9fd9f3cb6b/A/02_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "立法院",
+      "periodText": "1996-02-01 ～ 1999-01-31",
+      "startDate": "1996-02-01",
+      "endDate": "1999-01-31",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5090717) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5090717",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "高雄市第01選舉區",
+      "periodText": "1995年當選（詳見選舉紀錄）",
+      "startDate": "1995-12-02",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第03屆立法委員選舉 - 區域（高雄市第01選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/6237bc063b6f73a057e6fc4a0d857f54/A/02_000_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "officialDocuments": [
+    {
+      "datasetId": "101171",
+      "title": "高雄市總預算歲出機關別預算總表",
+      "publisher": "高雄市政府主計處",
+      "publishedDate": "2019-04-11",
+      "updatedDate": "2026-09-11",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/101171",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/f2d04bf7-1682-460b-ba89-02f6fb52a5d5",
+      "description": "高雄市總預算歲出機關別預算總表，單位：新臺幣千元，%"
+    },
+    {
+      "datasetId": "101178",
+      "title": "高雄市總預算歲入歲出性質及餘絀簡明比較分析表",
+      "publisher": "高雄市政府主計處",
+      "publishedDate": "2019-04-11",
+      "updatedDate": "2026-08-25",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/101178",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/c6db8c0c-1ae7-41cc-bcea-18c8a3a33f9c",
+      "description": "高雄市總預算歲入歲出性質及餘絀簡明比較分析表，單位：新臺幣千元"
+    },
+    {
+      "datasetId": "101176",
+      "title": "高雄市總預算歲出政事別預算比較總表",
+      "publisher": "高雄市政府主計處",
+      "publishedDate": "2019-04-11",
+      "updatedDate": "2026-06-03",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/101176",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/49f92da9-564f-4f1e-9704-15e3dad06864",
+      "description": "高雄市總預算歲出政事別預算比較總表，單位：新臺幣千元"
+    },
+    {
+      "datasetId": "101175",
+      "title": "高雄市總預算歲出政事別預算總表",
+      "publisher": "高雄市政府主計處",
+      "publishedDate": "2019-04-11",
+      "updatedDate": "2026-06-03",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/101175",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/70835000-f12b-4d78-abfe-12d19026ba1d",
+      "description": "高雄市總預算歲出政事別預算總表，單位：新臺幣千元"
+    },
+    {
+      "datasetId": "101177",
+      "title": "高雄市總預算歲入歲出簡明比較分析表",
+      "publisher": "高雄市政府主計處",
+      "publishedDate": "2019-04-11",
+      "updatedDate": "2026-06-03",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/101177",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/bd07ec4c-ade1-4100-b894-01b1294e778e",
+      "description": "高雄市總預算歲入歲出簡明比較分析表，單位：新臺幣千元"
+    },
+    {
+      "datasetId": "101174",
+      "title": "高雄市總預算歲出機關別預算比較總表",
+      "publisher": "高雄市政府主計處",
+      "publishedDate": "2019-04-11",
+      "updatedDate": "2026-06-03",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/101174",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/6712fdb8-c0ff-4f0c-901f-03023c17e15d",
+      "description": "高雄市總預算歲出機關別預算比較總表，單位：新臺幣千元"
+    },
+    {
+      "datasetId": "78312",
+      "title": "高雄市政府重要施政計畫實施性別影響評估案件一覽表",
+      "publisher": "高雄市政府研究發展考核委員會",
+      "publishedDate": "2018-03-23",
+      "updatedDate": "2025-06-30",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/78312",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/a6d75611-7e95-495b-99ee-1edd8e44cd70",
+      "description": "提供高雄市政府重要施政計畫實施性別影響評估案件一覽表"
+    },
+    {
+      "datasetId": "138049",
+      "title": "違章建築處理大隊施政計畫",
+      "publisher": "高雄市政府工務局",
+      "publishedDate": "2021-03-09",
+      "updatedDate": "2025-06-30",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/138049",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/722f89b8-0611-4b1f-b0dc-069f4dc2d243",
+      "description": "違章建築處理大隊施政計畫資料"
+    },
+    {
+      "datasetId": "47082",
+      "title": "高雄市政府所屬各機關106年度施政計畫列管案件總表",
+      "publisher": "高雄市政府研究發展考核委員會",
+      "publishedDate": "2017-05-17",
+      "updatedDate": "2025-06-30",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/47082",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/b3e8bb28-a06c-4488-8930-913e8337b4f4",
+      "description": "提供高雄市政府所屬各機關106年度施政計畫列管案件總表"
+    },
+    {
+      "datasetId": "87716",
+      "title": "高雄市政府中程施政計畫目標體系",
+      "publisher": "高雄市政府研究發展考核委員會",
+      "publishedDate": "2017-05-17",
+      "updatedDate": "2025-06-30",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/87716",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/3f3f117b-cc2d-453f-901b-38c8fa315605",
+      "description": "提供高雄市政府中程施政計畫"
+    }
+  ],
+  "sources": [
+    {
+      "label": "中央選舉委員會選舉資料庫 — 111年直轄市長選舉（高雄市）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/05cc7b904c7a30cc7c88d5b10898c98e/C/00_000_00_000_0000.json",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 111 年高雄市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "政府資料開放平台 — 高雄市政府開放資料集",
+      "url": "https://data.gov.tw/datasets/search?p=1&size=10&s=_score_desc&rft=%E9%AB%98%E9%9B%84%E5%B8%82",
+      "tier": "official"
+    },
+    {
+      "label": "Wikidata (Q5090717) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q5090717",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

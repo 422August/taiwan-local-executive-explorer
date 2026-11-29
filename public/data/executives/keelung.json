@@ -1,0 +1,618 @@
+{
+  "slug": "keelung",
+  "citySlug": "keelung",
+  "cityName": "基隆市",
+  "cityType": "縣市",
+  "prvCode": "10",
+  "cityCode": "017",
+  "name": "謝國樑",
+  "title": "基隆市市長",
+  "partyName": "中國國民黨",
+  "partyColor": "#6B6BE4",
+  "termStart": "2026-12-25",
+  "termEnd": "2030-12-25",
+  "termNote": null,
+  "latestElectionYear": 2026,
+  "latestVotes": 99915,
+  "latestVotePercent": 51.26,
+  "latestTurnoutPercent": 63.38,
+  "electionYears": [
+    2026,
+    2022,
+    2012,
+    2008,
+    2004
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1%E8%AC%9D%E5%9C%8B%E6%A8%91.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1%E8%AC%9D%E5%9C%8B%E6%A8%91.jpg",
+  "birthYear": "1975",
+  "education": "碩士",
+  "policyCount": 0,
+  "careerCount": 8,
+  "governanceLinkCount": 0,
+  "officialDocCount": 0,
+  "wikidataId": "Q8274088",
+  "socialLinks": [
+    {
+      "platform": "official_site",
+      "label": "基隆市政府官網",
+      "url": "https://www.klcg.gov.tw/",
+      "tier": "official",
+      "sourceUrl": "https://www.klcg.gov.tw/"
+    },
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/hsieh.kuo.liang",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q8274088"
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/channel/UCvUV3Av_wV626FB1-ltmoLQ",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q8274088"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "2026-10017",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "115年縣市長選舉",
+      "electionYear": 2026,
+      "voteDate": "2026-11-28",
+      "office": "基隆市市長",
+      "constituency": "基隆市",
+      "isElected": true,
+      "votes": 99915,
+      "votePercent": 51.26,
+      "turnoutPercent": 63.38,
+      "validVotes": 194905,
+      "invalidVotes": 2164,
+      "totalVotesCast": 197069,
+      "electorate": 310951,
+      "candidates": [
+        {
+          "candNo": 3,
+          "name": "謝國樑",
+          "partyName": "中國國民黨",
+          "partyColor": "#6B6BE4",
+          "votes": 99915,
+          "votePercent": 51.26,
+          "isElected": true
+        },
+        {
+          "candNo": 1,
+          "name": "童子瑋",
+          "partyName": "民主進步黨",
+          "partyColor": "#53A66F",
+          "votes": 92790,
+          "votePercent": 47.61,
+          "isElected": false
+        },
+        {
+          "candNo": 2,
+          "name": "魏造文",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyColor": "#9D9D9D",
+          "votes": 2200,
+          "votePercent": 1.13,
+          "isElected": false
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E5%9F%BA%E9%9A%86%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/2026-keelung-platform.jpg",
+      "bulletinLabel": "中選會 115 年基隆市市長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會 115 年選舉計票資訊（基隆市）",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10017000000000000.html",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "63615098f5afa8ec53159c4a86fc01d3",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "111年縣市長選舉",
+      "electionYear": 2022,
+      "voteDate": "2022-11-26",
+      "office": "基隆市市長",
+      "constituency": "基隆市",
+      "isElected": true,
+      "votes": 96784,
+      "votePercent": 52.92,
+      "turnoutPercent": 60.16,
+      "validVotes": 182893,
+      "invalidVotes": 2348,
+      "totalVotesCast": 185241,
+      "electorate": 307913,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 144860,
+          "name": "謝國樑",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 96784,
+          "votePercent": 52.92,
+          "isElected": true,
+          "birthYear": "1975",
+          "education": "碩士"
+        },
+        {
+          "candNo": 3,
+          "candId": 144862,
+          "name": "蔡適應",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 71354,
+          "votePercent": 39.01,
+          "isElected": false,
+          "birthYear": "1973",
+          "education": "博士"
+        },
+        {
+          "candNo": 2,
+          "candId": 144861,
+          "name": "陳薇仲",
+          "partyName": "時代力量",
+          "partyCode": 267,
+          "partyColor": "#F2CB0D",
+          "votes": 12000,
+          "votePercent": 6.56,
+          "isElected": false,
+          "birthYear": "1990",
+          "education": "大學"
+        },
+        {
+          "candNo": 5,
+          "candId": 144864,
+          "name": "黃希賢",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 2136,
+          "votePercent": 1.17,
+          "isElected": false,
+          "birthYear": "1965",
+          "education": "碩士"
+        },
+        {
+          "candNo": 4,
+          "candId": 144863,
+          "name": "曾國民",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 619,
+          "votePercent": 0.34,
+          "isElected": false,
+          "birthYear": "1962",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/111%E5%B9%B4/01%E7%B4%99%E6%9C%AC%E5%85%AC%E5%A0%B1/%E5%9F%BA%E9%9A%86%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/2022-keelung-platform.jpg",
+      "bulletinLabel": "中選會 111 年基隆市市長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年縣市長選舉（基隆市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "081e3c257ceca0979fd3f92797ce4b8a",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第08屆立法委員選舉 - 區域",
+      "electionYear": 2012,
+      "voteDate": "2012-01-14",
+      "office": "區域立法委員",
+      "constituency": "基隆市基隆市選舉區",
+      "isElected": true,
+      "votes": 110196,
+      "votePercent": 52.39,
+      "turnoutPercent": 72.37,
+      "validVotes": 210321,
+      "invalidVotes": 3020,
+      "totalVotesCast": 213341,
+      "electorate": 294776,
+      "candidates": [
+        {
+          "candNo": 3,
+          "candId": 6703,
+          "name": "謝國樑",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 110196,
+          "votePercent": 52.39,
+          "isElected": true,
+          "birthYear": "1975",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 6701,
+          "name": "林右昌",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 84487,
+          "votePercent": 40.17,
+          "isElected": false,
+          "birthYear": "1971",
+          "education": "碩士"
+        },
+        {
+          "candNo": 4,
+          "candId": 6704,
+          "name": "張耿輝",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 12332,
+          "votePercent": 5.86,
+          "isElected": false,
+          "birthYear": "1961",
+          "education": "高中(職)"
+        },
+        {
+          "candNo": 2,
+          "candId": 6702,
+          "name": "黃小陵",
+          "partyName": "人民民主陣線",
+          "partyCode": 10199,
+          "partyColor": "#CDCDCD",
+          "votes": 2599,
+          "votePercent": 1.23,
+          "isElected": false,
+          "birthYear": "1970",
+          "education": "大學"
+        },
+        {
+          "candNo": 5,
+          "candId": 6705,
+          "name": "周一成",
+          "partyName": "台灣主義黨",
+          "partyCode": 10166,
+          "partyColor": "#CDCDCD",
+          "votes": 707,
+          "votePercent": 0.33,
+          "isElected": false,
+          "birthYear": "1958",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第08屆立法委員選舉 - 區域（基隆市基隆市選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/A/06_013_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "92981c3de397c3821d2d3688ca494021",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第07屆立法委員選舉 - 區域",
+      "electionYear": 2008,
+      "voteDate": "2008-01-12",
+      "office": "區域立法委員",
+      "constituency": "基隆市基隆市選舉區",
+      "isElected": true,
+      "votes": 98926,
+      "votePercent": 67.79,
+      "turnoutPercent": 51.01,
+      "validVotes": 145930,
+      "invalidVotes": 2348,
+      "totalVotesCast": 148278,
+      "electorate": 290672,
+      "candidates": [
+        {
+          "candNo": 4,
+          "candId": 187215,
+          "name": "謝國樑",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 98926,
+          "votePercent": 67.79,
+          "isElected": true,
+          "birthYear": "1975",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 187212,
+          "name": "游祥耀",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 41709,
+          "votePercent": 28.58,
+          "isElected": false,
+          "birthYear": "1952",
+          "education": "大學"
+        },
+        {
+          "candNo": 3,
+          "candId": 187214,
+          "name": "王醒之",
+          "partyName": "綠黨",
+          "partyCode": 79,
+          "partyColor": "#66CC66",
+          "votes": 3426,
+          "votePercent": 2.34,
+          "isElected": false,
+          "birthYear": "1972",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 187213,
+          "name": "呂貞中",
+          "partyName": "公民黨",
+          "partyCode": 73,
+          "partyColor": "#CDCDCD",
+          "votes": 1869,
+          "votePercent": 1.28,
+          "isElected": false,
+          "birthYear": "1973",
+          "education": "碩士"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第07屆立法委員選舉 - 區域（基隆市基隆市選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/A/10_017_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "d36526e5df9fd2ca60c91b0efba2cbf9",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第06屆立法委員選舉 - 區域",
+      "electionYear": 2004,
+      "voteDate": "2004-12-11",
+      "office": "區域立法委員",
+      "constituency": "基隆市基隆市選舉區",
+      "isElected": true,
+      "votes": 52840,
+      "votePercent": 35.07,
+      "turnoutPercent": 53.18,
+      "validVotes": 150669,
+      "invalidVotes": 1247,
+      "totalVotesCast": 151916,
+      "electorate": 285671,
+      "candidates": [
+        {
+          "candNo": 3,
+          "candId": 186885,
+          "name": "謝國樑",
+          "partyName": "親民黨",
+          "partyCode": 90,
+          "partyColor": "#F68D55",
+          "votes": 52840,
+          "votePercent": 35.07,
+          "isElected": true,
+          "birthYear": "1975",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 186884,
+          "name": "徐少萍",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 36073,
+          "votePercent": 23.94,
+          "isElected": true,
+          "birthYear": "1941",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 186883,
+          "name": "王拓",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 34129,
+          "votePercent": 22.65,
+          "isElected": true,
+          "birthYear": "1944",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 186887,
+          "name": "王東暉",
+          "partyName": "台灣團結聯盟",
+          "partyCode": 95,
+          "partyColor": "#D2AF79",
+          "votes": 21370,
+          "votePercent": 14.18,
+          "isElected": false,
+          "birthYear": "1956",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 186886,
+          "name": "呂美玲",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 6257,
+          "votePercent": 4.15,
+          "isElected": false,
+          "birthYear": "1964",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第06屆立法委員選舉 - 區域（基隆市基隆市選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/A/10_017_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [
+    {
+      "themeId": "0c9a61dffc8ad81942c1bf934846172e",
+      "title": "基隆市第19屆市長謝國樑罷免案",
+      "voteDate": "2024-10-13",
+      "result": "未通過",
+      "sourceUrl": "https://db.cec.gov.tw/ElecTable/Recall?dataType=tickets&typeId=RCL&subjectId=C2&legisId=00&themeId=0c9a61dffc8ad81942c1bf934846172e&dataLevel=C&prvCode=10&cityCode=017&areaCode=00&deptCode=000&liCode=0000"
+    }
+  ],
+  "career": [
+    {
+      "role": "基隆市市長",
+      "organization": "基隆市政府",
+      "periodText": "2026-12-25 ～ 2030-12-25（法定任期）",
+      "startDate": "2026-12-25",
+      "endDate": "2030-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會 115 年選舉計票資訊（基隆市）",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10017000000000000.html",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "基隆市市長",
+      "organization": "基隆市政府",
+      "periodText": "2022-12-25 ～ 2026-12-25（法定任期）",
+      "startDate": "2022-12-25",
+      "endDate": "2026-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年縣市長選舉（基隆市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "2012-02-01 ～ 2016-01-31",
+      "startDate": "2012-02-01",
+      "endDate": "2016-01-31",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8274088) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8274088",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "基隆市基隆市選舉區",
+      "periodText": "2012年當選（詳見選舉紀錄）",
+      "startDate": "2012-01-14",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第08屆立法委員選舉 - 區域（基隆市基隆市選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/A/06_013_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "立法院",
+      "periodText": "2008-02-01 ～ 2012-01-31",
+      "startDate": "2008-02-01",
+      "endDate": "2012-01-31",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8274088) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8274088",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "基隆市基隆市選舉區",
+      "periodText": "2008年當選（詳見選舉紀錄）",
+      "startDate": "2008-01-12",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第07屆立法委員選舉 - 區域（基隆市基隆市選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/A/10_017_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "立法院",
+      "periodText": "2005-02-01 ～ 2008-01-31",
+      "startDate": "2005-02-01",
+      "endDate": "2008-01-31",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8274088) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8274088",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "基隆市基隆市選舉區",
+      "periodText": "2004年當選（詳見選舉紀錄）",
+      "startDate": "2004-12-11",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第06屆立法委員選舉 - 區域（基隆市基隆市選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/A/10_017_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "officialDocuments": [],
+  "sources": [
+    {
+      "label": "中央選舉委員會 115 年選舉計票資訊（基隆市）",
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10017000000000000.html",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 115 年基隆市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E5%9F%BA%E9%9A%86%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "Wikidata (Q8274088) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q8274088",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

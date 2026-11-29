@@ -1,0 +1,596 @@
+{
+  "slug": "penghu",
+  "citySlug": "penghu",
+  "cityName": "澎湖縣",
+  "cityType": "縣市",
+  "prvCode": "10",
+  "cityCode": "016",
+  "name": "陳振中",
+  "title": "澎湖縣縣長",
+  "partyName": "中國國民黨",
+  "partyColor": "#6B6BE4",
+  "termStart": "2026-12-25",
+  "termEnd": "2030-12-25",
+  "termNote": null,
+  "latestElectionYear": 2026,
+  "latestVotes": 21832,
+  "latestVotePercent": 42.24,
+  "latestTurnoutPercent": 57.08,
+  "electionYears": [
+    2026,
+    2022,
+    2018,
+    2014,
+    2009,
+    2005
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%AC%AC19%E5%B1%86%E8%AD%B0%E5%93%A1%EF%BC%9A%E9%99%B3%E6%8C%AF%E4%B8%AD.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%AC%AC19%E5%B1%86%E8%AD%B0%E5%93%A1%EF%BC%9A%E9%99%B3%E6%8C%AF%E4%B8%AD.jpg",
+  "birthYear": "1963",
+  "education": "大學",
+  "policyCount": 0,
+  "careerCount": 8,
+  "governanceLinkCount": 0,
+  "officialDocCount": 0,
+  "wikidataId": "Q69956299",
+  "socialLinks": [
+    {
+      "platform": "official_site",
+      "label": "澎湖縣政府官網",
+      "url": "https://www.penghu.gov.tw/",
+      "tier": "official",
+      "sourceUrl": "https://www.penghu.gov.tw/"
+    },
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/chen.zhen.zhong.67701",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q69956299"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "2026-10016",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "115年縣市長選舉",
+      "electionYear": 2026,
+      "voteDate": "2026-11-28",
+      "office": "澎湖縣縣長",
+      "constituency": "澎湖縣",
+      "isElected": true,
+      "votes": 21832,
+      "votePercent": 42.24,
+      "turnoutPercent": 57.08,
+      "validVotes": 51688,
+      "invalidVotes": 1003,
+      "totalVotesCast": 52691,
+      "electorate": 92310,
+      "candidates": [
+        {
+          "candNo": 5,
+          "name": "陳振中",
+          "partyName": "中國國民黨",
+          "partyColor": "#6B6BE4",
+          "votes": 21832,
+          "votePercent": 42.24,
+          "isElected": true
+        },
+        {
+          "candNo": 4,
+          "name": "吳淑瑾",
+          "partyName": "民主進步黨",
+          "partyColor": "#53A66F",
+          "votes": 16198,
+          "votePercent": 31.34,
+          "isElected": false
+        },
+        {
+          "candNo": 3,
+          "name": "葉竹林",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyColor": "#9D9D9D",
+          "votes": 10313,
+          "votePercent": 19.95,
+          "isElected": false
+        },
+        {
+          "candNo": 1,
+          "name": "許智富",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyColor": "#9D9D9D",
+          "votes": 2106,
+          "votePercent": 4.07,
+          "isElected": false
+        },
+        {
+          "candNo": 2,
+          "name": "周倪安",
+          "partyName": "台聯黨",
+          "partyColor": "#6B7280",
+          "votes": 790,
+          "votePercent": 1.53,
+          "isElected": false
+        },
+        {
+          "candNo": 6,
+          "name": "陳盡川",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyColor": "#9D9D9D",
+          "votes": 449,
+          "votePercent": 0.87,
+          "isElected": false
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/2026-penghu-platform.jpg",
+      "bulletinLabel": "中選會 115 年澎湖縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會 115 年選舉計票資訊（澎湖縣）",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10016000000000000.html",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "664d46a37f4f38296ad0b9d0f24adab4",
+      "typeId": "ELC",
+      "subjectId": "D2",
+      "legislatorTypeId": "00",
+      "electionName": "111年鄉鎮市長選舉",
+      "electionYear": 2022,
+      "voteDate": "2022-11-26",
+      "office": "鄉鎮市長",
+      "constituency": "澎湖縣湖西鄉",
+      "isElected": true,
+      "votes": 4670,
+      "votePercent": 62.26,
+      "turnoutPercent": 58.54,
+      "validVotes": 7501,
+      "invalidVotes": 372,
+      "totalVotesCast": 7873,
+      "electorate": 13448,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 159371,
+          "name": "陳振中",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 4670,
+          "votePercent": 62.26,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": "大學"
+        },
+        {
+          "candNo": 1,
+          "candId": 159370,
+          "name": "洪添英",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 2831,
+          "votePercent": 37.74,
+          "isElected": false,
+          "birthYear": "1953",
+          "education": "碩士"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年鄉鎮市長選舉（澎湖縣湖西鄉）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/664d46a37f4f38296ad0b9d0f24adab4/D/10_016_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "0863f605f58b84d598be62fabc0b3a7f",
+      "typeId": "ELC",
+      "subjectId": "T2",
+      "legislatorTypeId": "T1",
+      "electionName": "107年縣市議員選舉 - 區域",
+      "electionYear": 2018,
+      "voteDate": "2018-11-24",
+      "office": "縣市議員",
+      "constituency": "澎湖縣第02選舉區",
+      "isElected": true,
+      "votes": 1750,
+      "votePercent": 22.53,
+      "turnoutPercent": 65.08,
+      "validVotes": 7767,
+      "invalidVotes": 250,
+      "totalVotesCast": 8017,
+      "electorate": 12318,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 23271,
+          "name": "陳振中",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 1750,
+          "votePercent": 22.53,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": "大學"
+        },
+        {
+          "candNo": 4,
+          "candId": 23274,
+          "name": "許育愷",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1640,
+          "votePercent": 21.11,
+          "isElected": true,
+          "birthYear": "1965",
+          "education": "專科"
+        },
+        {
+          "candNo": 3,
+          "candId": 23273,
+          "name": "蔡清續",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 1607,
+          "votePercent": 20.69,
+          "isElected": true,
+          "birthYear": "1957",
+          "education": "專科"
+        },
+        {
+          "candNo": 5,
+          "candId": 23275,
+          "name": "陳進兩",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1422,
+          "votePercent": 18.3,
+          "isElected": false,
+          "birthYear": "1953",
+          "education": "高中(職)"
+        },
+        {
+          "candNo": 2,
+          "candId": 23272,
+          "name": "成萬貫",
+          "partyName": "無黨團結聯盟",
+          "partyCode": 106,
+          "partyColor": "#CC6688",
+          "votes": 1348,
+          "votePercent": 17.35,
+          "isElected": false,
+          "birthYear": "1961",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年縣市議員選舉 - 區域（澎湖縣第02選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/0863f605f58b84d598be62fabc0b3a7f/A/10_016_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "11316a6845489f12a74b9a505e5212ab",
+      "typeId": "ELC",
+      "subjectId": "T2",
+      "legislatorTypeId": "T1",
+      "electionName": "103年縣市議員選舉 - 區域",
+      "electionYear": 2014,
+      "voteDate": "2014-11-29",
+      "office": "縣市議員",
+      "constituency": "澎湖縣第02選舉區",
+      "isElected": true,
+      "votes": 1958,
+      "votePercent": 26.77,
+      "turnoutPercent": 64.67,
+      "validVotes": 7312,
+      "invalidVotes": 295,
+      "totalVotesCast": 7607,
+      "electorate": 11762,
+      "candidates": [
+        {
+          "candNo": 3,
+          "candId": 22301,
+          "name": "成萬貫",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 2209,
+          "votePercent": 30.21,
+          "isElected": true,
+          "birthYear": "1961",
+          "education": "大學"
+        },
+        {
+          "candNo": 4,
+          "candId": 22302,
+          "name": "陳振中",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 1958,
+          "votePercent": 26.77,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 22300,
+          "name": "歐陽洲",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1797,
+          "votePercent": 24.57,
+          "isElected": true,
+          "birthYear": "1972",
+          "education": "專科"
+        },
+        {
+          "candNo": 1,
+          "candId": 22299,
+          "name": "蔡清續",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1348,
+          "votePercent": 18.43,
+          "isElected": false,
+          "birthYear": "1957",
+          "education": "專科"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年縣市議員選舉 - 區域（澎湖縣第02選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/11316a6845489f12a74b9a505e5212ab/A/10_016_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "7c61e665a3315cc23d1c4b7896e6b0fb",
+      "typeId": "ELC",
+      "subjectId": "D2",
+      "legislatorTypeId": "00",
+      "electionName": "98年鄉鎮市長選舉",
+      "electionYear": 2009,
+      "voteDate": "2009-12-05",
+      "office": "鄉鎮市長",
+      "constituency": "澎湖縣湖西鄉",
+      "isElected": true,
+      "votes": 5551,
+      "votePercent": 100.0,
+      "turnoutPercent": 60.16,
+      "validVotes": 5551,
+      "invalidVotes": 887,
+      "totalVotesCast": 6438,
+      "electorate": 10701,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 197154,
+          "name": "陳振中",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 5551,
+          "votePercent": 100.0,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 98年鄉鎮市長選舉（澎湖縣湖西鄉）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/7c61e665a3315cc23d1c4b7896e6b0fb/D/10_016_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "01d4e5b37a39e04e65f1f7ab79cc5be4",
+      "typeId": "ELC",
+      "subjectId": "D2",
+      "legislatorTypeId": "00",
+      "electionName": "94年鄉鎮市長選舉",
+      "electionYear": 2005,
+      "voteDate": "2005-12-03",
+      "office": "鄉鎮市長",
+      "constituency": "澎湖縣湖西鄉",
+      "isElected": true,
+      "votes": 4155,
+      "votePercent": 61.06,
+      "turnoutPercent": 70.37,
+      "validVotes": 6805,
+      "invalidVotes": 264,
+      "totalVotesCast": 7069,
+      "electorate": 10045,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 201091,
+          "name": "陳振中",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 4155,
+          "votePercent": 61.06,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 201090,
+          "name": "許蘭香",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 99,
+          "partyColor": "#9D9D9D",
+          "votes": 2650,
+          "votePercent": 38.94,
+          "isElected": false,
+          "birthYear": "1966",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 94年鄉鎮市長選舉（澎湖縣湖西鄉）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/D/10_016_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "澎湖縣縣長",
+      "organization": "澎湖縣政府",
+      "periodText": "2026-12-25 ～ 2030-12-25（法定任期）",
+      "startDate": "2026-12-25",
+      "endDate": "2030-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會 115 年選舉計票資訊（澎湖縣）",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10016000000000000.html",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "鄉鎮市長",
+      "organization": "澎湖縣湖西鄉",
+      "periodText": "2022年當選（詳見選舉紀錄）",
+      "startDate": "2022-11-26",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年鄉鎮市長選舉（澎湖縣湖西鄉）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/664d46a37f4f38296ad0b9d0f24adab4/D/10_016_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "澎湖縣議員",
+      "organization": "澎湖縣議會",
+      "periodText": "2018-12-25 ～ 2022-12-24",
+      "startDate": "2018-12-25",
+      "endDate": "2022-12-24",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q69956299) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q69956299",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "縣市議員",
+      "organization": "澎湖縣第02選舉區",
+      "periodText": "2018年當選（詳見選舉紀錄）",
+      "startDate": "2018-11-24",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年縣市議員選舉 - 區域（澎湖縣第02選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/0863f605f58b84d598be62fabc0b3a7f/A/10_016_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "澎湖縣議員",
+      "organization": "澎湖縣議會",
+      "periodText": "2014-12-25 ～ 2018-12-24",
+      "startDate": "2014-12-25",
+      "endDate": "2018-12-24",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q69956299) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q69956299",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "縣市議員",
+      "organization": "澎湖縣第02選舉區",
+      "periodText": "2014年當選（詳見選舉紀錄）",
+      "startDate": "2014-11-29",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年縣市議員選舉 - 區域（澎湖縣第02選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/11316a6845489f12a74b9a505e5212ab/A/10_016_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "鄉鎮市長",
+      "organization": "澎湖縣湖西鄉",
+      "periodText": "2009年當選（詳見選舉紀錄）",
+      "startDate": "2009-12-05",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 98年鄉鎮市長選舉（澎湖縣湖西鄉）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/7c61e665a3315cc23d1c4b7896e6b0fb/D/10_016_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "鄉鎮市長",
+      "organization": "澎湖縣湖西鄉",
+      "periodText": "2005年當選（詳見選舉紀錄）",
+      "startDate": "2005-12-03",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 94年鄉鎮市長選舉（澎湖縣湖西鄉）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/D/10_016_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "officialDocuments": [],
+  "sources": [
+    {
+      "label": "中央選舉委員會 115 年選舉計票資訊（澎湖縣）",
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10016000000000000.html",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 115 年澎湖縣縣長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "Wikidata (Q69956299) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q69956299",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

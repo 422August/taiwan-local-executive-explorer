@@ -1,0 +1,32 @@
+name: Automated Official Data Refresh
+
+on:
+  schedule:
+    - cron: '0 2 * * 1' # Every Monday at 02:00 UTC (10:00 CST)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r scripts/requirements.txt
+      - run: python scripts/build_data.py --catalog ""
+      - run: python scripts/validate_data.py
+      - name: Commit updated data if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/ public/bulletins/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(data): automated refresh from CEC, data.gov.tw & Wikidata"
+            git push
+          else
+            echo "No data changes detected."
+          fi

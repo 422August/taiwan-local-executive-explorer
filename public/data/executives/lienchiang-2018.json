@@ -1,0 +1,382 @@
+{
+  "slug": "lienchiang-2018",
+  "citySlug": "lienchiang",
+  "cityName": "連江縣",
+  "cityType": "縣市",
+  "prvCode": "09",
+  "cityCode": "007",
+  "name": "劉增應",
+  "title": "連江縣縣長",
+  "partyName": "中國國民黨",
+  "partyColor": "#6B6BE4",
+  "termStart": "2018-12-25",
+  "termEnd": "2022-12-25",
+  "termNote": null,
+  "latestElectionYear": 2018,
+  "latestVotes": 4861,
+  "latestVotePercent": 65.61,
+  "latestTurnoutPercent": 71.31,
+  "electionYears": [
+    2018,
+    2014,
+    2009
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%8A%89%E5%A2%9E%E6%87%89%20Liu%20Cheng-ying%20%28cropped%29.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:%E5%8A%89%E5%A2%9E%E6%87%89%20Liu%20Cheng-ying%20%28cropped%29.jpg",
+  "birthYear": "1958",
+  "education": "碩士",
+  "policyCount": 0,
+  "careerCount": 2,
+  "governanceLinkCount": 0,
+  "officialDocCount": 7,
+  "wikidataId": "Q18612457",
+  "socialLinks": [
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/1571724343041507",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q18612457"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "f75e94cad2958f8764f9d090e72b5567",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "107年縣市長選舉",
+      "electionYear": 2018,
+      "voteDate": "2018-11-24",
+      "office": "連江縣縣長",
+      "constituency": "連江縣",
+      "isElected": true,
+      "votes": 4861,
+      "votePercent": 65.61,
+      "turnoutPercent": 71.31,
+      "validVotes": 7408,
+      "invalidVotes": 274,
+      "totalVotesCast": 7682,
+      "electorate": 10773,
+      "candidates": [
+        {
+          "candNo": 4,
+          "candId": 282,
+          "name": "劉增應",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 4861,
+          "votePercent": 65.61,
+          "isElected": true,
+          "birthYear": "1958",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 280,
+          "name": "朱秀珍",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1284,
+          "votePercent": 17.33,
+          "isElected": false,
+          "birthYear": "1966",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 279,
+          "name": "蘇柏豪",
+          "partyName": "樹黨",
+          "partyCode": 259,
+          "partyColor": "#B4D100",
+          "votes": 927,
+          "votePercent": 12.51,
+          "isElected": false,
+          "birthYear": "1986",
+          "education": "大學"
+        },
+        {
+          "candNo": 3,
+          "candId": 281,
+          "name": "魏耀乾",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 336,
+          "votePercent": 4.53,
+          "isElected": false,
+          "birthYear": "1950",
+          "education": "碩士"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/107%E5%B9%B4/19%E9%80%A3%E6%B1%9F%E7%B8%A3/81413_%E9%80%A3%E6%B1%9F%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 107 年連江縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年縣市長選舉（連江縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/f75e94cad2958f8764f9d090e72b5567/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "4d5371ae79267a6fd9bb78199c636cfb",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "103年縣市長選舉",
+      "electionYear": 2014,
+      "voteDate": "2014-11-29",
+      "office": "連江縣縣長",
+      "constituency": "連江縣",
+      "isElected": true,
+      "votes": 4385,
+      "votePercent": 66.24,
+      "turnoutPercent": 67.05,
+      "validVotes": 6619,
+      "invalidVotes": 113,
+      "totalVotesCast": 6732,
+      "electorate": 10040,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 213,
+          "name": "劉增應",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 4385,
+          "votePercent": 66.24,
+          "isElected": true,
+          "birthYear": "1958",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 214,
+          "name": "楊綏生",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 2234,
+          "votePercent": 33.75,
+          "isElected": false,
+          "birthYear": "1954",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/103%E5%B9%B4/22%E9%80%A3%E6%B1%9F%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 103 年連江縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年縣市長選舉（連江縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/4d5371ae79267a6fd9bb78199c636cfb/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "ca9356e2d1cdde43ef4f7115f4898bf5",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "98年縣市長選舉",
+      "electionYear": 2009,
+      "voteDate": "2009-12-05",
+      "office": "連江縣縣長",
+      "constituency": "連江縣",
+      "isElected": false,
+      "votes": 2269,
+      "votePercent": 41.39,
+      "turnoutPercent": 72.25,
+      "validVotes": 5482,
+      "invalidVotes": 79,
+      "totalVotesCast": 5561,
+      "electorate": 7697,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 193317,
+          "name": "楊綏生",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 3135,
+          "votePercent": 57.18,
+          "isElected": true,
+          "birthYear": "1954",
+          "education": "大學"
+        },
+        {
+          "candNo": 3,
+          "candId": 193319,
+          "name": "劉增應",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 2269,
+          "votePercent": 41.39,
+          "isElected": false,
+          "birthYear": "1958",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 193318,
+          "name": "陳財能",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 78,
+          "votePercent": 1.42,
+          "isElected": false,
+          "birthYear": "1965",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 98年縣市長選舉（連江縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/ca9356e2d1cdde43ef4f7115f4898bf5/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "連江縣縣長",
+      "organization": "連江縣政府",
+      "periodText": "2018-12-25 ～ 2022-12-25（法定任期）",
+      "startDate": "2018-12-25",
+      "endDate": "2022-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年縣市長選舉（連江縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/f75e94cad2958f8764f9d090e72b5567/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "連江縣縣長",
+      "organization": "連江縣政府",
+      "periodText": "2014-12-25 ～ 2018-12-25（法定任期）",
+      "startDate": "2014-12-25",
+      "endDate": "2018-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年縣市長選舉（連江縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/4d5371ae79267a6fd9bb78199c636cfb/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "officialDocuments": [
+    {
+      "datasetId": "146419",
+      "title": "連江縣政府111年度施政計畫",
+      "publisher": "連江縣政府",
+      "publishedDate": "2021-11-14",
+      "updatedDate": "2021-11-14",
+      "format": "PDF",
+      "datasetUrl": "https://data.gov.tw/dataset/146419",
+      "downloadUrl": "https://www.matsu.gov.tw/chhtml/adddownloadcount/371030000A/70744?mcfilename=Mcfile&type=D",
+      "description": "本府 111 年施政計畫係參照「行政院施政方針」、「連\n江縣第五期(108-111)離島綜合建設實施方案」、「縣長政見\n與施政理念」，以『健康島嶼、幸福馬祖』為願景，『島嶼\n創生、國際接軌、永續發展』為目標，「連江縣十二年(108-\n119)縣政發展計畫」為藍圖、以「觀光復甦」、「產業升\n級」為主軸、「建構優質生態、生產、生活環境」為原則，\n落實推動各項縣政建設，並加強開拓結合民間資源，滿足縣\n民需求，策進縣府橫向、縱向溝通機制，落實以民為主之理\n念，打造連江縣成為充滿幸福、"
+    },
+    {
+      "datasetId": "94569",
+      "title": "107年施政計畫報告",
+      "publisher": "連江縣政府",
+      "publishedDate": "2018-12-07",
+      "updatedDate": "2018-12-07",
+      "format": "PDF",
+      "datasetUrl": "https://data.gov.tw/dataset/94569",
+      "downloadUrl": "https://www.matsu.gov.tw/upload/f-20180301143816.pdf",
+      "description": "107年施政計畫報告"
+    },
+    {
+      "datasetId": "94536",
+      "title": "107年施政計畫報告預算核定版",
+      "publisher": "連江縣政府",
+      "publishedDate": "2018-12-07",
+      "updatedDate": "2018-12-07",
+      "format": "PDF",
+      "datasetUrl": "https://data.gov.tw/dataset/94536",
+      "downloadUrl": "https://www.matsu.gov.tw/upload/f-20180307093715.pdf",
+      "description": "107年施政計畫報告預算核定版"
+    },
+    {
+      "datasetId": "94526",
+      "title": "107年施政計畫報告預算",
+      "publisher": "連江縣政府",
+      "publishedDate": "2018-11-06",
+      "updatedDate": "2018-11-06",
+      "format": "PDF",
+      "datasetUrl": "https://data.gov.tw/dataset/94526",
+      "downloadUrl": "https://www.matsu.gov.tw/upload/f-20180307093715.pdf",
+      "description": "107年施政計畫報告預算"
+    },
+    {
+      "datasetId": "146939",
+      "title": "歲出機關別決算表",
+      "publisher": "連江縣政府",
+      "publishedDate": "2021-12-09",
+      "updatedDate": "2021-12-09",
+      "format": "PNG",
+      "datasetUrl": "https://data.gov.tw/dataset/146939",
+      "downloadUrl": "https://www.matsuhb.gov.tw/suhbimages/file_excel.png",
+      "description": "決算表"
+    },
+    {
+      "datasetId": "146405",
+      "title": "109年度施政成果",
+      "publisher": "連江縣政府",
+      "publishedDate": "2021-11-14",
+      "updatedDate": "2021-11-14",
+      "format": "PDF",
+      "datasetUrl": "https://data.gov.tw/dataset/146405",
+      "downloadUrl": "https://www.matsu.gov.tw/chhtml/adddownloadcount/371030000A/17263?mcfilename=Mcfile1&type=D",
+      "description": "連江縣政府 109 年度 施政成果報告"
+    },
+    {
+      "datasetId": "94563",
+      "title": "107年度連江縣總預算",
+      "publisher": "連江縣政府",
+      "publishedDate": "2018-12-07",
+      "updatedDate": "2018-12-07",
+      "format": "PDF",
+      "datasetUrl": "https://data.gov.tw/dataset/94563",
+      "downloadUrl": "https://www.matsu.gov.tw/upload/f-20180116085452.pdf",
+      "description": "107年度連江縣總預算"
+    }
+  ],
+  "sources": [
+    {
+      "label": "中央選舉委員會選舉資料庫 — 107年縣市長選舉（連江縣）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/f75e94cad2958f8764f9d090e72b5567/C/00_000_00_000_0000.json",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 107 年連江縣縣長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/107%E5%B9%B4/19%E9%80%A3%E6%B1%9F%E7%B8%A3/81413_%E9%80%A3%E6%B1%9F%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "政府資料開放平台 — 連江縣政府開放資料集",
+      "url": "https://data.gov.tw/datasets/search?p=1&size=10&s=_score_desc&rft=%E9%80%A3%E6%B1%9F%E7%B8%A3",
+      "tier": "official"
+    },
+    {
+      "label": "Wikidata (Q18612457) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q18612457",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

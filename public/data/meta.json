@@ -1,0 +1,39 @@
+{
+  "generatedAt": "2026-11-29T13:22:40Z",
+  "totalExecutives": 59,
+  "availableYears": [
+    2026,
+    2022,
+    2018,
+    2014
+  ],
+  "verifiedLiveEndpointC1": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/05cc7b904c7a30cc7c88d5b10898c98e/C/00_000_00_000_0000.json",
+  "verifiedLiveEndpointC2": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
+  "sources": [
+    {
+      "label": "中選會 115 年選舉計票網站",
+      "url": "https://vote.cec.gov.tw/",
+      "tier": "official"
+    },
+    {
+      "label": "中央選舉委員會選舉資料庫",
+      "url": "https://db.cec.gov.tw/",
+      "tier": "official"
+    },
+    {
+      "label": "中央選舉委員會選舉公報",
+      "url": "https://bulletin.cec.gov.tw/",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "政府資料開放平台",
+      "url": "https://data.gov.tw/",
+      "tier": "official"
+    },
+    {
+      "label": "Wikidata & Wikimedia Commons",
+      "url": "https://query.wikidata.org/",
+      "tier": "third_party"
+    }
+  ]
+}

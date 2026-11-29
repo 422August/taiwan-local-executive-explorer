@@ -1,0 +1,520 @@
+{
+  "slug": "taipei-2018",
+  "citySlug": "taipei",
+  "cityName": "臺北市",
+  "cityType": "直轄市",
+  "prvCode": "63",
+  "cityCode": "000",
+  "name": "柯文哲",
+  "title": "臺北市市長",
+  "partyName": "無黨籍及未經政黨推薦",
+  "partyColor": "#9D9D9D",
+  "termStart": "2018-12-25",
+  "termEnd": "2022-12-25",
+  "termNote": null,
+  "latestElectionYear": 2018,
+  "latestVotes": 3690466,
+  "latestVotePercent": 26.46,
+  "latestTurnoutPercent": 71.86,
+  "electionYears": [
+    2024,
+    2018,
+    2014
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%9F%AF%E6%96%87%E5%93%B2%20IMG%209322-1%20%2814300234412%29%20%28cropped%202%29.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:%E6%9F%AF%E6%96%87%E5%93%B2%20IMG%209322-1%20%2814300234412%29%20%28cropped%202%29.jpg",
+  "birthYear": "1959",
+  "education": "博士",
+  "policyCount": 0,
+  "careerCount": 3,
+  "governanceLinkCount": 0,
+  "officialDocCount": 10,
+  "wikidataId": "Q18113714",
+  "socialLinks": [
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/DoctorKoWJ",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q18113714"
+    },
+    {
+      "platform": "instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/doctorkowj/",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q18113714"
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/channel/UCllMvuz1DIPIoqNnur7_Pig",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q18113714"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "4d83db17c1707e3defae5dc4d4e9c800",
+      "typeId": "ELC",
+      "subjectId": "P0",
+      "legislatorTypeId": "00",
+      "electionName": "第16任總統副總統選舉",
+      "electionYear": 2024,
+      "voteDate": "2024-01-13",
+      "office": "總統、副總統",
+      "constituency": "全國",
+      "isElected": false,
+      "votes": 3690466,
+      "votePercent": 26.46,
+      "turnoutPercent": 71.86,
+      "validVotes": 13947506,
+      "invalidVotes": 100805,
+      "totalVotesCast": 14048311,
+      "electorate": 19548531,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 203251,
+          "name": "賴清德 / 蕭美琴",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 5586019,
+          "votePercent": 40.05,
+          "isElected": true,
+          "birthYear": "1959",
+          "education": "碩士"
+        },
+        {
+          "candNo": 3,
+          "candId": 203253,
+          "name": "侯友宜 / 趙少康",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 4671021,
+          "votePercent": 33.49,
+          "isElected": false,
+          "birthYear": "1957",
+          "education": "博士"
+        },
+        {
+          "candNo": 1,
+          "candId": 203249,
+          "name": "柯文哲 / 吳欣盈",
+          "partyName": "台灣民眾黨",
+          "partyCode": 350,
+          "partyColor": "#80CED4",
+          "votes": 3690466,
+          "votePercent": 26.46,
+          "isElected": false,
+          "birthYear": "1959",
+          "education": "博士"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第16任總統副總統選舉（全國）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/4d83db17c1707e3defae5dc4d4e9c800/N/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "a0222f6529a3ff2192a1a04f209eaac3",
+      "typeId": "ELC",
+      "subjectId": "C1",
+      "legislatorTypeId": "00",
+      "electionName": "107年直轄市長選舉",
+      "electionYear": 2018,
+      "voteDate": "2018-11-24",
+      "office": "臺北市市長",
+      "constituency": "臺北市",
+      "isElected": true,
+      "votes": 580663,
+      "votePercent": 41.06,
+      "turnoutPercent": 65.95,
+      "validVotes": 1413870,
+      "invalidVotes": 13355,
+      "totalVotesCast": 1427225,
+      "electorate": 2164155,
+      "candidates": [
+        {
+          "candNo": 4,
+          "candId": 81,
+          "name": "柯文哲",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 580663,
+          "votePercent": 41.06,
+          "isElected": true,
+          "birthYear": "1959",
+          "education": "博士"
+        },
+        {
+          "candNo": 2,
+          "candId": 79,
+          "name": "丁守中",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 577096,
+          "votePercent": 40.81,
+          "isElected": false,
+          "birthYear": "1954",
+          "education": "博士"
+        },
+        {
+          "candNo": 3,
+          "candId": 80,
+          "name": "姚文智",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 244342,
+          "votePercent": 17.28,
+          "isElected": false,
+          "birthYear": "1965",
+          "education": "碩士"
+        },
+        {
+          "candNo": 5,
+          "candId": 82,
+          "name": "李錫錕",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 6158,
+          "votePercent": 0.43,
+          "isElected": false,
+          "birthYear": "1947",
+          "education": "博士"
+        },
+        {
+          "candNo": 1,
+          "candId": 78,
+          "name": "吳蕚洋",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 5611,
+          "votePercent": 0.39,
+          "isElected": false,
+          "birthYear": "1960",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 107 年臺北市市長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年直轄市長選舉（臺北市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/a0222f6529a3ff2192a1a04f209eaac3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "45ca615ee3ff7b12238c79783524bd8f",
+      "typeId": "ELC",
+      "subjectId": "C1",
+      "legislatorTypeId": "00",
+      "electionName": "103年直轄市長選舉",
+      "electionYear": 2014,
+      "voteDate": "2014-11-29",
+      "office": "臺北市市長",
+      "constituency": "臺北市",
+      "isElected": true,
+      "votes": 853983,
+      "votePercent": 57.15,
+      "turnoutPercent": 70.46,
+      "validVotes": 1494046,
+      "invalidVotes": 18678,
+      "totalVotesCast": 1512724,
+      "electorate": 2146939,
+      "candidates": [
+        {
+          "candNo": 7,
+          "candId": 64,
+          "name": "柯文哲",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 853983,
+          "votePercent": 57.15,
+          "isElected": true,
+          "birthYear": "1959",
+          "education": "博士"
+        },
+        {
+          "candNo": 6,
+          "candId": 63,
+          "name": "連勝文",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 609932,
+          "votePercent": 40.82,
+          "isElected": false,
+          "birthYear": "1970",
+          "education": "博士"
+        },
+        {
+          "candNo": 2,
+          "candId": 59,
+          "name": "趙衍慶",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 15898,
+          "votePercent": 1.06,
+          "isElected": false,
+          "birthYear": "1936",
+          "education": "其他"
+        },
+        {
+          "candNo": 5,
+          "candId": 62,
+          "name": "馮光遠",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 8080,
+          "votePercent": 0.54,
+          "isElected": false,
+          "birthYear": "1953",
+          "education": "碩士"
+        },
+        {
+          "candNo": 3,
+          "candId": 60,
+          "name": "李宏信",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 2621,
+          "votePercent": 0.17,
+          "isElected": false,
+          "birthYear": "1940",
+          "education": "博士"
+        },
+        {
+          "candNo": 4,
+          "candId": 61,
+          "name": "陳永昌",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1908,
+          "votePercent": 0.12,
+          "isElected": false,
+          "birthYear": "1952",
+          "education": "其他"
+        },
+        {
+          "candNo": 1,
+          "candId": 58,
+          "name": "陳汝斌",
+          "partyName": "三等國民公義人權自救黨",
+          "partyCode": 210,
+          "partyColor": "#CDCDCD",
+          "votes": 1624,
+          "votePercent": 0.1,
+          "isElected": false,
+          "birthYear": "1937",
+          "education": "高中(職)"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/01%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 103 年臺北市市長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年直轄市長選舉（臺北市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/45ca615ee3ff7b12238c79783524bd8f/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "台灣民眾黨主席",
+      "organization": "台灣民眾黨",
+      "periodText": "2019-08-06 ～ 2025-01-01",
+      "startDate": "2019-08-06",
+      "endDate": "2025-01-01",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q18113714) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q18113714",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "臺北市市長",
+      "organization": "臺北市政府",
+      "periodText": "2018-12-25 ～ 2022-12-25（法定任期）",
+      "startDate": "2018-12-25",
+      "endDate": "2022-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年直轄市長選舉（臺北市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/a0222f6529a3ff2192a1a04f209eaac3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "臺北市市長",
+      "organization": "臺北市政府",
+      "periodText": "2014-12-25 ～ 2018-12-25（法定任期）",
+      "startDate": "2014-12-25",
+      "endDate": "2018-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年直轄市長選舉（臺北市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/45ca615ee3ff7b12238c79783524bd8f/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "officialDocuments": [
+    {
+      "datasetId": "134816",
+      "title": "臺北市政府年度施政計畫",
+      "publisher": "臺北市政府研究發展考核委員會",
+      "publishedDate": "2020-12-14",
+      "updatedDate": "2026-11-26",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/134816",
+      "downloadUrl": "https://data.taipei/api/dataset/da295d04-5b84-4f32-b793-6bb29178653b/resource/1d7fb8de-676f-49f0-acb2-3de8d204fb2b/download",
+      "description": "本府各機關就年度內應辦理之事項所編訂之施政計畫"
+    },
+    {
+      "datasetId": "146743",
+      "title": "臺北市政府警察局施政計畫",
+      "publisher": "臺北市政府警察局",
+      "publishedDate": "2021-01-05",
+      "updatedDate": "2026-11-04",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/146743",
+      "downloadUrl": "https://data.taipei/api/dataset/3b2a2bc4-b88e-4f83-b0aa-ff3a420c193f/resource/361e2fec-3280-4ece-9693-f03e1237b73c/download",
+      "description": "警察局施政計畫"
+    },
+    {
+      "datasetId": "132908",
+      "title": "臺北市總預算歲出政事別預算比較總表（資本門）",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-10-13",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132908",
+      "downloadUrl": "https://data.taipei/api/dataset/2d93e360-ebd8-4974-97ae-d5c277276734/resource/e85ae726-3d8e-41d2-b116-6a8728ec134d/download",
+      "description": "總預算歲出政事別預算比較總表（資本門）"
+    },
+    {
+      "datasetId": "132909",
+      "title": "臺北市總預算歲出政事別預算比較總表（經常門）",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-10-13",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132909",
+      "downloadUrl": "https://data.taipei/api/dataset/c9ab1063-20d7-418b-9b4b-3aa5a60e0395/resource/b2e5fc4c-f8bd-4ef0-9e82-c94b3ad06ce0/download",
+      "description": "總預算歲出政事別預算比較總表（經常門）"
+    },
+    {
+      "datasetId": "121470",
+      "title": "社會福利統計_臺北市政府社會局施政計畫",
+      "publisher": "臺北市政府社會局",
+      "publishedDate": "2020-05-04",
+      "updatedDate": "2026-10-13",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/121470",
+      "downloadUrl": "https://data.taipei/api/dataset/19adc309-3655-4d87-af96-b18093a27891/resource/7b3459e8-41ef-4e16-95fa-75349b19ae9d/download",
+      "description": "社會福利統計_施政計畫資料呈現於【社會局局網> 定期報告 > 施政計畫】"
+    },
+    {
+      "datasetId": "132906",
+      "title": "臺北市總預算歲出機關別預算比較總表（經常門）",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-10-13",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132906",
+      "downloadUrl": "https://data.taipei/api/dataset/4f7c9a76-ce18-4e44-a797-99cbcd408c12/resource/abc22f05-4eeb-4f4f-959b-9d40e7d02b4d/download",
+      "description": "總預算歲出機關別預算比較總表（經常門）"
+    },
+    {
+      "datasetId": "132913",
+      "title": "臺北市總預算歲出政事別預算總表",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-10-13",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132913",
+      "downloadUrl": "https://data.taipei/api/dataset/43560c2f-c9d9-4c41-8489-aa31d236ce8a/resource/905845c5-6ca2-40d4-9299-52fa61d0f0c7/download",
+      "description": "總預算歲出政事別預算總表"
+    },
+    {
+      "datasetId": "132920",
+      "title": "臺北市總預算歲入歲出簡明比較分析表",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-10-13",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132920",
+      "downloadUrl": "https://data.taipei/api/dataset/69d3f67e-9628-4090-a723-3fadcdf40c32/resource/e9bf7595-46b9-4395-97ec-14b57965a538/download",
+      "description": "總預算歲入歲出簡明比較分析表（單位：新臺幣千元）"
+    },
+    {
+      "datasetId": "132905",
+      "title": "臺北市總預算歲出機關別預算比較總表（資本門）",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-10-13",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132905",
+      "downloadUrl": "https://data.taipei/api/dataset/220ff3ca-b4ad-49a9-b065-c7db91eee990/resource/2fc3c5a6-ab34-4cbc-b813-ec1eac68a3a7/download",
+      "description": "總預算歲出機關別預算比較總表（資本門）"
+    },
+    {
+      "datasetId": "132919",
+      "title": "臺北市總預算歲入歲出性質及餘絀簡明比較分析表",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-10-13",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132919",
+      "downloadUrl": "https://data.taipei/api/dataset/adf85bb3-3a20-4a13-afaa-5b37f3b2a5bc/resource/c7fde04e-7a8c-4e52-a22b-dd314abbeba3/download",
+      "description": "總預算歲入歲出性質及餘絀簡明比較分析表（單位：新臺幣千元）"
+    }
+  ],
+  "sources": [
+    {
+      "label": "中央選舉委員會選舉資料庫 — 第16任總統副總統選舉（全國）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/4d83db17c1707e3defae5dc4d4e9c800/N/00_000_00_000_0000.json",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 107 年臺北市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "政府資料開放平台 — 臺北市政府開放資料集",
+      "url": "https://data.gov.tw/datasets/search?p=1&size=10&s=_score_desc&rft=%E8%87%BA%E5%8C%97%E5%B8%82",
+      "tier": "official"
+    },
+    {
+      "label": "Wikidata (Q18113714) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q18113714",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

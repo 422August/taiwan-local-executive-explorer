@@ -1,0 +1,382 @@
+{
+  "slug": "yilan-2014",
+  "citySlug": "yilan",
+  "cityName": "宜蘭縣",
+  "cityType": "縣市",
+  "prvCode": "10",
+  "cityCode": "002",
+  "name": "林聰賢",
+  "title": "宜蘭縣縣長",
+  "partyName": "民主進步黨",
+  "partyColor": "#76BC89",
+  "termStart": "2014-12-25",
+  "termEnd": "2018-12-25",
+  "termNote": null,
+  "latestElectionYear": 2014,
+  "latestVotes": 160253,
+  "latestVotePercent": 63.95,
+  "latestTurnoutPercent": 70.46,
+  "electionYears": [
+    2014,
+    2009,
+    2005,
+    2002
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lin%20Tsong-shyan%20at%20Reading%20Ilan%20NIU%202.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:Lin%20Tsong-shyan%20at%20Reading%20Ilan%20NIU%202.jpg",
+  "birthYear": "1962",
+  "education": "碩士",
+  "policyCount": 0,
+  "careerCount": 6,
+  "governanceLinkCount": 0,
+  "officialDocCount": 0,
+  "wikidataId": "Q8349886",
+  "socialLinks": [
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/Yilanashang",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q8349886"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "4d5371ae79267a6fd9bb78199c636cfb",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "103年縣市長選舉",
+      "electionYear": 2014,
+      "voteDate": "2014-11-29",
+      "office": "宜蘭縣縣長",
+      "constituency": "宜蘭縣",
+      "isElected": true,
+      "votes": 160253,
+      "votePercent": 63.95,
+      "turnoutPercent": 70.46,
+      "validVotes": 250573,
+      "invalidVotes": 6715,
+      "totalVotesCast": 257288,
+      "electorate": 365138,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 174,
+          "name": "林聰賢",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 160253,
+          "votePercent": 63.95,
+          "isElected": true,
+          "birthYear": "1962",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 175,
+          "name": "邱淑媞",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 90320,
+          "votePercent": 36.04,
+          "isElected": false,
+          "birthYear": "1962",
+          "education": "博士"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/103%E5%B9%B4/19%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 103 年宜蘭縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年縣市長選舉（宜蘭縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/4d5371ae79267a6fd9bb78199c636cfb/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "ca9356e2d1cdde43ef4f7115f4898bf5",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "98年縣市長選舉",
+      "electionYear": 2009,
+      "voteDate": "2009-12-05",
+      "office": "宜蘭縣縣長",
+      "constituency": "宜蘭縣",
+      "isElected": true,
+      "votes": 133394,
+      "votePercent": 54.25,
+      "turnoutPercent": 70.68,
+      "validVotes": 245863,
+      "invalidVotes": 2843,
+      "totalVotesCast": 248706,
+      "electorate": 351858,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 193327,
+          "name": "林聰賢",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 133394,
+          "votePercent": 54.25,
+          "isElected": true,
+          "birthYear": "1962",
+          "education": "大學"
+        },
+        {
+          "candNo": 2,
+          "candId": 193328,
+          "name": "呂國華",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 112469,
+          "votePercent": 45.74,
+          "isElected": false,
+          "birthYear": "1956",
+          "education": "碩士"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 98年縣市長選舉（宜蘭縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/ca9356e2d1cdde43ef4f7115f4898bf5/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "01d4e5b37a39e04e65f1f7ab79cc5be4",
+      "typeId": "ELC",
+      "subjectId": "D2",
+      "legislatorTypeId": "00",
+      "electionName": "94年鄉鎮市長選舉",
+      "electionYear": 2005,
+      "voteDate": "2005-12-03",
+      "office": "鄉鎮市長",
+      "constituency": "宜蘭縣羅東鎮",
+      "isElected": true,
+      "votes": 22388,
+      "votePercent": 66.84,
+      "turnoutPercent": 67.97,
+      "validVotes": 33496,
+      "invalidVotes": 1006,
+      "totalVotesCast": 34502,
+      "electorate": 50758,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 200412,
+          "name": "林聰賢",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 99,
+          "partyColor": "#9D9D9D",
+          "votes": 22388,
+          "votePercent": 66.84,
+          "isElected": true,
+          "birthYear": "1962",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 200413,
+          "name": "林焄煐",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 11108,
+          "votePercent": 33.16,
+          "isElected": false,
+          "birthYear": "1952",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 94年鄉鎮市長選舉（宜蘭縣羅東鎮）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/D/10_002_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "32b6dc971e2bcdd8d865fbb37c44012b",
+      "typeId": "ELC",
+      "subjectId": "D2",
+      "legislatorTypeId": "00",
+      "electionName": "91年鄉鎮市長選舉",
+      "electionYear": 2002,
+      "voteDate": "2002-01-26",
+      "office": "鄉鎮市長",
+      "constituency": "宜蘭縣羅東鎮",
+      "isElected": true,
+      "votes": 14297,
+      "votePercent": 54.95,
+      "turnoutPercent": 55.49,
+      "validVotes": 26020,
+      "invalidVotes": 427,
+      "totalVotesCast": 26447,
+      "electorate": 47659,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 2534,
+          "name": "林聰賢",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 14297,
+          "votePercent": 54.95,
+          "isElected": true,
+          "birthYear": "1962",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 2535,
+          "name": "陳淑暖",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 6667,
+          "votePercent": 25.62,
+          "isElected": false,
+          "birthYear": "1954",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 2533,
+          "name": "游德全",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 5056,
+          "votePercent": 19.43,
+          "isElected": false,
+          "birthYear": "1941",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 91年鄉鎮市長選舉（宜蘭縣羅東鎮）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/32b6dc971e2bcdd8d865fbb37c44012b/D/03_002_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "農業部部長",
+      "organization": "中華民國",
+      "periodText": "2017-02-08 ～ 2018-12-01",
+      "startDate": "2017-02-08",
+      "endDate": "2018-12-01",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8349886) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8349886",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "宜蘭縣縣長",
+      "organization": "宜蘭縣政府",
+      "periodText": "2014-12-25 ～ 2018-12-25（法定任期）",
+      "startDate": "2014-12-25",
+      "endDate": "2018-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年縣市長選舉（宜蘭縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/4d5371ae79267a6fd9bb78199c636cfb/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "宜蘭縣縣長",
+      "organization": "宜蘭縣政府",
+      "periodText": "2009-12-25 ～ 2013-12-25（法定任期）",
+      "startDate": "2009-12-25",
+      "endDate": "2013-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 98年縣市長選舉（宜蘭縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/ca9356e2d1cdde43ef4f7115f4898bf5/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "宜蘭縣縣長",
+      "organization": "宜蘭縣政府",
+      "periodText": "2009-12-20 ～ 2017-02-07",
+      "startDate": "2009-12-20",
+      "endDate": "2017-02-07",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8349886) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8349886",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "鄉鎮市長",
+      "organization": "宜蘭縣羅東鎮",
+      "periodText": "2005年當選（詳見選舉紀錄）",
+      "startDate": "2005-12-03",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 94年鄉鎮市長選舉（宜蘭縣羅東鎮）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/D/10_002_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "鄉鎮市長",
+      "organization": "宜蘭縣羅東鎮",
+      "periodText": "2002年當選（詳見選舉紀錄）",
+      "startDate": "2002-01-26",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 91年鄉鎮市長選舉（宜蘭縣羅東鎮）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/32b6dc971e2bcdd8d865fbb37c44012b/D/03_002_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "officialDocuments": [],
+  "sources": [
+    {
+      "label": "中央選舉委員會選舉資料庫 — 103年縣市長選舉（宜蘭縣）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/4d5371ae79267a6fd9bb78199c636cfb/C/00_000_00_000_0000.json",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 103 年宜蘭縣縣長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/103%E5%B9%B4/19%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "Wikidata (Q8349886) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q8349886",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

@@ -1,0 +1,1741 @@
+{
+  "slug": "tainan-2022",
+  "citySlug": "tainan",
+  "cityName": "臺南市",
+  "cityType": "直轄市",
+  "prvCode": "67",
+  "cityCode": "000",
+  "name": "黃偉哲",
+  "title": "臺南市市長",
+  "partyName": "民主進步黨",
+  "partyColor": "#76BC89",
+  "termStart": "2022-12-25",
+  "termEnd": "2026-12-25",
+  "termNote": null,
+  "latestElectionYear": 2022,
+  "latestVotes": 433684,
+  "latestVotePercent": 48.8,
+  "latestTurnoutPercent": 58.68,
+  "electionYears": [
+    2022,
+    2018,
+    2016,
+    2012,
+    2008,
+    2004,
+    2002,
+    1996
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Huang%20Wei-cher%20from%20VOA.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:Huang%20Wei-cher%20from%20VOA.jpg",
+  "birthYear": "1963",
+  "education": "碩士",
+  "policyCount": 5,
+  "careerCount": 14,
+  "governanceLinkCount": 15,
+  "officialDocCount": 3,
+  "wikidataId": "Q8348653",
+  "socialLinks": [
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/taiwanweicher",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q8348653"
+    },
+    {
+      "platform": "instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/weiche946/",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q8348653"
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/channel/UCI0g-MeQBe92yzjfVgMw6zQ",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q8348653"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "05cc7b904c7a30cc7c88d5b10898c98e",
+      "typeId": "ELC",
+      "subjectId": "C1",
+      "legislatorTypeId": "00",
+      "electionName": "111年直轄市長選舉",
+      "electionYear": 2022,
+      "voteDate": "2022-11-26",
+      "office": "臺南市市長",
+      "constituency": "臺南市",
+      "isElected": true,
+      "votes": 433684,
+      "votePercent": 48.8,
+      "turnoutPercent": 58.68,
+      "validVotes": 888674,
+      "invalidVotes": 19859,
+      "totalVotesCast": 908533,
+      "electorate": 1548203,
+      "candidates": [
+        {
+          "candNo": 5,
+          "candId": 120958,
+          "name": "黃偉哲",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 433684,
+          "votePercent": 48.8,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": "碩士"
+        },
+        {
+          "candNo": 3,
+          "candId": 120956,
+          "name": "謝龍介",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 387731,
+          "votePercent": 43.63,
+          "isElected": false,
+          "birthYear": "1961",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 120954,
+          "name": "許忠信",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 38697,
+          "votePercent": 4.35,
+          "isElected": false,
+          "birthYear": "1965",
+          "education": "博士"
+        },
+        {
+          "candNo": 2,
+          "candId": 120955,
+          "name": "林義豐",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 24606,
+          "votePercent": 2.77,
+          "isElected": false,
+          "birthYear": "1948",
+          "education": "碩士"
+        },
+        {
+          "candNo": 4,
+          "candId": 120957,
+          "name": "吳炳輝",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 3956,
+          "votePercent": 0.45,
+          "isElected": false,
+          "birthYear": "1967",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/tainan-2022-platform.jpg",
+      "bulletinLabel": "中選會 111 年臺南市市長選舉公報",
+      "policies": [
+        {
+          "id": "tainan-2022-2022-pol-1",
+          "title": "一、永續臺南，宜居首府",
+          "content": "(一)建構水電穩定且循環利用的生活環境，以淨零碳排為路徑邁向國際級宜居城市。(二)兼顧生態與產業發展，推動友善耕作與環境給付，新設工業區規劃公園與生態綠廊。(三)提昇排水整治率，推進下水道工程，因地制宜綜合治水，適應極端氣候挑戰。(四)源頭減少廢棄物，推動畜牧業沼氣發電與再利用，力拚資源回收率提升到7成。",
+          "category": "環境",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺南市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "150240",
+              "title": "臺南市資源回收成果統計(111年)",
+              "publisher": "臺南市政府環境保護局",
+              "publishedDate": "2022-03-01",
+              "updatedDate": "2025-10-08",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/150240",
+              "downloadUrl": "https://soa.tainan.gov.tw/Api/Service/Get/cae96311-4479-4713-865a-218dd9509e44",
+              "description": "本資料集提供臺南市資源回收成果統計資訊。(單位:公斤)",
+              "matchMethod": "領域與關鍵字自動比對（領域：環境；比對關鍵字：環境、回收）",
+              "matchedKeywords": [
+                "環境",
+                "回收"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "137702",
+              "title": "臺南市資源回收成果統計(110年)",
+              "publisher": "臺南市政府環境保護局",
+              "publishedDate": "2021-03-02",
+              "updatedDate": "2025-06-09",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/137702",
+              "downloadUrl": "https://soa.tainan.gov.tw/Api/Service/Get/91cb3399-4f13-4e3f-830d-15eb751ef065",
+              "description": "本資料集提供臺南市資源回收成果統計資訊。(單位:公斤)",
+              "matchMethod": "領域與關鍵字自動比對（領域：環境；比對關鍵字：環境、回收）",
+              "matchedKeywords": [
+                "環境",
+                "回收"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "127656",
+              "title": "臺南市資源回收成果統計(109年)",
+              "publisher": "臺南市政府環境保護局",
+              "publishedDate": "2020-06-29",
+              "updatedDate": "2025-06-09",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/127656",
+              "downloadUrl": "https://soa.tainan.gov.tw/Api/Service/Get/60a2237d-5763-486e-8dd7-633bce8f902d",
+              "description": "本資料集提供臺南市資源回收成果統計資訊。(單位:公斤)",
+              "matchMethod": "領域與關鍵字自動比對（領域：環境；比對關鍵字：環境、回收）",
+              "matchedKeywords": [
+                "環境",
+                "回收"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "tainan-2022-2022-pol-2",
+          "title": "二、活力臺南，全齡照顧",
+          "content": "(一)打造性別友善、族群平等、多元共融、全齡共好的幸福城市。(二)擴增體育場館，發展體育產業和全民運動，辦理大型運動賽事。(三)推動學習數位化，學習三語(母語、英語、程式語言)有資源。(四)營造友善育兒環境，增加夜托、臨托量能，建設共融式特色公園。(五)強化社會安全網，增補社工、警消、心理衛生等人力與設備。(六)充實長照量能，提升醫療照護品質，規劃第三處市立醫院。",
+          "category": "社會福利",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺南市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "166136",
+              "title": "112年臺南市社會救助醫療及看護補助概況",
+              "publisher": "臺南市政府社會局",
+              "publishedDate": "2023-10-17",
+              "updatedDate": "2025-06-10",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/166136",
+              "downloadUrl": "https://soa.tainan.gov.tw/Api/Service/Get/a664e12e-df1b-4908-9451-bcb78b461c4b",
+              "description": "112年臺南市每季社會救助醫療及看護補助概況",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：醫療）",
+              "matchedKeywords": [
+                "醫療"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "157550",
+              "title": "111年臺南市社會救助醫療及看護補助概況",
+              "publisher": "臺南市政府社會局",
+              "publishedDate": "2022-08-24",
+              "updatedDate": "2025-06-10",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/157550",
+              "downloadUrl": "https://data.tainan.gov.tw/File/ResourceCsvDownload/923bc3ca-2de8-43d1-93f1-da61ab3450ff",
+              "description": "111年臺南市每季社會救助醫療及看護補助概況",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：醫療）",
+              "matchedKeywords": [
+                "醫療"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "143004",
+              "title": "臺南市醫療院所數",
+              "publisher": "臺南市政府衛生局",
+              "publishedDate": "2021-06-26",
+              "updatedDate": "2026-10-28",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/143004",
+              "downloadUrl": "https://soa.tainan.gov.tw/Api/Service/Get/6c16b2c8-92b6-49d9-98b5-02966462172c",
+              "description": "提供臺南市醫療院所數",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：醫療、衛生）",
+              "matchedKeywords": [
+                "醫療",
+                "衛生"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "tainan-2022-2022-pol-3",
+          "title": "三、文化臺南，國際聚焦",
+          "content": "(一)邁向臺南400年，再現普羅民遮城及熱蘭遮城等歷史場域，強化考古與文化推廣能量。(二)設置傳統藝術傳承基地，建設鹽份地帶文化中心，啟用原住民創意中心。(三)規劃魅力旅遊地標，打造將軍扇形鹽田、關子嶺景觀、虎頭埤全齡式地景等三大園區，持續建立台南特色農遊品牌。(四)推動大運河計畫，重現府城古航道風采，發展親水生態空間與水上運動風氣。(五)發展台南五大歷史街區，活化歷史建築，傳承文史記憶，振興當地觀光。",
+          "category": "文化",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺南市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "129983",
+              "title": "蕭壠文化園區駐村藝術家資訊",
+              "publisher": "臺南市政府文化局",
+              "publishedDate": "2020-09-08",
+              "updatedDate": "2025-12-30",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/129983",
+              "downloadUrl": "https://soa.tainan.gov.tw/Api/Service/Get/141ce07e-83ff-46c1-98e3-bd82ed2b45fa",
+              "description": "駐村年度、藝術家中英文姓名、國籍、創作類型、藝術家簡介",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化、藝術）",
+              "matchedKeywords": [
+                "文化",
+                "藝術"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "129429",
+              "title": "臺南市文化資產管理處每年各類文化資產維護經費統計資料",
+              "publisher": "臺南市政府文化局",
+              "publishedDate": "2020-08-27",
+              "updatedDate": "2026-09-22",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/129429",
+              "downloadUrl": "https://soa.tainan.gov.tw/Api/Service/Get/23ae89be-d5d8-488a-9459-110b174dfdbc",
+              "description": "臺南市文化資產管理處每年各類文化資產維護經費統計資料。",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化）",
+              "matchedKeywords": [
+                "文化"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "167047",
+              "title": "臺南市文化資產管理處補助私有古物保存維護一覽表",
+              "publisher": "臺南市政府文化局",
+              "publishedDate": "2023-11-28",
+              "updatedDate": "2026-03-06",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/167047",
+              "downloadUrl": "https://soa.tainan.gov.tw/Api/Service/Get/a1fc1372-9d20-4628-a5df-e7d88fa43234",
+              "description": "編號、所屬縣市、申請單位、計畫名稱、核定補助金額、核定補助項目",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化）",
+              "matchedKeywords": [
+                "文化"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "tainan-2022-2022-pol-4",
+          "title": "四、便捷臺南，區域均衡",
+          "content": "(一)完善四橫三縱路網，改善國道交流道及周遭聯絡道路壅塞，持續建設跨區域外環道路。(二)強化大眾運輸，增加小黃公車路線與低地板電動公車，推進鐵路立體化與捷運進度。(三)兼顧防汛與交通，興建農漁水路及產業道路，興建跨溪橋梁與優化堤岸道路。(四)持續新建立體停車場，提升停車格周轉率，運用科技疏導交通瓶頸段。(五)解編閒置用地，加速市地重劃，增設公共設施，強化生活機能。",
+          "category": "交通",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺南市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "102769",
+              "title": "臺南市道路交通事故當事者區分統計",
+              "publisher": "臺南市政府警察局",
+              "publishedDate": "2019-05-28",
+              "updatedDate": "2026-08-31",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/102769",
+              "downloadUrl": "https://soa.tainan.gov.tw/Api/Service/Get/39561b11-7eb0-4bf4-86be-0b5d3b8b2bd0",
+              "description": "統計臺南市道路交通事故當事者區分",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通、道路）",
+              "matchedKeywords": [
+                "交通",
+                "道路"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "98278",
+              "title": "臺南市道路交通事故原因傷亡統計",
+              "publisher": "臺南市政府警察局",
+              "publishedDate": "2018-12-26",
+              "updatedDate": "2026-08-31",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/98278",
+              "downloadUrl": "https://soa.tainan.gov.tw/Api/Service/Get/ce09ae7b-25d6-4d85-91ab-0057c68f6e0b",
+              "description": "統計臺南市道路交通事故原因傷亡",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通、道路）",
+              "matchedKeywords": [
+                "交通",
+                "道路"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "98277",
+              "title": "臺南市舉發違反道路交通管理事件成果",
+              "publisher": "臺南市政府警察局",
+              "publishedDate": "2019-01-15",
+              "updatedDate": "2026-08-19",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/98277",
+              "downloadUrl": "https://soa.tainan.gov.tw/Api/Service/Get/55f53906-5816-441f-a007-02a9b31b66f0",
+              "description": "臺南市舉發違反道路交通管理事件成果資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通、道路）",
+              "matchedKeywords": [
+                "交通",
+                "道路"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "tainan-2022-2022-pol-5",
+          "title": "五、富饒臺南，壯大臺灣",
+          "content": "(一)穩健開發七股科工區，推動柳營科工區第三期擴編，麻豆工業區加速招商。(二)南科三期開發同時提升生活機能，在中西區設置研發基地與產業專區，持續推動工業區立體化發展，吸引高科技與軟體業進駐。(三)沙崙高鐵特區三大發展主軸：型塑資安與先進技術研發基地、建置醫療服務與健康產業園區，推動下一世代的化合物半導體產業聚落。(四)加速農業轉型發展，持續建設農村基礎設施，強化農民生產與異業合作培訓鏈結計劃，三管齊下提升農業競爭力。(五)建造新農業三核心，將將軍漁港設置水產加工運籌中心，玉井設置冷鏈物流中心，新化果菜市場升級為農產物流樞紐。(六)協助在地創業，創造就業機會，為勞工建構安全職場環境，以多元管道落實居住正義。",
+          "category": "經濟與產業",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺南市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "127548",
+              "title": "臺南市地方產業創新研發推動計畫(地方型SBIR)",
+              "publisher": "臺南市政府經濟發展局",
+              "publishedDate": "2020-06-22",
+              "updatedDate": "2026-05-20",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/127548",
+              "downloadUrl": "https://soa.tainan.gov.tw/Api/Service/Get/eb0030ab-c408-4cb3-93a2-30bd12cf38e5",
+              "description": "臺南市地方產業創新研發推動計畫(地方型SBIR) 資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：產業）",
+              "matchedKeywords": [
+                "產業"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "79976",
+              "title": "臺南市104年杜鵑颱風農產業救助資料",
+              "publisher": "臺南市政府農業局",
+              "publishedDate": "2017-12-15",
+              "updatedDate": "2025-07-23",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/79976",
+              "downloadUrl": "https://soa.tainan.gov.tw/Api/Service/Get/d40ebd19-1dc3-4715-8384-09962a4c4be2",
+              "description": "臺南市各區、各里、各地段104年杜鵑颱風農產業救助統計資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：產業、農業）",
+              "matchedKeywords": [
+                "產業",
+                "農業"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "79975",
+              "title": "臺南市104年蘇迪勒颱風農產業救助資料",
+              "publisher": "臺南市政府農業局",
+              "publishedDate": "2017-12-15",
+              "updatedDate": "2025-07-23",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/79975",
+              "downloadUrl": "https://soa.tainan.gov.tw/Api/Service/Get/37fe3f92-3ac5-4e7c-8a63-3f29cc9cb9e2",
+              "description": "臺南市各區、各里、各地段104年蘇迪勒颱風農產業救助統計資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：產業、農業）",
+              "matchedKeywords": [
+                "產業",
+                "農業"
+              ],
+              "tier": "official"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年直轄市長選舉（臺南市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/05cc7b904c7a30cc7c88d5b10898c98e/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "a0222f6529a3ff2192a1a04f209eaac3",
+      "typeId": "ELC",
+      "subjectId": "C1",
+      "legislatorTypeId": "00",
+      "electionName": "107年直轄市長選舉",
+      "electionYear": 2018,
+      "voteDate": "2018-11-24",
+      "office": "臺南市市長",
+      "constituency": "臺南市",
+      "isElected": true,
+      "votes": 367518,
+      "votePercent": 38.01,
+      "turnoutPercent": 64.01,
+      "validVotes": 966670,
+      "invalidVotes": 23534,
+      "totalVotesCast": 990204,
+      "electorate": 1546862,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 92,
+          "name": "黃偉哲",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 367518,
+          "votePercent": 38.01,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 93,
+          "name": "高思博",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 312874,
+          "votePercent": 32.36,
+          "isElected": false,
+          "birthYear": "1968",
+          "education": "博士"
+        },
+        {
+          "candNo": 5,
+          "candId": 96,
+          "name": "陳永和",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 117179,
+          "votePercent": 12.12,
+          "isElected": false,
+          "birthYear": "1960",
+          "education": "高中(職)"
+        },
+        {
+          "candNo": 3,
+          "candId": 94,
+          "name": "林義豐",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 84153,
+          "votePercent": 8.7,
+          "isElected": false,
+          "birthYear": "1948",
+          "education": "碩士"
+        },
+        {
+          "candNo": 4,
+          "candId": 95,
+          "name": "許忠信",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 45168,
+          "votePercent": 4.67,
+          "isElected": false,
+          "birthYear": "1965",
+          "education": "博士"
+        },
+        {
+          "candNo": 6,
+          "candId": 97,
+          "name": "蘇煥智",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 39778,
+          "votePercent": 4.11,
+          "isElected": false,
+          "birthYear": "1956",
+          "education": "碩士"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 107 年臺南市市長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年直轄市長選舉（臺南市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/a0222f6529a3ff2192a1a04f209eaac3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "d6a7beec795ae3988e9f8d5d6615d931",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第09屆立法委員選舉 - 區域",
+      "electionYear": 2016,
+      "voteDate": "2016-01-16",
+      "office": "區域立法委員",
+      "constituency": "臺南市第02選舉區",
+      "isElected": true,
+      "votes": 146414,
+      "votePercent": 76.46,
+      "turnoutPercent": 65.65,
+      "validVotes": 191467,
+      "invalidVotes": 4361,
+      "totalVotesCast": 195828,
+      "electorate": 298294,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 7054,
+          "name": "黃偉哲",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 146414,
+          "votePercent": 76.46,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 7059,
+          "name": "黃耀盛",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 35742,
+          "votePercent": 18.66,
+          "isElected": false,
+          "birthYear": "1974",
+          "education": "碩士"
+        },
+        {
+          "candNo": 4,
+          "candId": 7069,
+          "name": "黃憲清",
+          "partyName": "自由台灣黨",
+          "partyCode": 272,
+          "partyColor": "#CDCDCD",
+          "votes": 4604,
+          "votePercent": 2.4,
+          "isElected": false,
+          "birthYear": "1955",
+          "education": "大學"
+        },
+        {
+          "candNo": 3,
+          "candId": 7064,
+          "name": "黃泯甄",
+          "partyName": "中華統一促進黨",
+          "partyCode": 113,
+          "partyColor": "#707FC2",
+          "votes": 2585,
+          "votePercent": 1.35,
+          "isElected": false,
+          "birthYear": "1975",
+          "education": "大學"
+        },
+        {
+          "candNo": 5,
+          "candId": 7073,
+          "name": "王國棟",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 2122,
+          "votePercent": 1.1,
+          "isElected": false,
+          "birthYear": "1968",
+          "education": "高中(職)"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第09屆立法委員選舉 - 區域（臺南市第02選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d6a7beec795ae3988e9f8d5d6615d931/A/67_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "081e3c257ceca0979fd3f92797ce4b8a",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第08屆立法委員選舉 - 區域",
+      "electionYear": 2012,
+      "voteDate": "2012-01-14",
+      "office": "區域立法委員",
+      "constituency": "臺南市第02選舉區",
+      "isElected": true,
+      "votes": 144399,
+      "votePercent": 68.08,
+      "turnoutPercent": 73.97,
+      "validVotes": 212095,
+      "invalidVotes": 3889,
+      "totalVotesCast": 215984,
+      "electorate": 291977,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 6577,
+          "name": "黃偉哲",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 144399,
+          "votePercent": 68.08,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": "碩士"
+        },
+        {
+          "candNo": 4,
+          "candId": 6590,
+          "name": "周賜海",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 62794,
+          "votePercent": 29.6,
+          "isElected": false,
+          "birthYear": "1958",
+          "education": "大學"
+        },
+        {
+          "candNo": 3,
+          "candId": 6587,
+          "name": "楊士昌",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 2463,
+          "votePercent": 1.16,
+          "isElected": false,
+          "birthYear": "1947",
+          "education": "高中(職)"
+        },
+        {
+          "candNo": 2,
+          "candId": 6582,
+          "name": "詹秋嫻",
+          "partyName": "中華台商愛國黨",
+          "partyCode": 187,
+          "partyColor": "#CDCDCD",
+          "votes": 2439,
+          "votePercent": 1.14,
+          "isElected": false,
+          "birthYear": "1961",
+          "education": "博士"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第08屆立法委員選舉 - 區域（臺南市第02選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/A/04_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "92981c3de397c3821d2d3688ca494021",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第07屆立法委員選舉 - 區域",
+      "electionYear": 2008,
+      "voteDate": "2008-01-12",
+      "office": "區域立法委員",
+      "constituency": "臺南縣第02選舉區",
+      "isElected": true,
+      "votes": 95061,
+      "votePercent": 59.16,
+      "turnoutPercent": 57.24,
+      "validVotes": 160662,
+      "invalidVotes": 2643,
+      "totalVotesCast": 163305,
+      "electorate": 285274,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 187167,
+          "name": "黃偉哲",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 95061,
+          "votePercent": 59.16,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 187166,
+          "name": "李和順",
+          "partyName": "無黨團結聯盟",
+          "partyCode": 106,
+          "partyColor": "#CC6688",
+          "votes": 65601,
+          "votePercent": 40.83,
+          "isElected": false,
+          "birthYear": "1952",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第07屆立法委員選舉 - 區域（臺南縣第02選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/A/10_011_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "d36526e5df9fd2ca60c91b0efba2cbf9",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第06屆立法委員選舉 - 區域",
+      "electionYear": 2004,
+      "voteDate": "2004-12-11",
+      "office": "區域立法委員",
+      "constituency": "臺南縣臺南縣選舉區",
+      "isElected": true,
+      "votes": 43505,
+      "votePercent": 8.56,
+      "turnoutPercent": 61.99,
+      "validVotes": 508166,
+      "invalidVotes": 3874,
+      "totalVotesCast": 512040,
+      "electorate": 825961,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 186828,
+          "name": "侯水盛",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 51289,
+          "votePercent": 10.09,
+          "isElected": true,
+          "birthYear": "1949",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 186831,
+          "name": "鄭國忠",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 50861,
+          "votePercent": 10.01,
+          "isElected": true,
+          "birthYear": "1956",
+          "education": null
+        },
+        {
+          "candNo": 11,
+          "candId": 186838,
+          "name": "李全教",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 48706,
+          "votePercent": 9.58,
+          "isElected": true,
+          "birthYear": "1960",
+          "education": null
+        },
+        {
+          "candNo": 14,
+          "candId": 186841,
+          "name": "李和順",
+          "partyName": "無黨團結聯盟",
+          "partyCode": 106,
+          "partyColor": "#CC6688",
+          "votes": 48634,
+          "votePercent": 9.57,
+          "isElected": true,
+          "birthYear": "1952",
+          "education": null
+        },
+        {
+          "candNo": 12,
+          "candId": 186839,
+          "name": "李俊毅",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 47177,
+          "votePercent": 9.28,
+          "isElected": true,
+          "birthYear": "1959",
+          "education": null
+        },
+        {
+          "candNo": 6,
+          "candId": 186833,
+          "name": "洪玉欽",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 43972,
+          "votePercent": 8.65,
+          "isElected": true,
+          "birthYear": "1943",
+          "education": null
+        },
+        {
+          "candNo": 15,
+          "candId": 186842,
+          "name": "黃偉哲",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 43505,
+          "votePercent": 8.56,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": null
+        },
+        {
+          "candNo": 7,
+          "candId": 186834,
+          "name": "郭添財",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 34555,
+          "votePercent": 6.8,
+          "isElected": false,
+          "birthYear": "1962",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 186830,
+          "name": "葉宜津",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 33724,
+          "votePercent": 6.64,
+          "isElected": true,
+          "birthYear": "1960",
+          "education": null
+        },
+        {
+          "candNo": 13,
+          "candId": 186840,
+          "name": "宋煦光",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 28743,
+          "votePercent": 5.66,
+          "isElected": false,
+          "birthYear": "1953",
+          "education": null
+        },
+        {
+          "candNo": 10,
+          "candId": 186837,
+          "name": "曾信超",
+          "partyName": "台灣團結聯盟",
+          "partyCode": 95,
+          "partyColor": "#D2AF79",
+          "votes": 26066,
+          "votePercent": 5.13,
+          "isElected": false,
+          "birthYear": "1958",
+          "education": null
+        },
+        {
+          "candNo": 9,
+          "candId": 186836,
+          "name": "李錚玲",
+          "partyName": "親民黨",
+          "partyCode": 90,
+          "partyColor": "#F68D55",
+          "votes": 25062,
+          "votePercent": 4.93,
+          "isElected": false,
+          "birthYear": "1958",
+          "education": null
+        },
+        {
+          "candNo": 8,
+          "candId": 186835,
+          "name": "郭秀珠",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 19318,
+          "votePercent": 3.8,
+          "isElected": false,
+          "birthYear": "1959",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 186829,
+          "name": "謝堯政",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 5800,
+          "votePercent": 1.14,
+          "isElected": false,
+          "birthYear": "1969",
+          "education": null
+        },
+        {
+          "candNo": 16,
+          "candId": 186843,
+          "name": "王國棟",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 398,
+          "votePercent": 0.08,
+          "isElected": false,
+          "birthYear": "1968",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 186832,
+          "name": "許高瑞",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 356,
+          "votePercent": 0.07,
+          "isElected": false,
+          "birthYear": "1972",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第06屆立法委員選舉 - 區域（臺南縣臺南縣選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/A/10_011_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "8178fcf3d7aabd51203614f208b75031",
+      "typeId": "ELC",
+      "subjectId": "T2",
+      "legislatorTypeId": "T1",
+      "electionName": "91年縣市議員選舉 - 區域",
+      "electionYear": 2002,
+      "voteDate": "2002-01-26",
+      "office": "縣市議員",
+      "constituency": "臺南縣第10選舉區",
+      "isElected": true,
+      "votes": 5290,
+      "votePercent": 6.73,
+      "turnoutPercent": 49.8,
+      "validVotes": 78583,
+      "invalidVotes": 897,
+      "totalVotesCast": 79480,
+      "electorate": 159605,
+      "candidates": [
+        {
+          "candNo": 20,
+          "candId": 26685,
+          "name": "施重男",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 8316,
+          "votePercent": 10.58,
+          "isElected": true,
+          "birthYear": "1943",
+          "education": null
+        },
+        {
+          "candNo": 14,
+          "candId": 26679,
+          "name": "吳春成",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 6327,
+          "votePercent": 8.05,
+          "isElected": true,
+          "birthYear": "1952",
+          "education": null
+        },
+        {
+          "candNo": 21,
+          "candId": 26686,
+          "name": "郭瑞南",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 6173,
+          "votePercent": 7.86,
+          "isElected": true,
+          "birthYear": "1951",
+          "education": null
+        },
+        {
+          "candNo": 9,
+          "candId": 26674,
+          "name": "黃偉哲",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 5290,
+          "votePercent": 6.73,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": null
+        },
+        {
+          "candNo": 15,
+          "candId": 26680,
+          "name": "康進水",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 4985,
+          "votePercent": 6.34,
+          "isElected": true,
+          "birthYear": "1949",
+          "education": null
+        },
+        {
+          "candNo": 17,
+          "candId": 26682,
+          "name": "王敏星",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 4887,
+          "votePercent": 6.22,
+          "isElected": true,
+          "birthYear": "1965",
+          "education": null
+        },
+        {
+          "candNo": 18,
+          "candId": 26683,
+          "name": "蔡百祿",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 4559,
+          "votePercent": 5.8,
+          "isElected": true,
+          "birthYear": "1956",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 26666,
+          "name": "楊明達",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 4349,
+          "votePercent": 5.53,
+          "isElected": true,
+          "birthYear": "1953",
+          "education": null
+        },
+        {
+          "candNo": 6,
+          "candId": 26671,
+          "name": "周鴻儒",
+          "partyName": "親民黨",
+          "partyCode": 90,
+          "partyColor": "#F68D55",
+          "votes": 4059,
+          "votePercent": 5.17,
+          "isElected": false,
+          "birthYear": "1957",
+          "education": null
+        },
+        {
+          "candNo": 12,
+          "candId": 26677,
+          "name": "顏啟宗",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 3992,
+          "votePercent": 5.08,
+          "isElected": false,
+          "birthYear": "1963",
+          "education": null
+        },
+        {
+          "candNo": 11,
+          "candId": 26676,
+          "name": "林宜瑾",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 3848,
+          "votePercent": 4.9,
+          "isElected": true,
+          "birthYear": "1969",
+          "education": null
+        },
+        {
+          "candNo": 19,
+          "candId": 26684,
+          "name": "陳秋萍",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 3750,
+          "votePercent": 4.77,
+          "isElected": true,
+          "birthYear": "1964",
+          "education": null
+        },
+        {
+          "candNo": 16,
+          "candId": 26681,
+          "name": "謝欣霓",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 3673,
+          "votePercent": 4.67,
+          "isElected": false,
+          "birthYear": "1971",
+          "education": null
+        },
+        {
+          "candNo": 10,
+          "candId": 26675,
+          "name": "楊中成",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 3533,
+          "votePercent": 4.5,
+          "isElected": false,
+          "birthYear": "1958",
+          "education": null
+        },
+        {
+          "candNo": 13,
+          "candId": 26678,
+          "name": "吳雨新",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 3243,
+          "votePercent": 4.13,
+          "isElected": false,
+          "birthYear": "1940",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 26667,
+          "name": "曾齊家",
+          "partyName": "親民黨",
+          "partyCode": 90,
+          "partyColor": "#F68D55",
+          "votes": 2979,
+          "votePercent": 3.79,
+          "isElected": false,
+          "birthYear": "1956",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 26670,
+          "name": "王有瑞",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 2170,
+          "votePercent": 2.76,
+          "isElected": false,
+          "birthYear": "1951",
+          "education": null
+        },
+        {
+          "candNo": 8,
+          "candId": 26673,
+          "name": "陳富華",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 826,
+          "votePercent": 1.05,
+          "isElected": false,
+          "birthYear": "1956",
+          "education": null
+        },
+        {
+          "candNo": 7,
+          "candId": 26672,
+          "name": "林水木",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 732,
+          "votePercent": 0.93,
+          "isElected": false,
+          "birthYear": "1958",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 26668,
+          "name": "黃麗月",
+          "partyName": "臺灣慧行志工黨",
+          "partyCode": 94,
+          "partyColor": "#CDCDCD",
+          "votes": 453,
+          "votePercent": 0.58,
+          "isElected": false,
+          "birthYear": "1941",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 26669,
+          "name": "黃國龍",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 439,
+          "votePercent": 0.56,
+          "isElected": false,
+          "birthYear": "1953",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 91年縣市議員選舉 - 區域（臺南縣第10選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/A/01_011_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "040a6f261826dc8c7f3a8c15c679e4ef",
+      "typeId": "ELC",
+      "subjectId": "N0",
+      "legislatorTypeId": "N1",
+      "electionName": "第03屆國大代表選舉 - 區域",
+      "electionYear": 1996,
+      "voteDate": "1996-03-23",
+      "office": "第03屆國大代表 - 區域",
+      "constituency": "臺南縣第01選舉區",
+      "isElected": true,
+      "votes": 45810,
+      "votePercent": 17.05,
+      "turnoutPercent": 73.39,
+      "validVotes": 268705,
+      "invalidVotes": 8008,
+      "totalVotesCast": 276713,
+      "electorate": 377034,
+      "candidates": [
+        {
+          "candNo": 3,
+          "candId": 7893,
+          "name": "顏耀星",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 47866,
+          "votePercent": 17.81,
+          "isElected": true,
+          "birthYear": "1958",
+          "education": null
+        },
+        {
+          "candNo": 8,
+          "candId": 7903,
+          "name": "黃偉哲",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 45810,
+          "votePercent": 17.05,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": null
+        },
+        {
+          "candNo": 9,
+          "candId": 7905,
+          "name": "楊榮明",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 35641,
+          "votePercent": 13.26,
+          "isElected": true,
+          "birthYear": "1944",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 7897,
+          "name": "謝清文",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 35583,
+          "votePercent": 13.24,
+          "isElected": true,
+          "birthYear": "1942",
+          "education": null
+        },
+        {
+          "candNo": 7,
+          "candId": 7901,
+          "name": "翁興旺",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 32258,
+          "votePercent": 12.0,
+          "isElected": true,
+          "birthYear": "1948",
+          "education": null
+        },
+        {
+          "candNo": 6,
+          "candId": 7899,
+          "name": "洪秀菊",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 29328,
+          "votePercent": 10.91,
+          "isElected": true,
+          "birthYear": "1949",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 7889,
+          "name": "翁章梁",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 27747,
+          "votePercent": 10.33,
+          "isElected": false,
+          "birthYear": "1965",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 7891,
+          "name": "徐志仁",
+          "partyName": "新黨",
+          "partyCode": 74,
+          "partyColor": "#F4D625",
+          "votes": 8687,
+          "votePercent": 3.23,
+          "isElected": false,
+          "birthYear": "1952",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 7895,
+          "name": "劉輝雄",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 5785,
+          "votePercent": 2.15,
+          "isElected": false,
+          "birthYear": "1966",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第03屆國大代表選舉 - 區域（臺南縣第01選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/N0/N1/040a6f261826dc8c7f3a8c15c679e4ef/A/03_011_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "臺南市市長",
+      "organization": "臺南市政府",
+      "periodText": "2022-12-25 ～ 2026-12-25（法定任期）",
+      "startDate": "2022-12-25",
+      "endDate": "2026-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年直轄市長選舉（臺南市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/05cc7b904c7a30cc7c88d5b10898c98e/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "臺南市市長",
+      "organization": "臺南市政府",
+      "periodText": "2018-12-25 ～ 2022-12-25（法定任期）",
+      "startDate": "2018-12-25",
+      "endDate": "2022-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年直轄市長選舉（臺南市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/a0222f6529a3ff2192a1a04f209eaac3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "2016-02-01 ～ 2018-12-25",
+      "startDate": "2016-02-01",
+      "endDate": "2018-12-25",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8348653) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8348653",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "臺南市第02選舉區",
+      "periodText": "2016年當選（詳見選舉紀錄）",
+      "startDate": "2016-01-16",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第09屆立法委員選舉 - 區域（臺南市第02選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d6a7beec795ae3988e9f8d5d6615d931/A/67_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "2012-02-01 ～ 2016-01-31",
+      "startDate": "2012-02-01",
+      "endDate": "2016-01-31",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8348653) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8348653",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "臺南市第02選舉區",
+      "periodText": "2012年當選（詳見選舉紀錄）",
+      "startDate": "2012-01-14",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第08屆立法委員選舉 - 區域（臺南市第02選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/A/04_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "立法院",
+      "periodText": "2008-02-01 ～ 2012-01-31",
+      "startDate": "2008-02-01",
+      "endDate": "2012-01-31",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8348653) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8348653",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "臺南縣第02選舉區",
+      "periodText": "2008年當選（詳見選舉紀錄）",
+      "startDate": "2008-01-12",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第07屆立法委員選舉 - 區域（臺南縣第02選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/A/10_011_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "立法院",
+      "periodText": "2005-02-01 ～ 2008-01-31",
+      "startDate": "2005-02-01",
+      "endDate": "2008-01-31",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8348653) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8348653",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "臺南縣臺南縣選舉區",
+      "periodText": "2004年當選（詳見選舉紀錄）",
+      "startDate": "2004-12-11",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第06屆立法委員選舉 - 區域（臺南縣臺南縣選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/A/10_011_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "臺南縣議員",
+      "organization": "臺南縣議會",
+      "periodText": "2002-03-01 ～ 2005-01-31",
+      "startDate": "2002-03-01",
+      "endDate": "2005-01-31",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8348653) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8348653",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "縣市議員",
+      "organization": "臺南縣第10選舉區",
+      "periodText": "2002年當選（詳見選舉紀錄）",
+      "startDate": "2002-01-26",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 91年縣市議員選舉 - 區域（臺南縣第10選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/A/01_011_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "中華民國國民大會代表",
+      "organization": "中華民國",
+      "periodText": "1996-05-20 ～ 2000-05-19",
+      "startDate": "1996-05-20",
+      "endDate": "2000-05-19",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8348653) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8348653",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "第03屆國大代表 - 區域",
+      "organization": "臺南縣第01選舉區",
+      "periodText": "1996年當選（詳見選舉紀錄）",
+      "startDate": "1996-03-23",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第03屆國大代表選舉 - 區域（臺南縣第01選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/N0/N1/040a6f261826dc8c7f3a8c15c679e4ef/A/03_011_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "officialDocuments": [
+    {
+      "datasetId": "152776",
+      "title": "臺南市政府財政稅務局歲出預算表",
+      "publisher": "臺南市政府財政稅務局",
+      "publishedDate": "2022-05-13",
+      "updatedDate": "2025-06-29",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/152776",
+      "downloadUrl": "https://soa.tainan.gov.tw/Api/Service/Get/1ec55657-677c-4a4d-aca6-2a25d3989d65",
+      "description": "財政稅務局歲出預算表"
+    },
+    {
+      "datasetId": "152779",
+      "title": "臺南市政府財政稅務局110年度歲出預算表",
+      "publisher": "臺南市政府財政稅務局",
+      "publishedDate": "2022-05-13",
+      "updatedDate": "2025-06-09",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/152779",
+      "downloadUrl": "https://data.tainan.gov.tw/File/ResourceCsvDownload/6c4793ba-c2a0-4697-b9db-0bcfddcb9929",
+      "description": "110年度歲出預算表"
+    },
+    {
+      "datasetId": "152777",
+      "title": "臺南市政府財政稅務局歲出決算表",
+      "publisher": "臺南市政府財政稅務局",
+      "publishedDate": "2022-05-13",
+      "updatedDate": "2025-06-09",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/152777",
+      "downloadUrl": "https://soa.tainan.gov.tw/Api/Service/Get/b6ed4b05-adf7-4c8b-aea5-5aeb5b45a10e",
+      "description": "歲出決算表"
+    }
+  ],
+  "sources": [
+    {
+      "label": "中央選舉委員會選舉資料庫 — 111年直轄市長選舉（臺南市）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/05cc7b904c7a30cc7c88d5b10898c98e/C/00_000_00_000_0000.json",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 111 年臺南市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "政府資料開放平台 — 臺南市政府開放資料集",
+      "url": "https://data.gov.tw/datasets/search?p=1&size=10&s=_score_desc&rft=%E8%87%BA%E5%8D%97%E5%B8%82",
+      "tier": "official"
+    },
+    {
+      "label": "Wikidata (Q8348653) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q8348653",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

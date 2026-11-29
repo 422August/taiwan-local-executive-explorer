@@ -1,0 +1,462 @@
+{
+  "slug": "hsinchu-county",
+  "citySlug": "hsinchu-county",
+  "cityName": "新竹縣",
+  "cityType": "縣市",
+  "prvCode": "10",
+  "cityCode": "004",
+  "name": "鄭朝方",
+  "title": "新竹縣縣長",
+  "partyName": "民主進步黨",
+  "partyColor": "#53A66F",
+  "termStart": "2026-12-25",
+  "termEnd": "2030-12-25",
+  "termNote": null,
+  "latestElectionYear": 2026,
+  "latestVotes": 174384,
+  "latestVotePercent": 57.35,
+  "latestTurnoutPercent": 64.69,
+  "electionYears": [
+    2026,
+    2022,
+    2020,
+    2018
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E5%85%AC%E6%89%80%20%E9%84%AD%E6%9C%9D%E6%96%B9.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E5%85%AC%E6%89%80%20%E9%84%AD%E6%9C%9D%E6%96%B9.jpg",
+  "birthYear": "1980",
+  "education": "大學",
+  "policyCount": 0,
+  "careerCount": 3,
+  "governanceLinkCount": 0,
+  "officialDocCount": 0,
+  "wikidataId": "Q16259936",
+  "socialLinks": [
+    {
+      "platform": "official_site",
+      "label": "新竹縣政府官網",
+      "url": "https://www.hsinchu.gov.tw/",
+      "tier": "official",
+      "sourceUrl": "https://www.hsinchu.gov.tw/"
+    },
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/newchange13",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q16259936"
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/channel/UCzjXmEb66RBs42wX4BC3wMA",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q16259936"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "2026-10004",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "115年縣市長選舉",
+      "electionYear": 2026,
+      "voteDate": "2026-11-28",
+      "office": "新竹縣縣長",
+      "constituency": "新竹縣",
+      "isElected": true,
+      "votes": 174384,
+      "votePercent": 57.35,
+      "turnoutPercent": 64.69,
+      "validVotes": 304057,
+      "invalidVotes": 6378,
+      "totalVotesCast": 310435,
+      "electorate": 479908,
+      "candidates": [
+        {
+          "candNo": 1,
+          "name": "鄭朝方",
+          "partyName": "民主進步黨",
+          "partyColor": "#53A66F",
+          "votes": 174384,
+          "votePercent": 57.35,
+          "isElected": true
+        },
+        {
+          "candNo": 2,
+          "name": "徐欣瑩",
+          "partyName": "中國國民黨",
+          "partyColor": "#6B6BE4",
+          "votes": 122785,
+          "votePercent": 40.38,
+          "isElected": false
+        },
+        {
+          "candNo": 3,
+          "name": "朱定瑀",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyColor": "#9D9D9D",
+          "votes": 6888,
+          "votePercent": 2.27,
+          "isElected": false
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/2026-hsinchu-county-platform.jpg",
+      "bulletinLabel": "中選會 115 年新竹縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會 115 年選舉計票資訊（新竹縣）",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10004000000000000.html",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "664d46a37f4f38296ad0b9d0f24adab4",
+      "typeId": "ELC",
+      "subjectId": "D2",
+      "legislatorTypeId": "00",
+      "electionName": "111年鄉鎮市長選舉",
+      "electionYear": 2022,
+      "voteDate": "2022-11-26",
+      "office": "鄉鎮市長",
+      "constituency": "新竹縣竹北市",
+      "isElected": true,
+      "votes": 32563,
+      "votePercent": 40.35,
+      "turnoutPercent": 55.65,
+      "validVotes": 80706,
+      "invalidVotes": 1831,
+      "totalVotesCast": 82537,
+      "electorate": 148305,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 158942,
+          "name": "鄭朝方",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 32563,
+          "votePercent": 40.35,
+          "isElected": true,
+          "birthYear": "1980",
+          "education": "大學"
+        },
+        {
+          "candNo": 4,
+          "candId": 158945,
+          "name": "林為洲",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 25831,
+          "votePercent": 32.01,
+          "isElected": false,
+          "birthYear": "1961",
+          "education": "大學"
+        },
+        {
+          "candNo": 2,
+          "candId": 158943,
+          "name": "郭漢章",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 16962,
+          "votePercent": 21.02,
+          "isElected": false,
+          "birthYear": "1971",
+          "education": "碩士"
+        },
+        {
+          "candNo": 3,
+          "candId": 158944,
+          "name": "林冠年",
+          "partyName": "台灣民眾黨",
+          "partyCode": 350,
+          "partyColor": "#80CED4",
+          "votes": 5350,
+          "votePercent": 6.63,
+          "isElected": false,
+          "birthYear": "1982",
+          "education": "碩士"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年鄉鎮市長選舉（新竹縣竹北市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/664d46a37f4f38296ad0b9d0f24adab4/D/10_004_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "be404784efb488c1004009663c892e18",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第10屆立法委員選舉 - 區域",
+      "electionYear": 2020,
+      "voteDate": "2020-01-11",
+      "office": "區域立法委員",
+      "constituency": "新竹縣第02選舉區",
+      "isElected": false,
+      "votes": 56075,
+      "votePercent": 34.62,
+      "turnoutPercent": 76.51,
+      "validVotes": 161954,
+      "invalidVotes": 2730,
+      "totalVotesCast": 164684,
+      "electorate": 215236,
+      "candidates": [
+        {
+          "candNo": 3,
+          "candId": 7171,
+          "name": "林思銘",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 58575,
+          "votePercent": 36.17,
+          "isElected": true,
+          "birthYear": "1966",
+          "education": "大學"
+        },
+        {
+          "candNo": 4,
+          "candId": 7173,
+          "name": "鄭朝方",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 56075,
+          "votePercent": 34.62,
+          "isElected": false,
+          "birthYear": "1980",
+          "education": "大學"
+        },
+        {
+          "candNo": 7,
+          "candId": 7178,
+          "name": "邱靖雅",
+          "partyName": "國會政黨聯盟",
+          "partyCode": 341,
+          "partyColor": "#4BBA7C",
+          "votes": 22964,
+          "votePercent": 14.18,
+          "isElected": false,
+          "birthYear": "1972",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 7167,
+          "name": "林碩彥",
+          "partyName": "台灣民眾黨",
+          "partyCode": 350,
+          "partyColor": "#80CED4",
+          "votes": 17902,
+          "votePercent": 11.05,
+          "isElected": false,
+          "birthYear": "1976",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 7169,
+          "name": "陳冠宇",
+          "partyName": "綠黨",
+          "partyCode": 79,
+          "partyColor": "#66CC66",
+          "votes": 4121,
+          "votePercent": 2.54,
+          "isElected": false,
+          "birthYear": "1990",
+          "education": "大學"
+        },
+        {
+          "candNo": 6,
+          "candId": 7177,
+          "name": "劉士睿",
+          "partyName": "台灣基進",
+          "partyCode": 303,
+          "partyColor": "#C38071",
+          "votes": 1245,
+          "votePercent": 0.77,
+          "isElected": false,
+          "birthYear": "1985",
+          "education": "大學"
+        },
+        {
+          "candNo": 5,
+          "candId": 7175,
+          "name": "黃秀龍",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1072,
+          "votePercent": 0.66,
+          "isElected": false,
+          "birthYear": "1960",
+          "education": "高中(職)"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第10屆立法委員選舉 - 區域（新竹縣第02選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/be404784efb488c1004009663c892e18/A/10_004_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "f75e94cad2958f8764f9d090e72b5567",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "107年縣市長選舉",
+      "electionYear": 2018,
+      "voteDate": "2018-11-24",
+      "office": "新竹縣縣長",
+      "constituency": "新竹縣",
+      "isElected": false,
+      "votes": 78170,
+      "votePercent": 27.68,
+      "turnoutPercent": 67.95,
+      "validVotes": 282405,
+      "invalidVotes": 8195,
+      "totalVotesCast": 290600,
+      "electorate": 427652,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 215,
+          "name": "楊文科",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 107877,
+          "votePercent": 38.19,
+          "isElected": true,
+          "birthYear": "1951",
+          "education": "碩士"
+        },
+        {
+          "candNo": 4,
+          "candId": 218,
+          "name": "徐欣瑩",
+          "partyName": "民國黨",
+          "partyCode": 268,
+          "partyColor": "#FCC800",
+          "votes": 91190,
+          "votePercent": 32.29,
+          "isElected": false,
+          "birthYear": "1972",
+          "education": "博士"
+        },
+        {
+          "candNo": 3,
+          "candId": 217,
+          "name": "鄭朝方",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 78170,
+          "votePercent": 27.68,
+          "isElected": false,
+          "birthYear": "1980",
+          "education": "大學"
+        },
+        {
+          "candNo": 2,
+          "candId": 216,
+          "name": "葉芳棟",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 5168,
+          "votePercent": 1.82,
+          "isElected": false,
+          "birthYear": "1969",
+          "education": "專科"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/107%E5%B9%B4/07%E6%96%B0%E7%AB%B9%E7%B8%A3/%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 107 年新竹縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年縣市長選舉（新竹縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/f75e94cad2958f8764f9d090e72b5567/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "新竹縣縣長",
+      "organization": "新竹縣政府",
+      "periodText": "2026-12-25 ～ 2030-12-25（法定任期）",
+      "startDate": "2026-12-25",
+      "endDate": "2030-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會 115 年選舉計票資訊（新竹縣）",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10004000000000000.html",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "竹北市市長",
+      "organization": "竹北市",
+      "periodText": "2022-12-25 ～ 至今／未載明",
+      "startDate": "2022-12-25",
+      "endDate": null,
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q16259936) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q16259936",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "鄉鎮市長",
+      "organization": "新竹縣竹北市",
+      "periodText": "2022年當選（詳見選舉紀錄）",
+      "startDate": "2022-11-26",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年鄉鎮市長選舉（新竹縣竹北市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/664d46a37f4f38296ad0b9d0f24adab4/D/10_004_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "officialDocuments": [],
+  "sources": [
+    {
+      "label": "中央選舉委員會 115 年選舉計票資訊（新竹縣）",
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10004000000000000.html",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 115 年新竹縣縣長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "Wikidata (Q16259936) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q16259936",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

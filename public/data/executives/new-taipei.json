@@ -1,0 +1,580 @@
+{
+  "slug": "new-taipei",
+  "citySlug": "new-taipei",
+  "cityName": "新北市",
+  "cityType": "直轄市",
+  "prvCode": "65",
+  "cityCode": "000",
+  "name": "李四川",
+  "title": "新北市市長",
+  "partyName": "中國國民黨",
+  "partyColor": "#6B6BE4",
+  "termStart": "2026-12-25",
+  "termEnd": "2030-12-25",
+  "termNote": null,
+  "latestElectionYear": 2026,
+  "latestVotes": 1120555,
+  "latestVotePercent": 51.21,
+  "latestTurnoutPercent": 64.31,
+  "electionYears": [
+    2026
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%9D%8E%E5%9B%9B%E5%B7%9D%E5%89%AF%E5%B8%82%E9%95%B7.png?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:%E6%9D%8E%E5%9B%9B%E5%B7%9D%E5%89%AF%E5%B8%82%E9%95%B7.png",
+  "birthYear": "1958",
+  "education": null,
+  "policyCount": 9,
+  "careerCount": 3,
+  "governanceLinkCount": 12,
+  "officialDocCount": 10,
+  "wikidataId": "Q19849473",
+  "socialLinks": [
+    {
+      "platform": "official_site",
+      "label": "新北市政府官網",
+      "url": "https://www.ntpc.gov.tw/",
+      "tier": "official",
+      "sourceUrl": "https://www.ntpc.gov.tw/"
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/channel/UCfS5UhHzM8rjH5DnYuVCw5w",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q19849473"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "2026-65000",
+      "typeId": "ELC",
+      "subjectId": "C1",
+      "legislatorTypeId": "00",
+      "electionName": "115年直轄市長選舉",
+      "electionYear": 2026,
+      "voteDate": "2026-11-28",
+      "office": "新北市市長",
+      "constituency": "新北市",
+      "isElected": true,
+      "votes": 1120555,
+      "votePercent": 51.21,
+      "turnoutPercent": 64.31,
+      "validVotes": 2188018,
+      "invalidVotes": 20638,
+      "totalVotesCast": 2208656,
+      "electorate": 3434625,
+      "candidates": [
+        {
+          "candNo": 3,
+          "name": "李四川",
+          "partyName": "中國國民黨",
+          "partyColor": "#6B6BE4",
+          "votes": 1120555,
+          "votePercent": 51.21,
+          "isElected": true
+        },
+        {
+          "candNo": 1,
+          "name": "蘇巧慧",
+          "partyName": "民主進步黨",
+          "partyColor": "#53A66F",
+          "votes": 1055630,
+          "votePercent": 48.25,
+          "isElected": false
+        },
+        {
+          "candNo": 2,
+          "name": "蘇輝湟",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyColor": "#9D9D9D",
+          "votes": 11833,
+          "votePercent": 0.54,
+          "isElected": false
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%96%B0%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/2026-new-taipei-platform.jpg",
+      "bulletinLabel": "中選會 115 年新北市市長選舉公報",
+      "policies": [
+        {
+          "id": "new-taipei-2026-pol-1",
+          "title": "主軸一、軌道建設123",
+          "content": "一加速、兩快線、三連通，完善跨市捷運路網，打造30分鐘雙北核心生活圈。",
+          "category": "交通",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年新北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%96%B0%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "122983",
+              "title": "四環八線興建中捷運路線進度及說明",
+              "publisher": "新北市政府捷運工程局",
+              "publishedDate": "2017-01-23",
+              "updatedDate": "2026-11-05",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/122983",
+              "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/e45acece-f63f-4dba-b174-018d22e0edb7/csv/file",
+              "description": "本計畫係由臺北都會區捷運路網已通車、興建中及規劃中之捷運路線所構成，建設完成後於本市境內建構而成之捷運路網。",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：捷運）",
+              "matchedKeywords": [
+                "捷運"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "122899",
+              "title": "新北市境內捷運路線長度及車站數",
+              "publisher": "新北市政府捷運工程局",
+              "publishedDate": "2017-01-23",
+              "updatedDate": "2026-11-05",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/122899",
+              "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/0582983a-adeb-4c4b-95e1-cbca1e2c50ef/csv/file",
+              "description": "本計畫係由臺北都會區捷運路網已通車、興建中及規劃中之捷運路線所構成，建設完成後於本市境內建構而成之捷運路網。",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：捷運）",
+              "matchedKeywords": [
+                "捷運"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "123080",
+              "title": "捷運工程常見問題",
+              "publisher": "新北市政府捷運工程局",
+              "publishedDate": "2017-01-23",
+              "updatedDate": "2026-11-05",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/123080",
+              "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/f21b1156-bd0f-4fb9-929b-c5fb5fd12c7d/csv/file",
+              "description": "本計畫係由臺北都會區捷運路網已通車、興建中及規劃中之捷運路線所構成，建設完成後於本市境內建構而成之捷運路網。",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：捷運）",
+              "matchedKeywords": [
+                "捷運"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "new-taipei-2026-pol-2",
+          "title": "主軸二、蘆社大橋＋AI科技廊帶",
+          "content": "興建蘆社大橋，串聯北士科、蘆洲、五股，並串接板橋、土城、樹林、新店等科技產業聚落，打造AI科技產業廊帶。",
+          "category": "經濟與產業",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年新北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%96%B0%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "125008",
+              "title": "新北市各行政區產業類別家數",
+              "publisher": "新北市政府經濟發展局",
+              "publishedDate": "2017-05-20",
+              "updatedDate": "2026-10-27",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/125008",
+              "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/64d1441e-eb86-43a8-b7a1-2b6c7de1ee95/csv/file",
+              "description": "各區域產業類別家數",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：產業）",
+              "matchedKeywords": [
+                "產業"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "new-taipei-2026-pol-3",
+          "title": "主軸三、南有巨蛋城、北有科學城",
+          "content": "南打造新北巨蛋城與溪南新都心，北發展淡海科學城，南北雙核心帶動新北升級。",
+          "category": "都市發展",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年新北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%96%B0%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": []
+        },
+        {
+          "id": "new-taipei-2026-pol-4",
+          "title": "主軸四、都更5夠力",
+          "content": "成立都更推動委員會，主動協助、排除障礙、加速更新，讓新北住得更安全。",
+          "category": "都市發展",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年新北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%96%B0%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "122883",
+              "title": "新北市都市更新一般都更核定成果(最新)",
+              "publisher": "新北市政府城鄉發展局",
+              "publishedDate": "2017-07-27",
+              "updatedDate": "2026-08-06",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/122883",
+              "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/60ecc055-2252-4370-bba4-ec64e37c05d5/csv/file",
+              "description": "提供新北市都市更新核定案件名稱、核定日期及相關資訊連結網址",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：都更）",
+              "matchedKeywords": [
+                "都更"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "124001",
+              "title": "新北市都市更新處簡易都更",
+              "publisher": "新北市政府城鄉發展局",
+              "publishedDate": "2016-11-07",
+              "updatedDate": "2025-12-29",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/124001",
+              "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/53a7c195-e069-4f3a-9a88-86d761d9a768/csv/file",
+              "description": "說明簡易都更申辦程序及參考資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：都更）",
+              "matchedKeywords": [
+                "都更"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "new-taipei-2026-pol-5",
+          "title": "主軸五、五大醫療建設",
+          "content": "推動蘆洲醫院、板橋醫療園區、淡海新市鎮醫院、土城醫療園區、擴建恩主公醫院，補足醫療量能，讓市民就近就醫、安心看病。",
+          "category": "社會福利",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年新北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%96%B0%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "124899",
+              "title": "醫療輔具補助",
+              "publisher": "新北市政府衛生局",
+              "publishedDate": "2017-11-06",
+              "updatedDate": "2026-08-19",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/124899",
+              "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/12cd30fa-e7f4-4d8c-9860-e8909b74fbc0/csv/file",
+              "description": "依據身心障礙者醫療復健所需醫療費用及醫療輔具補助辦法提供服務。",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：醫療）",
+              "matchedKeywords": [
+                "醫療"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "124673",
+              "title": "新北市醫療補助計畫合約醫療院所名單",
+              "publisher": "新北市政府衛生局",
+              "publishedDate": "2017-10-11",
+              "updatedDate": "2026-06-29",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/124673",
+              "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/fc3500d1-8514-452b-8c8b-b5a5ebb3ef74/csv/file",
+              "description": "新北市醫療補助計畫合約醫療院所名單。",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：醫療）",
+              "matchedKeywords": [
+                "醫療"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "123717",
+              "title": "新北市醫療補助計畫",
+              "publisher": "新北市政府衛生局",
+              "publishedDate": "2017-10-09",
+              "updatedDate": "2026-04-20",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/123717",
+              "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/52b62443-a49d-4ff0-b44b-612e336de7e6/csv/file",
+              "description": "新北市醫療補助計畫說明",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：醫療）",
+              "matchedKeywords": [
+                "醫療"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "new-taipei-2026-pol-6",
+          "title": "九大優先｜高齡與健康（敬老卡、全齡護牙）",
+          "content": "一、敬老卡點數可購物，使用更方便；八、全齡護牙，從兒童到長者守護口腔健康一輩子。",
+          "category": "社會福利",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年新北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%96%B0%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": []
+        },
+        {
+          "id": "new-taipei-2026-pol-7",
+          "title": "九大優先｜育兒與家庭（凍卵、育嬰津貼、親子館與臨托）",
+          "content": "二、解凍卵6萬元補助2次；三、育嬰留停薪資補足100%；四、好孕專車延長到一歲；五、大型室內親子館全年齡共玩；六、運動中心免費臨托。",
+          "category": "社會福利",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年新北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%96%B0%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "125802",
+              "title": "新北市低收入戶老人機構安置補助暨老人保護安置合約機構名冊",
+              "publisher": "新北市政府社會局",
+              "publishedDate": "2019-08-26",
+              "updatedDate": "2026-09-16",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/125802",
+              "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/b4d3c3c6-53d8-4e4f-8ae5-6235628e38a6/csv/file",
+              "description": "新北市政府社會局提供的新北市低收入戶老人機構安置補助暨老人保護安置合約機構名冊",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：補助）",
+              "matchedKeywords": [
+                "補助"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "124862",
+              "title": "新北市「孕婦乙型鏈球菌篩檢補助服務方案」特約院所名單",
+              "publisher": "新北市政府衛生局",
+              "publishedDate": "2017-10-09",
+              "updatedDate": "2026-09-14",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/124862",
+              "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/994a42b9-b697-4239-add5-cb434664392a/csv/file",
+              "description": "新北市「孕婦乙型鏈球菌篩檢補助服務方案」特約院所名單相關資訊",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：補助）",
+              "matchedKeywords": [
+                "補助"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "124899",
+              "title": "醫療輔具補助",
+              "publisher": "新北市政府衛生局",
+              "publishedDate": "2017-11-06",
+              "updatedDate": "2026-08-19",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/124899",
+              "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/12cd30fa-e7f4-4d8c-9860-e8909b74fbc0/csv/file",
+              "description": "依據身心障礙者醫療復健所需醫療費用及醫療輔具補助辦法提供服務。",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：補助）",
+              "matchedKeywords": [
+                "補助"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "new-taipei-2026-pol-8",
+          "title": "九大優先｜新北運動幣",
+          "content": "七、新北運動幣每人500元，全齡一起動起來。",
+          "category": "文化",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年新北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%96%B0%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": []
+        },
+        {
+          "id": "new-taipei-2026-pol-9",
+          "title": "九大優先｜青創貸款500萬",
+          "content": "九、青創貸款500萬，資金加陪跑，創業更有底氣。",
+          "category": "經濟與產業",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年新北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%96%B0%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": []
+        }
+      ],
+      "source": {
+        "label": "中央選舉委員會 115 年選舉計票資訊（新北市）",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/65000000000000000.html",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "新北市市長",
+      "organization": "新北市政府",
+      "periodText": "2026-12-25 ～ 2030-12-25（法定任期）",
+      "startDate": "2026-12-25",
+      "endDate": "2030-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會 115 年選舉計票資訊（新北市）",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/65000000000000000.html",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "副市長",
+      "organization": "公職機關（詳見 Wikidata 來源）",
+      "periodText": "2018-12-25 ～ 2020-06-12",
+      "startDate": "2018-12-25",
+      "endDate": "2020-06-12",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q19849473) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q19849473",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "行政院秘書長",
+      "organization": "中華民國",
+      "periodText": "2014-03-01 ～ 2015-01-24",
+      "startDate": "2014-03-01",
+      "endDate": "2015-01-24",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q19849473) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q19849473",
+        "tier": "third_party"
+      }
+    }
+  ],
+  "officialDocuments": [
+    {
+      "datasetId": "179114",
+      "title": "116年度新北市總預算案歲出政事別預算比較總表（經資門併計）",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2026-11-13",
+      "updatedDate": "2026-11-17",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/179114",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/59e26cc4-930b-47e2-a73a-eeb81ec459bc/csv/file",
+      "description": "1.116年度新北市總預算案歲出政事別預算比較總表（經資門併計） 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->116年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d8bf58b2f71362064837b29531822b41)或電洽主計處查詢。"
+    },
+    {
+      "datasetId": "179123",
+      "title": "116年度新北市總預算案歲入歲出性質及餘絀簡明比較分析表",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2026-11-13",
+      "updatedDate": "2026-11-17",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/179123",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/963d1d54-ac13-494d-8264-9446251613ca/csv/file",
+      "description": "1.116年度新北市總預算案歲入歲出性質及餘絀簡明比較分析表 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->116年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d8bf58b2f71362064837b29531822b39)或電洽主計處查詢。"
+    },
+    {
+      "datasetId": "179115",
+      "title": "116年度新北市總預算案歲出政事別預算總表",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2026-11-13",
+      "updatedDate": "2026-11-17",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/179115",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/5376ddfe-b8df-4ed6-8df1-a6e854439077/csv/file",
+      "description": "1.116年度新北市總預算案歲出政事別預算總表 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->116年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d8bf58b2f71362064837b29531822b42)或電洽主計處查詢。"
+    },
+    {
+      "datasetId": "179118",
+      "title": "116年度新北市總預算案歲出機關別預算比較總表(經資門併計)",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2026-11-13",
+      "updatedDate": "2026-11-17",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/179118",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/d96f4323-e552-4ea0-af15-453bce97c3b0/csv/file",
+      "description": "1.116年度新北市總預算案歲出機關別預算比較總表(經資門併計) 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->116年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d8bf58b2f71362064837b29531822b43)或電洽主計處查詢。"
+    },
+    {
+      "datasetId": "179116",
+      "title": "116年度新北市總預算案歲出機關別預算總表",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2026-11-13",
+      "updatedDate": "2026-11-17",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/179116",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/0694d608-3154-4297-b189-5f790917973a/csv/file",
+      "description": "1.116年度新北市總預算案歲出機關別預算總表 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->116年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d8bf58b2f71362064837b29531822b44)或電洽主計處查詢。"
+    },
+    {
+      "datasetId": "179124",
+      "title": "116年度新北市總預算案歲入歲出簡明比較分析表",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2026-11-13",
+      "updatedDate": "2026-11-17",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/179124",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/e0ef77d8-270c-4c2b-ad71-c0db2a58a64c/csv/file",
+      "description": "1.116年度新北市總預算案歲入歲出簡明比較分析表 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->116年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d8bf58b2f71362064837b29531822b40)或電洽主計處查詢。"
+    },
+    {
+      "datasetId": "132568",
+      "title": "101年度新北市總預算歲出政事別預算比較總表",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2020-11-10",
+      "updatedDate": "2026-09-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/132568",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/d8d58988-b579-4040-a309-c014e7cf54c9/csv/file",
+      "description": "1.101年度新北市總預算歲出政事別預算比較總表 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->101年度\"(http://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d7bc58f03a37bfb787205e21e4d69679)或電洽主計處查詢。"
+    },
+    {
+      "datasetId": "132653",
+      "title": "101年度新北市總預算歲入歲出簡明比較分析表",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2020-11-12",
+      "updatedDate": "2026-09-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/132653",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/d1520f6b-5467-43d5-b1dd-94bfa4a2abf8/csv/file",
+      "description": "1.101年度新北市總預算歲入歲出簡明比較分析表 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->101年度\"(http://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d7bc58f03a37bfb787205e21e4d69679)或電洽主計處查詢。"
+    },
+    {
+      "datasetId": "146909",
+      "title": "100年度新北市總預算歲出機關別預算比較總表",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2021-12-08",
+      "updatedDate": "2026-09-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/146909",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/24b66f1c-39b4-4ea2-95ef-822c7794cf4b/csv/file",
+      "description": "1.100年度新北市總預算歲出機關別預算比較總表(經資門併計) 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->100年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d7bc58f03a37bfb787205e21e4d69679)或電洽主計處查詢。"
+    },
+    {
+      "datasetId": "146911",
+      "title": "100年度新北市總預算歲出政事別預算比較總表",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2021-12-08",
+      "updatedDate": "2026-09-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/146911",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/5dc201e8-8242-46f9-b17d-0ebfff52f255/csv/file",
+      "description": "1.100年度新北市總預算歲出政事別預算比較總表(經資門併計) 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->100年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d7bc58f03a37bfb787205e21e4d69679)或電洽主計處查詢。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "中央選舉委員會 115 年選舉計票資訊（新北市）",
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/65000000000000000.html",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 115 年新北市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%96%B0%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "政府資料開放平台 — 新北市政府開放資料集",
+      "url": "https://data.gov.tw/datasets/search?p=1&size=10&s=_score_desc&rft=%E6%96%B0%E5%8C%97%E5%B8%82",
+      "tier": "official"
+    },
+    {
+      "label": "Wikidata (Q19849473) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q19849473",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

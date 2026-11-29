@@ -1,0 +1,652 @@
+{
+  "slug": "taitung-2014",
+  "citySlug": "taitung",
+  "cityName": "臺東縣",
+  "cityType": "縣市",
+  "prvCode": "10",
+  "cityCode": "014",
+  "name": "黃健庭",
+  "title": "臺東縣縣長",
+  "partyName": "中國國民黨",
+  "partyColor": "#6B6BE4",
+  "termStart": "2014-12-25",
+  "termEnd": "2018-12-25",
+  "termNote": null,
+  "latestElectionYear": 2014,
+  "latestVotes": 64272,
+  "latestVotePercent": 54.4,
+  "latestTurnoutPercent": 67.82,
+  "electionYears": [
+    2014,
+    2009,
+    2008,
+    2004,
+    2001,
+    1996
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Huang%20Chien%20Ting.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:Huang%20Chien%20Ting.jpg",
+  "birthYear": "1959",
+  "education": "碩士",
+  "policyCount": 0,
+  "careerCount": 11,
+  "governanceLinkCount": 0,
+  "officialDocCount": 0,
+  "wikidataId": "Q8274104",
+  "socialLinks": [
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/justinhuang1106",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q8274104"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "4d5371ae79267a6fd9bb78199c636cfb",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "103年縣市長選舉",
+      "electionYear": 2014,
+      "voteDate": "2014-11-29",
+      "office": "臺東縣縣長",
+      "constituency": "臺東縣",
+      "isElected": true,
+      "votes": 64272,
+      "votePercent": 54.4,
+      "turnoutPercent": 67.82,
+      "validVotes": 118132,
+      "invalidVotes": 3274,
+      "totalVotesCast": 121406,
+      "electorate": 179015,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 183,
+          "name": "黃健庭",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 64272,
+          "votePercent": 54.4,
+          "isElected": true,
+          "birthYear": "1959",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 182,
+          "name": "劉櫂豪",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 53860,
+          "votePercent": 45.59,
+          "isElected": false,
+          "birthYear": "1967",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/103%E5%B9%B4/17%E8%87%BA%E6%9D%B1%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 103 年臺東縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年縣市長選舉（臺東縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/4d5371ae79267a6fd9bb78199c636cfb/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "ca9356e2d1cdde43ef4f7115f4898bf5",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "98年縣市長選舉",
+      "electionYear": 2009,
+      "voteDate": "2009-12-05",
+      "office": "臺東縣縣長",
+      "constituency": "臺東縣",
+      "isElected": true,
+      "votes": 56354,
+      "votePercent": 52.59,
+      "turnoutPercent": 61.88,
+      "validVotes": 107156,
+      "invalidVotes": 3070,
+      "totalVotesCast": 110226,
+      "electorate": 178139,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 193355,
+          "name": "黃健庭",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 56354,
+          "votePercent": 52.59,
+          "isElected": true,
+          "birthYear": "1959",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 193354,
+          "name": "劉櫂豪",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 50802,
+          "votePercent": 47.4,
+          "isElected": false,
+          "birthYear": "1967",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 98年縣市長選舉（臺東縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/ca9356e2d1cdde43ef4f7115f4898bf5/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "92981c3de397c3821d2d3688ca494021",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第07屆立法委員選舉 - 區域",
+      "electionYear": 2008,
+      "voteDate": "2008-01-12",
+      "office": "區域立法委員",
+      "constituency": "臺東縣臺東縣選舉區",
+      "isElected": true,
+      "votes": 34794,
+      "votePercent": 61.09,
+      "turnoutPercent": 48.57,
+      "validVotes": 56952,
+      "invalidVotes": 1108,
+      "totalVotesCast": 58060,
+      "electorate": 119532,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 187200,
+          "name": "黃健庭",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 34794,
+          "votePercent": 61.09,
+          "isElected": true,
+          "birthYear": "1959",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 187199,
+          "name": "許志雄",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 21080,
+          "votePercent": 37.01,
+          "isElected": false,
+          "birthYear": "1954",
+          "education": "大學"
+        },
+        {
+          "candNo": 3,
+          "candId": 187201,
+          "name": "劉昀筑",
+          "partyName": "客家黨",
+          "partyCode": 121,
+          "partyColor": "#CDCDCD",
+          "votes": 1078,
+          "votePercent": 1.89,
+          "isElected": false,
+          "birthYear": "1960",
+          "education": "高中(職)以下"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第07屆立法委員選舉 - 區域（臺東縣臺東縣選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/A/10_014_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "d36526e5df9fd2ca60c91b0efba2cbf9",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第06屆立法委員選舉 - 區域",
+      "electionYear": 2004,
+      "voteDate": "2004-12-11",
+      "office": "區域立法委員",
+      "constituency": "臺東縣臺東縣選舉區",
+      "isElected": true,
+      "votes": 38178,
+      "votePercent": 61.59,
+      "turnoutPercent": 51.18,
+      "validVotes": 61988,
+      "invalidVotes": 355,
+      "totalVotesCast": 62343,
+      "electorate": 121819,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 186871,
+          "name": "黃健庭",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 38178,
+          "votePercent": 61.59,
+          "isElected": true,
+          "birthYear": "1959",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 186872,
+          "name": "許瑞貴",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 23551,
+          "votePercent": 37.99,
+          "isElected": false,
+          "birthYear": "1955",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 186873,
+          "name": "靳意芳",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 259,
+          "votePercent": 0.42,
+          "isElected": false,
+          "birthYear": "1960",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第06屆立法委員選舉 - 區域（臺東縣臺東縣選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/A/10_014_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "dbf33acb7a3fdbef8add05a981734a75",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第05屆立法委員選舉 - 區域",
+      "electionYear": 2001,
+      "voteDate": "2001-12-01",
+      "office": "區域立法委員",
+      "constituency": "臺東縣臺東縣選舉區",
+      "isElected": true,
+      "votes": 30255,
+      "votePercent": 42.52,
+      "turnoutPercent": 59.11,
+      "validVotes": 71156,
+      "invalidVotes": 1095,
+      "totalVotesCast": 72251,
+      "electorate": 122239,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 5662,
+          "name": "黃健庭",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 30255,
+          "votePercent": 42.52,
+          "isElected": true,
+          "birthYear": "1959",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 5663,
+          "name": "田永彥",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 21866,
+          "votePercent": 30.73,
+          "isElected": false,
+          "birthYear": "1962",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 5664,
+          "name": "許瑞貴",
+          "partyName": "親民黨",
+          "partyCode": 90,
+          "partyColor": "#F68D55",
+          "votes": 16660,
+          "votePercent": 23.41,
+          "isElected": false,
+          "birthYear": "1955",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 5665,
+          "name": "詹幸雄",
+          "partyName": "台灣團結聯盟",
+          "partyCode": 95,
+          "partyColor": "#D2AF79",
+          "votes": 1945,
+          "votePercent": 2.73,
+          "isElected": false,
+          "birthYear": "1939",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 5666,
+          "name": "晉志宏",
+          "partyName": "新黨",
+          "partyCode": 74,
+          "partyColor": "#F4D625",
+          "votes": 430,
+          "votePercent": 0.6,
+          "isElected": false,
+          "birthYear": "1962",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第05屆立法委員選舉 - 區域（臺東縣臺東縣選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/dbf33acb7a3fdbef8add05a981734a75/A/03_014_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "040a6f261826dc8c7f3a8c15c679e4ef",
+      "typeId": "ELC",
+      "subjectId": "N0",
+      "legislatorTypeId": "N1",
+      "electionName": "第03屆國大代表選舉 - 區域",
+      "electionYear": 1996,
+      "voteDate": "1996-03-23",
+      "office": "第03屆國大代表 - 區域",
+      "constituency": "臺東縣臺東縣選舉區",
+      "isElected": true,
+      "votes": 17741,
+      "votePercent": 22.92,
+      "turnoutPercent": 64.71,
+      "validVotes": 77414,
+      "invalidVotes": 1608,
+      "totalVotesCast": 79022,
+      "electorate": 122114,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 7949,
+          "name": "劉櫂漳",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 25031,
+          "votePercent": 32.33,
+          "isElected": true,
+          "birthYear": "1949",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 7953,
+          "name": "黃健庭",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 17741,
+          "votePercent": 22.92,
+          "isElected": true,
+          "birthYear": "1959",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 7950,
+          "name": "楊荊生",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 16445,
+          "votePercent": 21.24,
+          "isElected": true,
+          "birthYear": "1944",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 7952,
+          "name": "張甲長",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 15064,
+          "votePercent": 19.46,
+          "isElected": false,
+          "birthYear": "1945",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 7951,
+          "name": "羅國樑",
+          "partyName": "新黨",
+          "partyCode": 74,
+          "partyColor": "#F4D625",
+          "votes": 3133,
+          "votePercent": 4.05,
+          "isElected": false,
+          "birthYear": "1958",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第03屆國大代表選舉 - 區域（臺東縣臺東縣選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/N0/N1/040a6f261826dc8c7f3a8c15c679e4ef/A/03_014_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "臺東縣縣長",
+      "organization": "臺東縣政府",
+      "periodText": "2014-12-25 ～ 2018-12-25（法定任期）",
+      "startDate": "2014-12-25",
+      "endDate": "2018-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年縣市長選舉（臺東縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/4d5371ae79267a6fd9bb78199c636cfb/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "臺東縣縣長",
+      "organization": "臺東縣政府",
+      "periodText": "2009-12-25 ～ 2013-12-25（法定任期）",
+      "startDate": "2009-12-25",
+      "endDate": "2013-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 98年縣市長選舉（臺東縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/ca9356e2d1cdde43ef4f7115f4898bf5/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "臺東縣縣長",
+      "organization": "臺東縣",
+      "periodText": "2009-12-20 ～ 2018-12-25",
+      "startDate": "2009-12-20",
+      "endDate": "2018-12-25",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8274104) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8274104",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "2008-02-01 ～ 2009-10-15",
+      "startDate": "2008-02-01",
+      "endDate": "2009-10-15",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8274104) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8274104",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "臺東縣臺東縣選舉區",
+      "periodText": "2008年當選（詳見選舉紀錄）",
+      "startDate": "2008-01-12",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第07屆立法委員選舉 - 區域（臺東縣臺東縣選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/A/10_014_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "立法院",
+      "periodText": "2005-02-01 ～ 2008-01-31",
+      "startDate": "2005-02-01",
+      "endDate": "2008-01-31",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8274104) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8274104",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "臺東縣臺東縣選舉區",
+      "periodText": "2004年當選（詳見選舉紀錄）",
+      "startDate": "2004-12-11",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第06屆立法委員選舉 - 區域（臺東縣臺東縣選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/A/10_014_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "2002-02-01 ～ 2005-01-31",
+      "startDate": "2002-02-01",
+      "endDate": "2005-01-31",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8274104) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8274104",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "臺東縣臺東縣選舉區",
+      "periodText": "2001年當選（詳見選舉紀錄）",
+      "startDate": "2001-12-01",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第05屆立法委員選舉 - 區域（臺東縣臺東縣選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/dbf33acb7a3fdbef8add05a981734a75/A/03_014_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "第03屆國大代表 - 區域",
+      "organization": "臺東縣臺東縣選舉區",
+      "periodText": "1996年當選（詳見選舉紀錄）",
+      "startDate": "1996-03-23",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第03屆國大代表選舉 - 區域（臺東縣臺東縣選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/N0/N1/040a6f261826dc8c7f3a8c15c679e4ef/A/03_014_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "中華民國國民大會代表",
+      "organization": "中華民國",
+      "periodText": "1996-01-01 ～ 2000-01-01",
+      "startDate": "1996-01-01",
+      "endDate": "2000-01-01",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8274104) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8274104",
+        "tier": "third_party"
+      }
+    }
+  ],
+  "officialDocuments": [],
+  "sources": [
+    {
+      "label": "中央選舉委員會選舉資料庫 — 103年縣市長選舉（臺東縣）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/4d5371ae79267a6fd9bb78199c636cfb/C/00_000_00_000_0000.json",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 103 年臺東縣縣長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/103%E5%B9%B4/17%E8%87%BA%E6%9D%B1%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "Wikidata (Q8274104) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q8274104",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

@@ -1,0 +1,1022 @@
+{
+  "slug": "chiayi-city-2022",
+  "citySlug": "chiayi-city",
+  "cityName": "嘉義市",
+  "cityType": "縣市",
+  "prvCode": "10",
+  "cityCode": "020",
+  "name": "黃敏惠",
+  "title": "嘉義市市長",
+  "partyName": "中國國民黨",
+  "partyColor": "#6B6BE4",
+  "termStart": "2022-12-25",
+  "termEnd": "2026-12-25",
+  "termNote": null,
+  "latestElectionYear": 2022,
+  "latestVotes": 59874,
+  "latestVotePercent": 63.82,
+  "latestTurnoutPercent": 43.99,
+  "electionYears": [
+    2022,
+    2018,
+    2009,
+    2005,
+    2004,
+    2001,
+    1998,
+    1996
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%BB%83%E6%95%8F%E6%83%A0%E7%B2%89%E7%B5%B2%E5%B0%88%E9%A0%81%E5%A4%A7%E9%A0%AD%E7%85%A7.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:%E9%BB%83%E6%95%8F%E6%83%A0%E7%B2%89%E7%B5%B2%E5%B0%88%E9%A0%81%E5%A4%A7%E9%A0%AD%E7%85%A7.jpg",
+  "birthYear": "1959",
+  "education": "碩士",
+  "policyCount": 0,
+  "careerCount": 15,
+  "governanceLinkCount": 0,
+  "officialDocCount": 2,
+  "wikidataId": "Q5925638",
+  "socialLinks": [
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/huangminhui",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5925638"
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/channel/UCTQHsNY_BBTLhB2SSU2EAtg",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5925638"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "1275d73551f2c0caf202e803b1766057",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "111年嘉義市長重行選舉",
+      "electionYear": 2022,
+      "voteDate": "2022-12-18",
+      "office": "嘉義市市長",
+      "constituency": "嘉義市",
+      "isElected": true,
+      "votes": 59874,
+      "votePercent": 63.82,
+      "turnoutPercent": 43.99,
+      "validVotes": 93813,
+      "invalidVotes": 375,
+      "totalVotesCast": 94188,
+      "electorate": 214130,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 181862,
+          "name": "黃敏惠",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 59874,
+          "votePercent": 63.82,
+          "isElected": true,
+          "birthYear": "1959",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 181863,
+          "name": "李俊俋",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 32790,
+          "votePercent": 34.95,
+          "isElected": false,
+          "birthYear": "1965",
+          "education": "碩士"
+        },
+        {
+          "candNo": 4,
+          "candId": 181865,
+          "name": "黃宏成台灣阿成世界偉人財神總統",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 535,
+          "votePercent": 0.57,
+          "isElected": false,
+          "birthYear": "1968",
+          "education": "大學"
+        },
+        {
+          "candNo": 5,
+          "candId": 181866,
+          "name": "鄭凱升",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 368,
+          "votePercent": 0.39,
+          "isElected": false,
+          "birthYear": "1978",
+          "education": "大學"
+        },
+        {
+          "candNo": 3,
+          "candId": 181864,
+          "name": "陳泰山",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 246,
+          "votePercent": 0.26,
+          "isElected": false,
+          "birthYear": "1949",
+          "education": "碩士"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/111%E5%B9%B4/01%E7%B4%99%E6%9C%AC%E5%85%AC%E5%A0%B1/%E5%98%89%E7%BE%A9%E5%B8%82%E5%B8%82%E9%95%B7%E9%87%8D%E8%A1%8C%E9%81%B8%E8%88%89.pdf",
+      "bulletinCropImage": "bulletins/2022-chiayi-city-platform.jpg",
+      "bulletinLabel": "中選會 111 年嘉義市市長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年嘉義市長重行選舉（嘉義市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/1275d73551f2c0caf202e803b1766057/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "f75e94cad2958f8764f9d090e72b5567",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "107年縣市長選舉",
+      "electionYear": 2018,
+      "voteDate": "2018-11-24",
+      "office": "嘉義市市長",
+      "constituency": "嘉義市",
+      "isElected": true,
+      "votes": 58558,
+      "votePercent": 41.17,
+      "turnoutPercent": 67.91,
+      "validVotes": 142208,
+      "invalidVotes": 2326,
+      "totalVotesCast": 144534,
+      "electorate": 212843,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 270,
+          "name": "黃敏惠",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 58558,
+          "votePercent": 41.17,
+          "isElected": true,
+          "birthYear": "1959",
+          "education": "碩士"
+        },
+        {
+          "candNo": 4,
+          "candId": 272,
+          "name": "涂醒哲",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 56256,
+          "votePercent": 39.55,
+          "isElected": false,
+          "birthYear": "1951",
+          "education": "博士"
+        },
+        {
+          "candNo": 1,
+          "candId": 269,
+          "name": "蕭淑麗",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 25572,
+          "votePercent": 17.98,
+          "isElected": false,
+          "birthYear": "1967",
+          "education": "碩士"
+        },
+        {
+          "candNo": 3,
+          "candId": 271,
+          "name": "黃宏成台灣阿成世界偉人財神總統",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1822,
+          "votePercent": 1.28,
+          "isElected": false,
+          "birthYear": "1968",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/107%E5%B9%B4/22%E5%98%89%E7%BE%A9%E5%B8%82/%E5%98%89%E7%BE%A9%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 107 年嘉義市市長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年縣市長選舉（嘉義市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/f75e94cad2958f8764f9d090e72b5567/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "ca9356e2d1cdde43ef4f7115f4898bf5",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "98年縣市長選舉",
+      "electionYear": 2009,
+      "voteDate": "2009-12-05",
+      "office": "嘉義市市長",
+      "constituency": "嘉義市",
+      "isElected": true,
+      "votes": 69962,
+      "votePercent": 52.19,
+      "turnoutPercent": 66.96,
+      "validVotes": 134031,
+      "invalidVotes": 1610,
+      "totalVotesCast": 135641,
+      "electorate": 202581,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 193368,
+          "name": "黃敏惠",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 69962,
+          "votePercent": 52.19,
+          "isElected": true,
+          "birthYear": "1959",
+          "education": "碩士"
+        },
+        {
+          "candNo": 3,
+          "candId": 193370,
+          "name": "涂醒哲",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 61268,
+          "votePercent": 45.71,
+          "isElected": false,
+          "birthYear": "1951",
+          "education": "博士"
+        },
+        {
+          "candNo": 2,
+          "candId": 193369,
+          "name": "林聖芬",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 2801,
+          "votePercent": 2.08,
+          "isElected": false,
+          "birthYear": "1976",
+          "education": "碩士"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 98年縣市長選舉（嘉義市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/ca9356e2d1cdde43ef4f7115f4898bf5/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "0da76d11a1f55dded2bbc358b26cd293",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "94年縣市長選舉",
+      "electionYear": 2005,
+      "voteDate": "2005-12-03",
+      "office": "嘉義市市長",
+      "constituency": "嘉義市",
+      "isElected": true,
+      "votes": 74786,
+      "votePercent": 54.63,
+      "turnoutPercent": 70.77,
+      "validVotes": 136908,
+      "invalidVotes": 1838,
+      "totalVotesCast": 138746,
+      "electorate": 196054,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 193313,
+          "name": "黃敏惠",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 74786,
+          "votePercent": 54.63,
+          "isElected": true,
+          "birthYear": "1959",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 193312,
+          "name": "陳麗貞",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 62122,
+          "votePercent": 45.37,
+          "isElected": false,
+          "birthYear": "1958",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 94年縣市長選舉（嘉義市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/0da76d11a1f55dded2bbc358b26cd293/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "d36526e5df9fd2ca60c91b0efba2cbf9",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第06屆立法委員選舉 - 區域",
+      "electionYear": 2004,
+      "voteDate": "2004-12-11",
+      "office": "區域立法委員",
+      "constituency": "嘉義市嘉義市選舉區",
+      "isElected": true,
+      "votes": 47308,
+      "votePercent": 45.84,
+      "turnoutPercent": 53.74,
+      "validVotes": 103207,
+      "invalidVotes": 629,
+      "totalVotesCast": 103836,
+      "electorate": 193209,
+      "candidates": [
+        {
+          "candNo": 3,
+          "candId": 186917,
+          "name": "黃敏惠",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 47308,
+          "votePercent": 45.84,
+          "isElected": true,
+          "birthYear": "1959",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 186916,
+          "name": "蔡同榮",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 31193,
+          "votePercent": 30.22,
+          "isElected": true,
+          "birthYear": "1935",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 186915,
+          "name": "凌子楚",
+          "partyName": "台灣團結聯盟",
+          "partyCode": 95,
+          "partyColor": "#D2AF79",
+          "votes": 24211,
+          "votePercent": 23.46,
+          "isElected": false,
+          "birthYear": "1965",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 186918,
+          "name": "張孟崇",
+          "partyName": "無黨團結聯盟",
+          "partyCode": 106,
+          "partyColor": "#CC6688",
+          "votes": 495,
+          "votePercent": 0.48,
+          "isElected": false,
+          "birthYear": "1960",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第06屆立法委員選舉 - 區域（嘉義市嘉義市選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/A/10_020_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "dbf33acb7a3fdbef8add05a981734a75",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第05屆立法委員選舉 - 區域",
+      "electionYear": 2001,
+      "voteDate": "2001-12-01",
+      "office": "區域立法委員",
+      "constituency": "嘉義市嘉義市選舉區",
+      "isElected": true,
+      "votes": 36730,
+      "votePercent": 30.62,
+      "turnoutPercent": 65.12,
+      "validVotes": 119970,
+      "invalidVotes": 1497,
+      "totalVotesCast": 121467,
+      "electorate": 186527,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 5716,
+          "name": "蔡同榮",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 38043,
+          "votePercent": 31.71,
+          "isElected": true,
+          "birthYear": "1935",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 5720,
+          "name": "黃敏惠",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 36730,
+          "votePercent": 30.62,
+          "isElected": true,
+          "birthYear": "1959",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 5717,
+          "name": "陳秀麗",
+          "partyName": "台灣團結聯盟",
+          "partyCode": 95,
+          "partyColor": "#D2AF79",
+          "votes": 16822,
+          "votePercent": 14.02,
+          "isElected": false,
+          "birthYear": "1948",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 5719,
+          "name": "廖文章",
+          "partyName": "親民黨",
+          "partyCode": 90,
+          "partyColor": "#F68D55",
+          "votes": 14097,
+          "votePercent": 11.75,
+          "isElected": false,
+          "birthYear": "1959",
+          "education": null
+        },
+        {
+          "candNo": 6,
+          "candId": 5721,
+          "name": "蕭登獅",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 13702,
+          "votePercent": 11.42,
+          "isElected": false,
+          "birthYear": "1954",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 5718,
+          "name": "趙少平",
+          "partyName": "新黨",
+          "partyCode": 74,
+          "partyColor": "#F4D625",
+          "votes": 576,
+          "votePercent": 0.48,
+          "isElected": false,
+          "birthYear": "1934",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第05屆立法委員選舉 - 區域（嘉義市嘉義市選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/dbf33acb7a3fdbef8add05a981734a75/A/03_020_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "b09574a77dbe889722955d9fd9f3cb6b",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第04屆立法委員選舉 - 區域",
+      "electionYear": 1998,
+      "voteDate": "1998-12-05",
+      "office": "區域立法委員",
+      "constituency": "嘉義市嘉義市選舉區",
+      "isElected": true,
+      "votes": 40877,
+      "votePercent": 39.2,
+      "turnoutPercent": 59.1,
+      "validVotes": 104286,
+      "invalidVotes": 1156,
+      "totalVotesCast": 105442,
+      "electorate": 178417,
+      "candidates": [
+        {
+          "candNo": 4,
+          "candId": 5271,
+          "name": "黃敏惠",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 40877,
+          "votePercent": 39.2,
+          "isElected": true,
+          "birthYear": "1959",
+          "education": null
+        },
+        {
+          "candNo": 6,
+          "candId": 5273,
+          "name": "蔡同榮",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 35349,
+          "votePercent": 33.9,
+          "isElected": true,
+          "birthYear": "1935",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 5270,
+          "name": "張文英",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 16587,
+          "votePercent": 15.91,
+          "isElected": false,
+          "birthYear": "1938",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 5272,
+          "name": "陳韋迪",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 7684,
+          "votePercent": 7.37,
+          "isElected": false,
+          "birthYear": "1955",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 5268,
+          "name": "黃鴻鈞",
+          "partyName": "新黨",
+          "partyCode": 74,
+          "partyColor": "#F4D625",
+          "votes": 1963,
+          "votePercent": 1.88,
+          "isElected": false,
+          "birthYear": "1956",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 5269,
+          "name": "許文德",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1826,
+          "votePercent": 1.75,
+          "isElected": false,
+          "birthYear": "1950",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第04屆立法委員選舉 - 區域（嘉義市嘉義市選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/b09574a77dbe889722955d9fd9f3cb6b/A/03_020_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "040a6f261826dc8c7f3a8c15c679e4ef",
+      "typeId": "ELC",
+      "subjectId": "N0",
+      "legislatorTypeId": "N1",
+      "electionName": "第03屆國大代表選舉 - 區域",
+      "electionYear": 1996,
+      "voteDate": "1996-03-23",
+      "office": "第03屆國大代表 - 區域",
+      "constituency": "嘉義市嘉義市選舉區",
+      "isElected": true,
+      "votes": 25821,
+      "votePercent": 20.51,
+      "turnoutPercent": 74.46,
+      "validVotes": 125865,
+      "invalidVotes": 3002,
+      "totalVotesCast": 128867,
+      "electorate": 173063,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 7996,
+          "name": "黃永煌",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 44586,
+          "votePercent": 35.42,
+          "isElected": true,
+          "birthYear": "1956",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 8000,
+          "name": "黃敏惠",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 25821,
+          "votePercent": 20.51,
+          "isElected": true,
+          "birthYear": "1959",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 7997,
+          "name": "陳政寬",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 18814,
+          "votePercent": 14.95,
+          "isElected": true,
+          "birthYear": "1943",
+          "education": null
+        },
+        {
+          "candNo": 6,
+          "candId": 8001,
+          "name": "陳韋迪",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 17571,
+          "votePercent": 13.96,
+          "isElected": false,
+          "birthYear": "1955",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 7998,
+          "name": "丁雯洲",
+          "partyName": "新黨",
+          "partyCode": 74,
+          "partyColor": "#F4D625",
+          "votes": 8691,
+          "votePercent": 6.91,
+          "isElected": false,
+          "birthYear": "1964",
+          "education": null
+        },
+        {
+          "candNo": 7,
+          "candId": 8002,
+          "name": "賴萬鎮",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 7540,
+          "votePercent": 5.99,
+          "isElected": false,
+          "birthYear": "1952",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 7999,
+          "name": "黃義助",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 2842,
+          "votePercent": 2.26,
+          "isElected": false,
+          "birthYear": "1940",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第03屆國大代表選舉 - 區域（嘉義市嘉義市選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/N0/N1/040a6f261826dc8c7f3a8c15c679e4ef/A/03_020_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "嘉義市市長",
+      "organization": "嘉義市政府",
+      "periodText": "2022-12-25 ～ 2026-12-25（法定任期）",
+      "startDate": "2022-12-25",
+      "endDate": "2026-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年嘉義市長重行選舉（嘉義市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/1275d73551f2c0caf202e803b1766057/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "嘉義市市長",
+      "organization": "嘉義市政府",
+      "periodText": "2018-12-25 ～ 2022-12-25（法定任期）",
+      "startDate": "2018-12-25",
+      "endDate": "2022-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年縣市長選舉（嘉義市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/f75e94cad2958f8764f9d090e72b5567/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "中國國民黨主席",
+      "organization": "公職機關（詳見 Wikidata 來源）",
+      "periodText": "2016-01-18 ～ 2016-03-30",
+      "startDate": "2016-01-18",
+      "endDate": "2016-03-30",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5925638) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5925638",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "嘉義市市長",
+      "organization": "嘉義市政府",
+      "periodText": "2009-12-25 ～ 2013-12-25（法定任期）",
+      "startDate": "2009-12-25",
+      "endDate": "2013-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 98年縣市長選舉（嘉義市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/ca9356e2d1cdde43ef4f7115f4898bf5/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "嘉義市市長",
+      "organization": "嘉義市",
+      "periodText": "2009-12-20 ～ 2014-12-25",
+      "startDate": "2009-12-20",
+      "endDate": "2014-12-25",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5925638) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5925638",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "嘉義市市長",
+      "organization": "嘉義市政府",
+      "periodText": "2005-12-25 ～ 2009-12-25（法定任期）",
+      "startDate": "2005-12-25",
+      "endDate": "2009-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 94年縣市長選舉（嘉義市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/0da76d11a1f55dded2bbc358b26cd293/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "嘉義市市長",
+      "organization": "嘉義市",
+      "periodText": "2005-12-20 ～ 2009-12-20",
+      "startDate": "2005-12-20",
+      "endDate": "2009-12-20",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5925638) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5925638",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "2005-02-01 ～ 2005-12-20",
+      "startDate": "2005-02-01",
+      "endDate": "2005-12-20",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5925638) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5925638",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "嘉義市嘉義市選舉區",
+      "periodText": "2004年當選（詳見選舉紀錄）",
+      "startDate": "2004-12-11",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第06屆立法委員選舉 - 區域（嘉義市嘉義市選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/A/10_020_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "2002-02-01 ～ 2005-01-31",
+      "startDate": "2002-02-01",
+      "endDate": "2005-01-31",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5925638) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5925638",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "嘉義市嘉義市選舉區",
+      "periodText": "2001年當選（詳見選舉紀錄）",
+      "startDate": "2001-12-01",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第05屆立法委員選舉 - 區域（嘉義市嘉義市選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/dbf33acb7a3fdbef8add05a981734a75/A/03_020_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "1999-02-01 ～ 2002-01-31",
+      "startDate": "1999-02-01",
+      "endDate": "2002-01-31",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5925638) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5925638",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "嘉義市嘉義市選舉區",
+      "periodText": "1998年當選（詳見選舉紀錄）",
+      "startDate": "1998-12-05",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第04屆立法委員選舉 - 區域（嘉義市嘉義市選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/b09574a77dbe889722955d9fd9f3cb6b/A/03_020_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "中華民國國民大會代表",
+      "organization": "中華民國大陸時期",
+      "periodText": "1996-05-20 ～ 1999-02-01",
+      "startDate": "1996-05-20",
+      "endDate": "1999-02-01",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5925638) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5925638",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "第03屆國大代表 - 區域",
+      "organization": "嘉義市嘉義市選舉區",
+      "periodText": "1996年當選（詳見選舉紀錄）",
+      "startDate": "1996-03-23",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第03屆國大代表選舉 - 區域（嘉義市嘉義市選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/N0/N1/040a6f261826dc8c7f3a8c15c679e4ef/A/03_020_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "officialDocuments": [
+    {
+      "datasetId": "52353",
+      "title": "嘉義市總預算歲出政事別預算總表",
+      "publisher": "嘉義市政府",
+      "publishedDate": "2017-02-23",
+      "updatedDate": "2026-04-23",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/52353",
+      "downloadUrl": "https://data.chiayi.gov.tw/opendata/api/getResource?oid=b05a221d-3c6f-49f2-8562-2495c40b6a2c&rid=3d4a410e-7267-4741-a2c5-5bbea2bf48db",
+      "description": "提供嘉義市總預算歲出政事別預算總表"
+    },
+    {
+      "datasetId": "52350",
+      "title": "嘉義市總預算歲出機關別預算總表",
+      "publisher": "嘉義市政府",
+      "publishedDate": "2017-02-23",
+      "updatedDate": "2026-04-23",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/52350",
+      "downloadUrl": "https://data.chiayi.gov.tw/opendata/api/getResource?oid=d9303734-6e8f-4ff4-92bb-65e6caba2265&rid=ebdd0f86-9d6c-4976-8d8e-5fb62ffdd5ad",
+      "description": "提供嘉義市總預算歲出機關別預算總表"
+    }
+  ],
+  "sources": [
+    {
+      "label": "中央選舉委員會選舉資料庫 — 111年嘉義市長重行選舉（嘉義市）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/1275d73551f2c0caf202e803b1766057/C/00_000_00_000_0000.json",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 111 年嘉義市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/111%E5%B9%B4/01%E7%B4%99%E6%9C%AC%E5%85%AC%E5%A0%B1/%E5%98%89%E7%BE%A9%E5%B8%82%E5%B8%82%E9%95%B7%E9%87%8D%E8%A1%8C%E9%81%B8%E8%88%89.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "政府資料開放平台 — 嘉義市政府開放資料集",
+      "url": "https://data.gov.tw/datasets/search?p=1&size=10&s=_score_desc&rft=%E5%98%89%E7%BE%A9%E5%B8%82",
+      "tier": "official"
+    },
+    {
+      "label": "Wikidata (Q5925638) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q5925638",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

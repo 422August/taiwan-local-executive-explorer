@@ -1,0 +1,859 @@
+{
+  "slug": "pingtung-2018",
+  "citySlug": "pingtung",
+  "cityName": "屏東縣",
+  "cityType": "縣市",
+  "prvCode": "10",
+  "cityCode": "013",
+  "name": "潘孟安",
+  "title": "屏東縣縣長",
+  "partyName": "民主進步黨",
+  "partyColor": "#76BC89",
+  "termStart": "2018-12-25",
+  "termEnd": "2022-12-25",
+  "termNote": null,
+  "latestElectionYear": 2018,
+  "latestVotes": 262809,
+  "latestVotePercent": 55.89,
+  "latestTurnoutPercent": 71.09,
+  "electionYears": [
+    2018,
+    2014,
+    2012,
+    2008,
+    2004,
+    2002,
+    1998
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%BD%98%E5%A7%94%E5%93%A1%E5%AD%9F%E5%AE%89%20%28%E7%AC%AC%E5%85%AB%E5%B1%86%29.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:%E6%BD%98%E5%A7%94%E5%93%A1%E5%AD%9F%E5%AE%89%20%28%E7%AC%AC%E5%85%AB%E5%B1%86%29.jpg",
+  "birthYear": "1963",
+  "education": "碩士",
+  "policyCount": 0,
+  "careerCount": 12,
+  "governanceLinkCount": 0,
+  "officialDocCount": 0,
+  "wikidataId": "Q8350110",
+  "socialLinks": [
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/pan.menan1",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q8350110"
+    },
+    {
+      "platform": "instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/ananpingtung/",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q8350110"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "f75e94cad2958f8764f9d090e72b5567",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "107年縣市長選舉",
+      "electionYear": 2018,
+      "voteDate": "2018-11-24",
+      "office": "屏東縣縣長",
+      "constituency": "屏東縣",
+      "isElected": true,
+      "votes": 262809,
+      "votePercent": 55.89,
+      "turnoutPercent": 71.09,
+      "validVotes": 470146,
+      "invalidVotes": 19932,
+      "totalVotesCast": 490078,
+      "electorate": 689393,
+      "candidates": [
+        {
+          "candNo": 3,
+          "candId": 240,
+          "name": "潘孟安",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 262809,
+          "votePercent": 55.89,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 239,
+          "name": "蘇清泉",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 197518,
+          "votePercent": 42.01,
+          "isElected": false,
+          "birthYear": "1957",
+          "education": "博士"
+        },
+        {
+          "candNo": 1,
+          "candId": 238,
+          "name": "李鎔任",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 9819,
+          "votePercent": 2.08,
+          "isElected": false,
+          "birthYear": "1952",
+          "education": "高中(職)"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/107%E5%B9%B4/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 107 年屏東縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年縣市長選舉（屏東縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/f75e94cad2958f8764f9d090e72b5567/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "4d5371ae79267a6fd9bb78199c636cfb",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "103年縣市長選舉",
+      "electionYear": 2014,
+      "voteDate": "2014-11-29",
+      "office": "屏東縣縣長",
+      "constituency": "屏東縣",
+      "isElected": true,
+      "votes": 308953,
+      "votePercent": 62.92,
+      "turnoutPercent": 73.53,
+      "validVotes": 490980,
+      "invalidVotes": 14029,
+      "totalVotesCast": 505009,
+      "electorate": 686810,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 173,
+          "name": "潘孟安",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 308953,
+          "votePercent": 62.92,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 172,
+          "name": "簡太郎",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 182027,
+          "votePercent": 37.07,
+          "isElected": false,
+          "birthYear": "1947",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/103%E5%B9%B4/16%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 103 年屏東縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年縣市長選舉（屏東縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/4d5371ae79267a6fd9bb78199c636cfb/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "081e3c257ceca0979fd3f92797ce4b8a",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第08屆立法委員選舉 - 區域",
+      "electionYear": 2012,
+      "voteDate": "2012-01-14",
+      "office": "區域立法委員",
+      "constituency": "屏東縣第03選舉區",
+      "isElected": true,
+      "votes": 93685,
+      "votePercent": 66.64,
+      "turnoutPercent": 70.61,
+      "validVotes": 140563,
+      "invalidVotes": 2402,
+      "totalVotesCast": 142965,
+      "electorate": 202466,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 6686,
+          "name": "潘孟安",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 93685,
+          "votePercent": 66.64,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 6683,
+          "name": "龔瑞維",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 45314,
+          "votePercent": 32.23,
+          "isElected": false,
+          "birthYear": "1962",
+          "education": "碩士"
+        },
+        {
+          "candNo": 3,
+          "candId": 6688,
+          "name": "潘政治",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1564,
+          "votePercent": 1.11,
+          "isElected": false,
+          "birthYear": "1958",
+          "education": "碩士"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第08屆立法委員選舉 - 區域（屏東縣第03選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/A/06_009_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "92981c3de397c3821d2d3688ca494021",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第07屆立法委員選舉 - 區域",
+      "electionYear": 2008,
+      "voteDate": "2008-01-12",
+      "office": "區域立法委員",
+      "constituency": "屏東縣第03選舉區",
+      "isElected": true,
+      "votes": 59896,
+      "votePercent": 51.3,
+      "turnoutPercent": 58.36,
+      "validVotes": 116744,
+      "invalidVotes": 1659,
+      "totalVotesCast": 118403,
+      "electorate": 202896,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 187196,
+          "name": "潘孟安",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 59896,
+          "votePercent": 51.3,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 187197,
+          "name": "蘇清泉",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 50195,
+          "votePercent": 42.99,
+          "isElected": false,
+          "birthYear": "1957",
+          "education": "碩士"
+        },
+        {
+          "candNo": 3,
+          "candId": 187198,
+          "name": "周碧雲",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 6653,
+          "votePercent": 5.69,
+          "isElected": false,
+          "birthYear": "1972",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第07屆立法委員選舉 - 區域（屏東縣第03選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/A/10_013_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "d36526e5df9fd2ca60c91b0efba2cbf9",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第06屆立法委員選舉 - 區域",
+      "electionYear": 2004,
+      "voteDate": "2004-12-11",
+      "office": "區域立法委員",
+      "constituency": "屏東縣屏東縣選舉區",
+      "isElected": true,
+      "votes": 53583,
+      "votePercent": 13.61,
+      "turnoutPercent": 62.8,
+      "validVotes": 393749,
+      "invalidVotes": 2537,
+      "totalVotesCast": 396286,
+      "electorate": 631058,
+      "candidates": [
+        {
+          "candNo": 4,
+          "candId": 186863,
+          "name": "伍錦霖",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 64425,
+          "votePercent": 16.36,
+          "isElected": true,
+          "birthYear": "1947",
+          "education": null
+        },
+        {
+          "candNo": 7,
+          "candId": 186866,
+          "name": "潘孟安",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 53583,
+          "votePercent": 13.61,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": null
+        },
+        {
+          "candNo": 8,
+          "candId": 186867,
+          "name": "廖婉汝",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 50923,
+          "votePercent": 12.93,
+          "isElected": true,
+          "birthYear": "1960",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 186864,
+          "name": "蔡豪",
+          "partyName": "無黨團結聯盟",
+          "partyCode": 106,
+          "partyColor": "#CC6688",
+          "votes": 50029,
+          "votePercent": 12.71,
+          "isElected": true,
+          "birthYear": "1958",
+          "education": null
+        },
+        {
+          "candNo": 11,
+          "candId": 186870,
+          "name": "鄭朝明",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 44691,
+          "votePercent": 11.35,
+          "isElected": true,
+          "birthYear": "1952",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 186862,
+          "name": "林育生",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 40187,
+          "votePercent": 10.21,
+          "isElected": true,
+          "birthYear": "1957",
+          "education": null
+        },
+        {
+          "candNo": 9,
+          "candId": 186868,
+          "name": "藍群傑",
+          "partyName": "台灣團結聯盟",
+          "partyCode": 95,
+          "partyColor": "#D2AF79",
+          "votes": 37383,
+          "votePercent": 9.49,
+          "isElected": false,
+          "birthYear": "1959",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 186861,
+          "name": "邱議瑩",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 31651,
+          "votePercent": 8.04,
+          "isElected": false,
+          "birthYear": "1971",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 186860,
+          "name": "林淵熙",
+          "partyName": "親民黨",
+          "partyCode": 90,
+          "partyColor": "#F68D55",
+          "votes": 11245,
+          "votePercent": 2.86,
+          "isElected": false,
+          "birthYear": "1949",
+          "education": null
+        },
+        {
+          "candNo": 10,
+          "candId": 186869,
+          "name": "李景雯",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 6586,
+          "votePercent": 1.67,
+          "isElected": false,
+          "birthYear": "1928",
+          "education": null
+        },
+        {
+          "candNo": 6,
+          "candId": 186865,
+          "name": "洪輝祥",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 3046,
+          "votePercent": 0.77,
+          "isElected": false,
+          "birthYear": "1963",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第06屆立法委員選舉 - 區域（屏東縣屏東縣選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/A/10_013_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "8178fcf3d7aabd51203614f208b75031",
+      "typeId": "ELC",
+      "subjectId": "T2",
+      "legislatorTypeId": "T1",
+      "electionName": "91年縣市議員選舉 - 區域",
+      "electionYear": 2002,
+      "voteDate": "2002-01-26",
+      "office": "縣市議員",
+      "constituency": "屏東縣第06選舉區",
+      "isElected": true,
+      "votes": 9601,
+      "votePercent": 33.1,
+      "turnoutPercent": 70.91,
+      "validVotes": 29002,
+      "invalidVotes": 597,
+      "totalVotesCast": 29599,
+      "electorate": 41740,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 26876,
+          "name": "潘孟安",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 9601,
+          "votePercent": 33.1,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 26878,
+          "name": "葉明順",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 7973,
+          "votePercent": 27.49,
+          "isElected": true,
+          "birthYear": "1953",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 26875,
+          "name": "張榮志",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 5929,
+          "votePercent": 20.44,
+          "isElected": true,
+          "birthYear": "1959",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 26877,
+          "name": "徐啟智",
+          "partyName": "親民黨",
+          "partyCode": 90,
+          "partyColor": "#F68D55",
+          "votes": 5499,
+          "votePercent": 18.96,
+          "isElected": false,
+          "birthYear": "1959",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 91年縣市議員選舉 - 區域（屏東縣第06選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/A/01_013_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "3912e98c630d7b5d4fcaec36aac02178",
+      "typeId": "ELC",
+      "subjectId": "T2",
+      "legislatorTypeId": "T1",
+      "electionName": "87年縣市議員選舉 - 區域",
+      "electionYear": 1998,
+      "voteDate": "1998-01-24",
+      "office": "縣市議員",
+      "constituency": "屏東縣第06選舉區",
+      "isElected": true,
+      "votes": 5997,
+      "votePercent": 20.4,
+      "turnoutPercent": 71.83,
+      "validVotes": 29393,
+      "invalidVotes": 597,
+      "totalVotesCast": 29990,
+      "electorate": 41751,
+      "candidates": [
+        {
+          "candNo": 5,
+          "candId": 208591,
+          "name": "潘孟安",
+          "partyName": "民主進步黨",
+          "partyCode": 2,
+          "partyColor": "#CDCDCD",
+          "votes": 5997,
+          "votePercent": 20.4,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 208588,
+          "name": "徐啟智",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 99,
+          "partyColor": "#9D9D9D",
+          "votes": 5504,
+          "votePercent": 18.73,
+          "isElected": true,
+          "birthYear": "1959",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 208587,
+          "name": "葉明順",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 99,
+          "partyColor": "#9D9D9D",
+          "votes": 5144,
+          "votePercent": 17.5,
+          "isElected": true,
+          "birthYear": "1953",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 208589,
+          "name": "洪乾聰",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 4502,
+          "votePercent": 15.32,
+          "isElected": false,
+          "birthYear": "1942",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 208590,
+          "name": "張恆發",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 4405,
+          "votePercent": 14.99,
+          "isElected": false,
+          "birthYear": "1947",
+          "education": null
+        },
+        {
+          "candNo": 6,
+          "candId": 208592,
+          "name": "張憲銘",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 3841,
+          "votePercent": 13.07,
+          "isElected": false,
+          "birthYear": "1956",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 87年縣市議員選舉 - 區域（屏東縣第06選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/3912e98c630d7b5d4fcaec36aac02178/A/10_013_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "屏東縣縣長",
+      "organization": "屏東縣政府",
+      "periodText": "2018-12-25 ～ 2022-12-25（法定任期）",
+      "startDate": "2018-12-25",
+      "endDate": "2022-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年縣市長選舉（屏東縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/f75e94cad2958f8764f9d090e72b5567/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "屏東縣縣長",
+      "organization": "屏東縣政府",
+      "periodText": "2014-12-25 ～ 2018-12-25（法定任期）",
+      "startDate": "2014-12-25",
+      "endDate": "2018-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年縣市長選舉（屏東縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/4d5371ae79267a6fd9bb78199c636cfb/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "2012-02-01 ～ 2014-12-25",
+      "startDate": "2012-02-01",
+      "endDate": "2014-12-25",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8350110) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8350110",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "屏東縣第03選舉區",
+      "periodText": "2012年當選（詳見選舉紀錄）",
+      "startDate": "2012-01-14",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第08屆立法委員選舉 - 區域（屏東縣第03選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/A/06_009_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "2008-02-01 ～ 2012-01-31",
+      "startDate": "2008-02-01",
+      "endDate": "2012-01-31",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8350110) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8350110",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "屏東縣第03選舉區",
+      "periodText": "2008年當選（詳見選舉紀錄）",
+      "startDate": "2008-01-12",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第07屆立法委員選舉 - 區域（屏東縣第03選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/A/10_013_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "2005-02-01 ～ 2008-01-31",
+      "startDate": "2005-02-01",
+      "endDate": "2008-01-31",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8350110) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8350110",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "屏東縣屏東縣選舉區",
+      "periodText": "2004年當選（詳見選舉紀錄）",
+      "startDate": "2004-12-11",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第06屆立法委員選舉 - 區域（屏東縣屏東縣選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/A/10_013_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "屏東縣議員",
+      "organization": "屏東縣議會",
+      "periodText": "2002-03-01 ～ 2005-01-31",
+      "startDate": "2002-03-01",
+      "endDate": "2005-01-31",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8350110) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8350110",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "縣市議員",
+      "organization": "屏東縣第06選舉區",
+      "periodText": "2002年當選（詳見選舉紀錄）",
+      "startDate": "2002-01-26",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 91年縣市議員選舉 - 區域（屏東縣第06選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/A/01_013_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "屏東縣議員",
+      "organization": "屏東縣",
+      "periodText": "1998-03-01 ～ 2002-02-28",
+      "startDate": "1998-03-01",
+      "endDate": "2002-02-28",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8350110) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8350110",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "縣市議員",
+      "organization": "屏東縣第06選舉區",
+      "periodText": "1998年當選（詳見選舉紀錄）",
+      "startDate": "1998-01-24",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 87年縣市議員選舉 - 區域（屏東縣第06選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/3912e98c630d7b5d4fcaec36aac02178/A/10_013_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "officialDocuments": [],
+  "sources": [
+    {
+      "label": "中央選舉委員會選舉資料庫 — 107年縣市長選舉（屏東縣）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/f75e94cad2958f8764f9d090e72b5567/C/00_000_00_000_0000.json",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 107 年屏東縣縣長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/107%E5%B9%B4/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "Wikidata (Q8350110) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q8350110",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

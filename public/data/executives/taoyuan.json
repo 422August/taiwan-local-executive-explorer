@@ -1,0 +1,1731 @@
+{
+  "slug": "taoyuan",
+  "citySlug": "taoyuan",
+  "cityName": "桃園市",
+  "cityType": "直轄市",
+  "prvCode": "68",
+  "cityCode": "000",
+  "name": "張善政",
+  "title": "桃園市市長",
+  "partyName": "中國國民黨",
+  "partyColor": "#6B6BE4",
+  "termStart": "2026-12-25",
+  "termEnd": "2030-12-25",
+  "termNote": null,
+  "latestElectionYear": 2026,
+  "latestVotes": 647498,
+  "latestVotePercent": 55.68,
+  "latestTurnoutPercent": 60.43,
+  "electionYears": [
+    2026,
+    2022,
+    2020
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%BC%B5%E5%89%AF%E9%99%A2%E9%95%B7%E5%96%84%E6%94%BF.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:%E5%BC%B5%E5%89%AF%E9%99%A2%E9%95%B7%E5%96%84%E6%94%BF.jpg",
+  "birthYear": "1954",
+  "education": "博士",
+  "policyCount": 23,
+  "careerCount": 10,
+  "governanceLinkCount": 58,
+  "officialDocCount": 10,
+  "wikidataId": "Q10294207",
+  "socialLinks": [
+    {
+      "platform": "official_site",
+      "label": "桃園市政府官網",
+      "url": "https://www.tycg.gov.tw/",
+      "tier": "official",
+      "sourceUrl": "https://www.tycg.gov.tw/"
+    },
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/SanCheng624",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q10294207"
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/channel/UCZeQQkX0zGSEDatM1T8h36g",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q10294207"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "2026-68000",
+      "typeId": "ELC",
+      "subjectId": "C1",
+      "legislatorTypeId": "00",
+      "electionName": "115年直轄市長選舉",
+      "electionYear": 2026,
+      "voteDate": "2026-11-28",
+      "office": "桃園市市長",
+      "constituency": "桃園市",
+      "isElected": true,
+      "votes": 647498,
+      "votePercent": 55.68,
+      "turnoutPercent": 60.43,
+      "validVotes": 1162951,
+      "invalidVotes": 11577,
+      "totalVotesCast": 1174528,
+      "electorate": 1943537,
+      "candidates": [
+        {
+          "candNo": 2,
+          "name": "張善政",
+          "partyName": "中國國民黨",
+          "partyColor": "#6B6BE4",
+          "votes": 647498,
+          "votePercent": 55.68,
+          "isElected": true
+        },
+        {
+          "candNo": 1,
+          "name": "黃世杰",
+          "partyName": "民主進步黨",
+          "partyColor": "#53A66F",
+          "votes": 515453,
+          "votePercent": 44.32,
+          "isElected": false
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/2026-taoyuan-platform.jpg",
+      "bulletinLabel": "中選會 115 年桃園市市長選舉公報",
+      "policies": [
+        {
+          "id": "taoyuan-2026-pol-1",
+          "title": "1. 軌道齊發，城市再造",
+          "content": "力拚綠線北段七站年底通車，推動「1環3心，8線齊發」捷運路網，結合幹線公車與桃小巴深入巷弄。以軌道帶動站區開發、舊城再生與生活圈重組，打造人本宜居城市。",
+          "category": "交通",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年桃園市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "173670",
+              "title": "捷運、公車、Youbike站點公共運輸量分析",
+              "publisher": "桃園市政府經濟發展局",
+              "publishedDate": "2025-06-02",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/173670",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/171ea1ff-3c96-415c-a3e4-1a91ca9b67e2/resource/65ff78f8-bbd9-4c6a-9685-4dfc36936e94/download",
+              "description": "捷運、公車、Youbike站點公共運輸量統計及分析",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：捷運、公車）",
+              "matchedKeywords": [
+                "捷運",
+                "公車"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "76719",
+              "title": "桃園捷運公車轉乘資訊",
+              "publisher": "桃園市政府桃園捷運公司",
+              "publishedDate": "2017-10-11",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/76719",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/592ad1db-c489-418d-9ce5-360a27a57c87/resource/5391a685-e48a-4dc2-8c70-5940dbf1d60d/download",
+              "description": "提供桃園捷運公車轉乘資訊",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：捷運、公車）",
+              "matchedKeywords": [
+                "捷運",
+                "公車"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "164769",
+              "title": "桃園市公車運量每月統計",
+              "publisher": "桃園市政府交通局",
+              "publishedDate": "2023-08-08",
+              "updatedDate": "2026-11-27",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/164769",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/95c565c2-1246-468b-9e5f-89bdd5225ac7/resource/5e6c7a16-3592-4c6d-a6ba-1607dd76980b/download",
+              "description": "公車運量資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：公車）",
+              "matchedKeywords": [
+                "公車"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taoyuan-2026-pol-2",
+          "title": "2. 成家無礙，安居可負擔",
+          "content": "推動全國首創可負擔住宅，與2030年社宅完工萬戶並進，從租屋到成家都能降低負荷，讓青年在桃園有更多安居選擇。",
+          "category": "都市發展",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年桃園市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "27148",
+              "title": "桃園市政府住宅發展處職員官等性別統計報表",
+              "publisher": "桃園市政府都市發展局",
+              "publishedDate": "2016-01-19",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/27148",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/ff1f34ab-c90a-4be6-bc2a-88ca7206f8c2/resource/0d746b3b-537f-4703-9d95-3d4418d6fdde/download",
+              "description": "提供桃園市政府住宅發展處職員官等性別統計報表",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：住宅）",
+              "matchedKeywords": [
+                "住宅"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "27153",
+              "title": "桃園市政府住宅發展處職員年齡統計報表",
+              "publisher": "桃園市政府都市發展局",
+              "publishedDate": "2016-01-19",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/27153",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/f7bd91bc-3353-4b2d-9b7e-e93dfc2471ee/resource/0678d63b-2106-4d29-af0e-df7f42c2c983/download",
+              "description": "提供桃園市政府住宅發展處職員年齡統計報表",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：住宅）",
+              "matchedKeywords": [
+                "住宅"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "27152",
+              "title": "桃園市政府住宅發展處職員學歷統計報表",
+              "publisher": "桃園市政府都市發展局",
+              "publishedDate": "2016-01-19",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/27152",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/7c88010b-245c-400c-8993-5073a590d7eb/resource/0decc43d-5f01-49a8-9b58-04fe72cd787e/download",
+              "description": "提供桃園市政府住宅發展處職員學歷統計報表",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：住宅）",
+              "matchedKeywords": [
+                "住宅"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taoyuan-2026-pol-3",
+          "title": "3. 安心生養，家庭有靠",
+          "content": "從生育、平價托育、免費營養午餐與教育支持，到敬老愛心卡與優質長照，全面減輕民眾與家庭在各個年齡段的負擔，讓城市發展的成果回饋民眾日常生活。",
+          "category": "社會福利",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年桃園市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "147890",
+              "title": "桃園市婦女生育平均年齡每年統計",
+              "publisher": "桃園市政府主計處",
+              "publishedDate": "2022-01-25",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/147890",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/f8903a8d-9044-47a5-b061-dab3d52128c0/resource/f49ba03d-d006-4506-8304-41ef7632cb46/download",
+              "description": "提供桃園市婦女生育平均年齡",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：生育）",
+              "matchedKeywords": [
+                "生育"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "152664",
+              "title": "桃園市托育中心服務人員每年統計",
+              "publisher": "桃園市政府主計處",
+              "publishedDate": "2022-05-06",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/152664",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/ea4e1302-29a3-4243-abe5-5a09e88f8de2/resource/f6927356-8666-46fe-bedb-c19441e1c0cf/download",
+              "description": "提供桃園市托育中心服務人員",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：托育）",
+              "matchedKeywords": [
+                "托育"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "147891",
+              "title": "桃園市一般生育率每年統計",
+              "publisher": "桃園市政府主計處",
+              "publishedDate": "2022-01-25",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/147891",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/f906c20c-fb9a-41ef-86d6-fbd477195869/resource/803eb078-6bdf-446c-8d56-195352c37532/download",
+              "description": "提供桃園市一般生育率",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：生育）",
+              "matchedKeywords": [
+                "生育"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taoyuan-2026-pol-4",
+          "title": "4. 健康桃園，醫療平權",
+          "content": "推進市立醫院一總院、三分院體系，補足沿海與南桃園等地區醫療資源。反對SRF進駐，把健康政策從治療延伸到預防，持續擴大肺癌篩檢與智慧醫療，整體促進民眾健康。",
+          "category": "社會福利",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年桃園市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "149640",
+              "title": "桃園市身心障礙者健康檢查補助計畫醫療院所名單",
+              "publisher": "桃園市政府衛生局",
+              "publishedDate": "2022-02-25",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/149640",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/c8edf32c-107b-4bce-8980-04c633f0365e/resource/d1b71745-db5a-4457-b8ce-b35627d95b47/download",
+              "description": "提供桃園市身心障礙者健康檢查補助計畫醫療院所名單",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：醫療）",
+              "matchedKeywords": [
+                "醫療"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "168378",
+              "title": "桃園市健康幸福家庭計畫醫療院所",
+              "publisher": "桃園市政府婦幼發展局",
+              "publishedDate": "2024-02-20",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/168378",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/4643f52f-a55f-4ac8-bf6c-5d3a5c2af8e7/resource/13cfc41f-f21e-4330-9624-752eded1f6d1/download",
+              "description": "健康幸福家庭計畫院所",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：醫療）",
+              "matchedKeywords": [
+                "醫療"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "128336",
+              "title": "桃園市身心障礙者醫療輔具評估機構一覽表",
+              "publisher": "桃園市政府衛生局",
+              "publishedDate": "2020-07-14",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/128336",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/ad674512-04d1-4efc-aaa1-982bdd86abea/resource/c0e3e19a-22b2-43ef-b28a-c4c0b9d0f919/download",
+              "description": "身心障礙者醫療輔具評估機構一覽表-桃園市",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：醫療）",
+              "matchedKeywords": [
+                "醫療"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taoyuan-2026-pol-5",
+          "title": "5. 產業升級，接軌世界",
+          "content": "以龍科三期與航空城為雙引擎，打造半導體、AI、智慧製造與航空物流基地，帶動中小企業升級與國際連結，將產業優勢轉化為更多好工作，讓桃園成為臺灣下一世代成長核心。",
+          "category": "經濟與產業",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年桃園市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "88507",
+              "title": "桃園市政府實施勞動部補助地方政府參與推動中小企業工作環境輔導改善計畫成果",
+              "publisher": "桃園市政府勞動局",
+              "publishedDate": "2018-07-27",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/88507",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/7c9e6b38-0240-4b76-93b2-0fbe4d880049/resource/bffe4cf5-6fa5-4404-9a28-6ac068b08376/download",
+              "description": "提供桃園市政府實施勞動部補助地方政府參與推動中小企業工作環境輔導改善計畫成果",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：企業）",
+              "matchedKeywords": [
+                "企業"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "152629",
+              "title": "桃園市產業及社福移工人數-性別-每年統計(97年至112年)",
+              "publisher": "桃園市政府主計處",
+              "publishedDate": "2022-05-06",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/152629",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/36d6c2f8-e8ad-493d-954b-8853157e0249/resource/b71d786f-2fd9-4d22-b39c-e8957ef3fc17/download",
+              "description": "提供桃園市產業及社福移工人數-性別(本資料集自113年起停止更新。)",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：產業）",
+              "matchedKeywords": [
+                "產業"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "168496",
+              "title": "桃園市產業類別及行政區域家數統計",
+              "publisher": "桃園市政府經濟發展局",
+              "publishedDate": "2024-04-30",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/168496",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/8d3868ad-e8e5-4c51-9147-ba279bad8b39/resource/923d9d7c-0e68-4ed3-980d-f1fc8e9e3a2a/download",
+              "description": "桃園市產業類別及行政區域家數每季統計報表",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：產業）",
+              "matchedKeywords": [
+                "產業"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taoyuan-2026-pol-6",
+          "title": "6. 城市韌性，科技永續",
+          "content": "面對極端氣候、空污、公共安全，透過科技與制度創新，提升公共工程品質，讓治理從事後處理走向事前預防；並推動循環經濟與產業，打造一座安全、韌性、能夠面對未來挑戰的永續城市。",
+          "category": "環境",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年桃園市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": []
+        },
+        {
+          "id": "taoyuan-2026-pol-7",
+          "title": "7. 質感城市，生活升級",
+          "content": "推動大型巨蛋與國際級藝文活動，打造運動設施、改善公園與公共空間，串聯山海城景觀特色。讓桃園不只適合工作與居住，更成為具備人文休閒生活、值得觀光停留的城市。",
+          "category": "文化",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年桃園市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "147333",
+              "title": "桃園市七大培訓計畫培訓運動種類及項數",
+              "publisher": "桃園市政府體育局",
+              "publishedDate": "2022-01-07",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/147333",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/9c18b9d6-d20f-4e01-9a47-be018cf12415/resource/fbfde325-514f-49bd-89b8-bc4f8b3c3510/download",
+              "description": "提供桃園市七大培訓計畫培訓運動種類及項數資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：運動）",
+              "matchedKeywords": [
+                "運動"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "168068",
+              "title": "桃園市立游泳池及各國民運動中心來館人次",
+              "publisher": "桃園市政府體育局",
+              "publishedDate": "2024-03-21",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/168068",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/e57b0dff-fb17-4786-82a0-9cc24d6c8fb0/resource/c51f2383-c5aa-49d7-8548-3a03cee2a5a5/download",
+              "description": "提供桃園市立游泳池及桃園市各國民運動中心來館人次",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：運動）",
+              "matchedKeywords": [
+                "運動"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "45219",
+              "title": "多功能藝文園區區段徵收開發案",
+              "publisher": "桃園市政府地政局",
+              "publishedDate": "2017-03-22",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/45219",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/36f2c2ab-46ab-431b-9fd5-5be8adda69dd/resource/27593de8-7604-4df3-ad70-95d2209679f1/download",
+              "description": "提供多功能藝文園區區段徵收開發案",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：藝文）",
+              "matchedKeywords": [
+                "藝文"
+              ],
+              "tier": "official"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "label": "中央選舉委員會 115 年選舉計票資訊（桃園市）",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/68000000000000000.html",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "05cc7b904c7a30cc7c88d5b10898c98e",
+      "typeId": "ELC",
+      "subjectId": "C1",
+      "legislatorTypeId": "00",
+      "electionName": "111年直轄市長選舉",
+      "electionYear": 2022,
+      "voteDate": "2022-11-26",
+      "office": "桃園市市長",
+      "constituency": "桃園市",
+      "isElected": true,
+      "votes": 557572,
+      "votePercent": 52.02,
+      "turnoutPercent": 59.46,
+      "validVotes": 1071763,
+      "invalidVotes": 13462,
+      "totalVotesCast": 1085225,
+      "electorate": 1825127,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 120959,
+          "name": "張善政",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 557572,
+          "votePercent": 52.02,
+          "isElected": true,
+          "birthYear": "1954",
+          "education": "博士"
+        },
+        {
+          "candNo": 3,
+          "candId": 120961,
+          "name": "鄭運鵬",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 428983,
+          "votePercent": 40.03,
+          "isElected": false,
+          "birthYear": "1973",
+          "education": "大學"
+        },
+        {
+          "candNo": 2,
+          "candId": 120960,
+          "name": "賴香伶",
+          "partyName": "台灣民眾黨",
+          "partyCode": 350,
+          "partyColor": "#80CED4",
+          "votes": 54926,
+          "votePercent": 5.12,
+          "isElected": false,
+          "birthYear": "1968",
+          "education": "碩士"
+        },
+        {
+          "candNo": 4,
+          "candId": 120962,
+          "name": "鄭寶清",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 30282,
+          "votePercent": 2.83,
+          "isElected": false,
+          "birthYear": "1955",
+          "education": "博士"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/taoyuan-2022-platform.jpg",
+      "bulletinLabel": "中選會 111 年桃園市市長選舉公報",
+      "policies": [
+        {
+          "id": "taoyuan-2022-pol-1",
+          "title": "多都心策略發展",
+          "content": "針對區域特色與分區發展需求，以「產業、效率、永續」為目標，推動多都心生活圈都市計畫，擘劃新的產業發展科技園區。",
+          "category": "都市發展",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年桃園市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": []
+        },
+        {
+          "id": "taoyuan-2022-pol-2",
+          "title": "鐵路捷運新風貌",
+          "content": "以都市設計為基礎，將鐵路地下化原地構築林園大道，打造具區域特色與生活美學的生活環境。",
+          "category": "交通",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年桃園市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "164956",
+              "title": "桃園大眾捷運每月平均日運量統計",
+              "publisher": "桃園市政府桃園捷運公司",
+              "publishedDate": "2023-08-11",
+              "updatedDate": "2026-11-23",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/164956",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/1a51d61b-d040-47c2-9300-9a19d99a46a4/resource/06f878b6-92e3-4b63-9960-1210d12fd27e/download",
+              "description": "提供桃園捷運單月平均日運量。",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：捷運）",
+              "matchedKeywords": [
+                "捷運"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "164957",
+              "title": "桃園大眾捷運各場站運量每月統計表",
+              "publisher": "桃園市政府桃園捷運公司",
+              "publishedDate": "2023-08-11",
+              "updatedDate": "2026-11-23",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/164957",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/7a7e006b-ec19-47ad-8fc8-6640a7a72f8a/resource/f401c58d-f9e2-41e4-91b5-cd0ac7a901e5/download",
+              "description": "提供桃園捷運各站運量統計表",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：捷運）",
+              "matchedKeywords": [
+                "捷運"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "171385",
+              "title": "桃園市捷運工程局興建中捷運路線進度及說明",
+              "publisher": "桃園市政府捷運工程局",
+              "publishedDate": "2024-11-05",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/171385",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/befc5c17-5746-44be-8383-0b32d6bb2578/resource/12667a9d-8842-437c-9dc3-8af5cef0a895/download",
+              "description": "桃園市捷運工程局興建中的捷運路線進度及說明",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：捷運）",
+              "matchedKeywords": [
+                "捷運"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taoyuan-2022-pol-3",
+          "title": "交通更便利",
+          "content": "於加速捷運系統建設同時，推動公車加 YouBike 免費「幸福里程」。改善通學與通勤步行環境，打造大眾運輸與友善步行低碳城市。構建國道與地區客運轉運站，擴大公車轉乘優惠範圍。改善物流業基地附近交通，闢建專用園區。",
+          "category": "交通",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年桃園市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "164769",
+              "title": "桃園市公車運量每月統計",
+              "publisher": "桃園市政府交通局",
+              "publishedDate": "2023-08-08",
+              "updatedDate": "2026-11-27",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/164769",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/95c565c2-1246-468b-9e5f-89bdd5225ac7/resource/5e6c7a16-3592-4c6d-a6ba-1607dd76980b/download",
+              "description": "公車運量資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通、公車）",
+              "matchedKeywords": [
+                "交通",
+                "公車"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "173670",
+              "title": "捷運、公車、Youbike站點公共運輸量分析",
+              "publisher": "桃園市政府經濟發展局",
+              "publishedDate": "2025-06-02",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/173670",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/171ea1ff-3c96-415c-a3e4-1a91ca9b67e2/resource/65ff78f8-bbd9-4c6a-9685-4dfc36936e94/download",
+              "description": "捷運、公車、Youbike站點公共運輸量統計及分析",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：捷運、公車）",
+              "matchedKeywords": [
+                "捷運",
+                "公車"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "76719",
+              "title": "桃園捷運公車轉乘資訊",
+              "publisher": "桃園市政府桃園捷運公司",
+              "publishedDate": "2017-10-11",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/76719",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/592ad1db-c489-418d-9ce5-360a27a57c87/resource/5391a685-e48a-4dc2-8c70-5940dbf1d60d/download",
+              "description": "提供桃園捷運公車轉乘資訊",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：捷運、公車）",
+              "matchedKeywords": [
+                "捷運",
+                "公車"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taoyuan-2022-pol-4",
+          "title": "遊憩環境更優質",
+          "content": "打造更豐富親水遊憩空間。規劃運動園區，結合公辦與民間資源建立微型運動據點。廣設社區共融遊戲特色公園，提升兒童遊樂質量。",
+          "category": "都市發展",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年桃園市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "149605",
+              "title": "桃園市歷年社宅得獎紀錄",
+              "publisher": "桃園市政府都市發展局",
+              "publishedDate": "2022-02-25",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/149605",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/5d7f1e1c-e5b3-41a9-9bb8-fd63644a3235/resource/b846d581-e69e-4525-8ee0-3913bf9ff4f4/download",
+              "description": "桃園市歷年社會住宅得獎紀錄",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：社會住宅、社宅）",
+              "matchedKeywords": [
+                "社會住宅",
+                "社宅"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "149644",
+              "title": "桃園市都市更新地區",
+              "publisher": "桃園市政府都市發展局",
+              "publishedDate": "2022-02-25",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/149644",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/dfca7727-a613-4b06-afaa-176023c5b55e/resource/7b143703-33a5-4b25-891f-b86e48acc3e2/download",
+              "description": "都市更新地區",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：都市更新）",
+              "matchedKeywords": [
+                "都市更新"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "149631",
+              "title": "桃園市歷年包租代管媒合件數",
+              "publisher": "桃園市政府都市發展局",
+              "publishedDate": "2022-02-25",
+              "updatedDate": "2026-05-27",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/149631",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/aa3b76eb-6529-4562-a9aa-ee4f67dc351c/resource/f38720bc-8aad-40ba-b23b-4e4e0ebb0831/download",
+              "description": "歷年包租代管媒合件數",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：包租代管）",
+              "matchedKeywords": [
+                "包租代管"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taoyuan-2022-pol-5",
+          "title": "人人更健康",
+          "content": "鼓勵基層醫療院所投入維護社區民眾健康、完善各項慢性病的服務。",
+          "category": "社會福利",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年桃園市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "149640",
+              "title": "桃園市身心障礙者健康檢查補助計畫醫療院所名單",
+              "publisher": "桃園市政府衛生局",
+              "publishedDate": "2022-02-25",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/149640",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/c8edf32c-107b-4bce-8980-04c633f0365e/resource/d1b71745-db5a-4457-b8ce-b35627d95b47/download",
+              "description": "提供桃園市身心障礙者健康檢查補助計畫醫療院所名單",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：醫療）",
+              "matchedKeywords": [
+                "醫療"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "168378",
+              "title": "桃園市健康幸福家庭計畫醫療院所",
+              "publisher": "桃園市政府婦幼發展局",
+              "publishedDate": "2024-02-20",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/168378",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/4643f52f-a55f-4ac8-bf6c-5d3a5c2af8e7/resource/13cfc41f-f21e-4330-9624-752eded1f6d1/download",
+              "description": "健康幸福家庭計畫院所",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：醫療）",
+              "matchedKeywords": [
+                "醫療"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "128336",
+              "title": "桃園市身心障礙者醫療輔具評估機構一覽表",
+              "publisher": "桃園市政府衛生局",
+              "publishedDate": "2020-07-14",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/128336",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/ad674512-04d1-4efc-aaa1-982bdd86abea/resource/c0e3e19a-22b2-43ef-b28a-c4c0b9d0f919/download",
+              "description": "身心障礙者醫療輔具評估機構一覽表-桃園市",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：醫療）",
+              "matchedKeywords": [
+                "醫療"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taoyuan-2022-pol-6",
+          "title": "安老更快樂",
+          "content": "結合關懷據點增設社區長照站及長照中心，發展活躍、健康、在地老化的友善環境。",
+          "category": "社會福利",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年桃園市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "148536",
+              "title": "桃園市長照交通接送服務單位",
+              "publisher": "桃園市政府社會局",
+              "publishedDate": "2022-02-11",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/148536",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/ad10c5d0-b128-4daf-866e-4cfc9a78dadb/resource/e21c957c-1ff5-4c7e-9fcc-7132b96b0033/download",
+              "description": "協助長照需要第2級(含)以上者就醫及使用長期照顧服務為主要目的交通服務需求",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：長照）",
+              "matchedKeywords": [
+                "長照"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "46350",
+              "title": "桃園市長照A級單位(社區整合型服務中心)",
+              "publisher": "桃園市政府衛生局",
+              "publishedDate": "2017-02-08",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/46350",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/c41983be-ea11-467d-9f20-141abb607b62/resource/8a2921e9-42cb-4f88-ad08-7c1c91d08ad5/download",
+              "description": "桃園市社區整體照顧服務體系A單位一覽表",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：長照）",
+              "matchedKeywords": [
+                "長照"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "171305",
+              "title": "桃園市社區照顧關懷據點暨巷弄長照站名冊",
+              "publisher": "桃園市政府社會局",
+              "publishedDate": "2024-10-28",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/171305",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/3b130906-a8a4-490b-8f0c-666eb4db615a/resource/77b01789-51da-4e14-9e92-2788cc22a09d/download",
+              "description": "社區照顧關懷據點暨巷弄長照站名冊及服務時段",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：長照）",
+              "matchedKeywords": [
+                "長照"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taoyuan-2022-pol-7",
+          "title": "桃園更好玩",
+          "content": "配合自然地景、地方慶典、運動觀光、特色產業等多元主題推動深度旅遊，成為北台灣民眾共享桃花園。",
+          "category": "經濟與產業",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年桃園市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "31878",
+              "title": "桃園市政府觀光旅遊局100-114年度國家賠償新收請求案件數量統計年報表",
+              "publisher": "桃園市政府觀光旅遊局",
+              "publishedDate": "2016-05-17",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/31878",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/72910366-4e3f-4874-91d0-ba825450fe18/resource/1456ebde-9934-4986-abdf-d09ccf128d00/download",
+              "description": "提供桃園市政府觀光旅遊局100-114年度國家賠償新收請求案件數量統計年報表",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：觀光、旅遊）",
+              "matchedKeywords": [
+                "觀光",
+                "旅遊"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "173785",
+              "title": "觀光旅遊景點相關公共設施",
+              "publisher": "桃園市政府經濟發展局",
+              "publishedDate": "2025-06-12",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/173785",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/d8d33797-810e-4e4f-9bc8-30524b3fcca5/resource/a511b7ff-eecd-4e17-a0fb-dfbd6a203fe1/download",
+              "description": "觀光旅遊景點相關公共設施統計資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：觀光、旅遊）",
+              "matchedKeywords": [
+                "觀光",
+                "旅遊"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "171540",
+              "title": "桃園市觀光遊憩區遊客人次每月統計",
+              "publisher": "桃園市政府觀光旅遊局",
+              "publishedDate": "2024-11-25",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/171540",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/b8d5d830-8dcf-4e3a-80d4-f30b5c950f85/resource/f2f104a6-0dc0-42c0-b4a9-ea7b0bf09358/download",
+              "description": "提供桃園市觀光遊憩區遊客人次每月統計報表，資料時間自103年1月開始起計。",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：觀光、旅遊）",
+              "matchedKeywords": [
+                "觀光",
+                "旅遊"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taoyuan-2022-pol-8",
+          "title": "桃園・我的家",
+          "content": "加強保存展現客家、閩南、眷村、原住民、新住民、滇緬等多族群的歷史與文化。",
+          "category": "文化",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年桃園市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "155461",
+              "title": "桃園市客家文化館A6藏書列表(含CDDVD)",
+              "publisher": "桃園市政府客家事務局",
+              "publishedDate": "2022-05-31",
+              "updatedDate": "2026-11-28",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/155461",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/5fa1a7be-da07-4b5f-95de-d803facd7fb3/resource/a12d0d02-4f65-4237-b89e-e59b732fd717/download",
+              "description": "桃園市客家文化館A6館內典藏：圖書、套書、期刊、影音等多媒體相關資料。",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化、客家）",
+              "matchedKeywords": [
+                "文化",
+                "客家"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "156779",
+              "title": "110年客家文化館進館人次-性別",
+              "publisher": "桃園市政府客家事務局",
+              "publishedDate": "2022-07-27",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/156779",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/d325077e-d365-4c09-892e-f5d60fb96394/resource/13e29038-a188-4c3d-8035-c5f45d965120/download",
+              "description": "提供110年客家文化館進館人次-性別",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化、客家）",
+              "matchedKeywords": [
+                "文化",
+                "客家"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "46452",
+              "title": "桃園市客家文化館收費標準表(演藝廳及視聽簡報室)",
+              "publisher": "桃園市政府客家事務局",
+              "publishedDate": "2017-06-13",
+              "updatedDate": "2026-11-16",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/46452",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/0388854a-c4b8-4373-9c14-ea2f950dbd60/resource/10cfb325-3c20-4515-8182-ee763faaf5ed/download",
+              "description": "提供桃園市客家文化館收費標準表(演藝廳及視聽簡報室)",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化、客家）",
+              "matchedKeywords": [
+                "文化",
+                "客家"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taoyuan-2022-pol-9",
+          "title": "產業更智慧",
+          "content": "推動工業4.0、數位／智慧升級。輔導農業運用新科技生產及廣銷，推廣高附加價值新農業。",
+          "category": "經濟與產業",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年桃園市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "152629",
+              "title": "桃園市產業及社福移工人數-性別-每年統計(97年至112年)",
+              "publisher": "桃園市政府主計處",
+              "publishedDate": "2022-05-06",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/152629",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/36d6c2f8-e8ad-493d-954b-8853157e0249/resource/b71d786f-2fd9-4d22-b39c-e8957ef3fc17/download",
+              "description": "提供桃園市產業及社福移工人數-性別(本資料集自113年起停止更新。)",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：產業）",
+              "matchedKeywords": [
+                "產業"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "168496",
+              "title": "桃園市產業類別及行政區域家數統計",
+              "publisher": "桃園市政府經濟發展局",
+              "publishedDate": "2024-04-30",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/168496",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/8d3868ad-e8e5-4c51-9147-ba279bad8b39/resource/923d9d7c-0e68-4ed3-980d-f1fc8e9e3a2a/download",
+              "description": "桃園市產業類別及行政區域家數每季統計報表",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：產業）",
+              "matchedKeywords": [
+                "產業"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "75226",
+              "title": "桃園市政府農業局產銷履歷清冊",
+              "publisher": "桃園市政府農業局",
+              "publishedDate": "2017-10-13",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/75226",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/ad8ac2a5-1561-4199-8c4d-0467671d4325/resource/4ffd7941-d7b7-451c-8a26-d9e711953c11/download",
+              "description": "桃園市產銷履歷調查",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：農業）",
+              "matchedKeywords": [
+                "農業"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taoyuan-2022-pol-10",
+          "title": "城市更數位",
+          "content": "以桃園作為新科技試驗、發展及落實於市政應用之基地。建立數位世界「孿生桃園」，展現桃園過去與未來之風貌。打造桃園成為亞洲數位新科技重要市場，吸引投資與創業。",
+          "category": "都市發展",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年桃園市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "149605",
+              "title": "桃園市歷年社宅得獎紀錄",
+              "publisher": "桃園市政府都市發展局",
+              "publishedDate": "2022-02-25",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/149605",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/5d7f1e1c-e5b3-41a9-9bb8-fd63644a3235/resource/b846d581-e69e-4525-8ee0-3913bf9ff4f4/download",
+              "description": "桃園市歷年社會住宅得獎紀錄",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：社會住宅、社宅）",
+              "matchedKeywords": [
+                "社會住宅",
+                "社宅"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "149644",
+              "title": "桃園市都市更新地區",
+              "publisher": "桃園市政府都市發展局",
+              "publishedDate": "2022-02-25",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/149644",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/dfca7727-a613-4b06-afaa-176023c5b55e/resource/7b143703-33a5-4b25-891f-b86e48acc3e2/download",
+              "description": "都市更新地區",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：都市更新）",
+              "matchedKeywords": [
+                "都市更新"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "149631",
+              "title": "桃園市歷年包租代管媒合件數",
+              "publisher": "桃園市政府都市發展局",
+              "publishedDate": "2022-02-25",
+              "updatedDate": "2026-05-27",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/149631",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/aa3b76eb-6529-4562-a9aa-ee4f67dc351c/resource/f38720bc-8aad-40ba-b23b-4e4e0ebb0831/download",
+              "description": "歷年包租代管媒合件數",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：包租代管）",
+              "matchedKeywords": [
+                "包租代管"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taoyuan-2022-pol-11",
+          "title": "教育更均衡",
+          "content": "推行科技普及教育，增加科技素養、設計思考及生活應用。培育偏鄉師資，搭配遠距教學，減少城鄉教育落差。",
+          "category": "教育",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年桃園市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "152569",
+              "title": "桃園市勞動力參與率按教育程度分每年統計",
+              "publisher": "桃園市政府主計處",
+              "publishedDate": "2022-05-05",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/152569",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/b766bc46-4a4b-4dc7-ad3d-80d1773a8403/resource/12301b84-ee36-480e-acf0-3eb26978ec0f/download",
+              "description": "提供桃園市勞動力參與率按教育程度分",
+              "matchMethod": "領域與關鍵字自動比對（領域：教育；比對關鍵字：教育）",
+              "matchedKeywords": [
+                "教育"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "152659",
+              "title": "桃園市身心障礙學生教育補助人數每年統計",
+              "publisher": "桃園市政府主計處",
+              "publishedDate": "2022-05-06",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/152659",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/cf2d9cca-4840-47e4-bd36-22340ad182e4/resource/97c756f9-4fbc-43f9-aec2-f085e34e9fee/download",
+              "description": "提供桃園市身心障礙學生教育補助人數",
+              "matchMethod": "領域與關鍵字自動比對（領域：教育；比對關鍵字：教育）",
+              "matchedKeywords": [
+                "教育"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "74828",
+              "title": "桃園市政府所屬機關公務人員歷年人數統計（按教育程度區分）",
+              "publisher": "桃園市政府人事處",
+              "publishedDate": "2017-11-13",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/74828",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/15235599-3935-4abe-ae56-1b7147cb4517/resource/e6073b75-1a4a-4ab1-82ad-6a57840ccca5/download",
+              "description": "公務統計報表-桃園市政府所屬機關公務人員人數-按教育程度分",
+              "matchMethod": "領域與關鍵字自動比對（領域：教育；比對關鍵字：教育）",
+              "matchedKeywords": [
+                "教育"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taoyuan-2022-pol-12",
+          "title": "居住不煩惱",
+          "content": "增建青年、勞工住宅，提供平價且工作、生活、教育皆便利的幸福家園。",
+          "category": "都市發展",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年桃園市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "27148",
+              "title": "桃園市政府住宅發展處職員官等性別統計報表",
+              "publisher": "桃園市政府都市發展局",
+              "publishedDate": "2016-01-19",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/27148",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/ff1f34ab-c90a-4be6-bc2a-88ca7206f8c2/resource/0d746b3b-537f-4703-9d95-3d4418d6fdde/download",
+              "description": "提供桃園市政府住宅發展處職員官等性別統計報表",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：住宅）",
+              "matchedKeywords": [
+                "住宅"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "27153",
+              "title": "桃園市政府住宅發展處職員年齡統計報表",
+              "publisher": "桃園市政府都市發展局",
+              "publishedDate": "2016-01-19",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/27153",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/f7bd91bc-3353-4b2d-9b7e-e93dfc2471ee/resource/0678d63b-2106-4d29-af0e-df7f42c2c983/download",
+              "description": "提供桃園市政府住宅發展處職員年齡統計報表",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：住宅）",
+              "matchedKeywords": [
+                "住宅"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "27152",
+              "title": "桃園市政府住宅發展處職員學歷統計報表",
+              "publisher": "桃園市政府都市發展局",
+              "publishedDate": "2016-01-19",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/27152",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/7c88010b-245c-400c-8993-5073a590d7eb/resource/0decc43d-5f01-49a8-9b58-04fe72cd787e/download",
+              "description": "提供桃園市政府住宅發展處職員學歷統計報表",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：住宅）",
+              "matchedKeywords": [
+                "住宅"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taoyuan-2022-pol-13",
+          "title": "育兒更無憂",
+          "content": "增加公托、準公托規模，補助托嬰、育兒與學前教育，擴充義務教育能量，在學區內安心就學。",
+          "category": "社會福利",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年桃園市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "149640",
+              "title": "桃園市身心障礙者健康檢查補助計畫醫療院所名單",
+              "publisher": "桃園市政府衛生局",
+              "publishedDate": "2022-02-25",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/149640",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/c8edf32c-107b-4bce-8980-04c633f0365e/resource/d1b71745-db5a-4457-b8ce-b35627d95b47/download",
+              "description": "提供桃園市身心障礙者健康檢查補助計畫醫療院所名單",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：補助）",
+              "matchedKeywords": [
+                "補助"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "156792",
+              "title": "110年客家事務局補助薪傳師開班之教師人數-開班類別",
+              "publisher": "桃園市政府客家事務局",
+              "publishedDate": "2022-07-27",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/156792",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/ee8ce9e2-8d25-4e54-9e3e-5a689c73c4b0/resource/9b6d99c3-171a-4230-8df5-7c325ee5f57f/download",
+              "description": "提供110年客家事務局補助薪傳師開班之教師人數-開班類別",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：補助）",
+              "matchedKeywords": [
+                "補助"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "152666",
+              "title": "桃園市托嬰中心收托人數每年統計",
+              "publisher": "桃園市政府主計處",
+              "publishedDate": "2022-05-06",
+              "updatedDate": "2026-11-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/152666",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/f3682d03-3e8a-402c-a543-cc8f8bcf450e/resource/db785253-f5d5-454f-8f76-3ad8ade928a0/download",
+              "description": "提供桃園市托嬰中心收托人數",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：托嬰）",
+              "matchedKeywords": [
+                "托嬰"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taoyuan-2022-pol-14",
+          "title": "創業不愁錢",
+          "content": "成立桃青基金投資新創，協助新創進軍國際。",
+          "category": "經濟與產業",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年桃園市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "43236",
+              "title": "桃園市重大投資成果",
+              "publisher": "桃園市政府經濟發展局",
+              "publishedDate": "2017-02-14",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/43236",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/7fcc9286-dec9-4f73-bbc0-7987da7457ba/resource/28a4b0a1-78b4-4b18-9a23-285ae98f6327/download",
+              "description": "提供桃園市重大投資成果,請參閱桃園市政府招商投資網官方網站：https://invest.tycg.gov.tw/",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：投資）",
+              "matchedKeywords": [
+                "投資"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taoyuan-2022-pol-15",
+          "title": "能力好發揮",
+          "content": "支持青年投入工業4.0、科技施政、數位孿生桃園等產業，打造多元高薪在地工作機會，優先補助青年擅長喜好之創業主題（如軟體與網路、電競、設計文創、社會創新等）。",
+          "category": "經濟與產業",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年桃園市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "152629",
+              "title": "桃園市產業及社福移工人數-性別-每年統計(97年至112年)",
+              "publisher": "桃園市政府主計處",
+              "publishedDate": "2022-05-06",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/152629",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/36d6c2f8-e8ad-493d-954b-8853157e0249/resource/b71d786f-2fd9-4d22-b39c-e8957ef3fc17/download",
+              "description": "提供桃園市產業及社福移工人數-性別(本資料集自113年起停止更新。)",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：產業）",
+              "matchedKeywords": [
+                "產業"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "168496",
+              "title": "桃園市產業類別及行政區域家數統計",
+              "publisher": "桃園市政府經濟發展局",
+              "publishedDate": "2024-04-30",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/168496",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/8d3868ad-e8e5-4c51-9147-ba279bad8b39/resource/923d9d7c-0e68-4ed3-980d-f1fc8e9e3a2a/download",
+              "description": "桃園市產業類別及行政區域家數每季統計報表",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：產業）",
+              "matchedKeywords": [
+                "產業"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "45560",
+              "title": "桃園市產業及社福外籍勞工人數",
+              "publisher": "桃園市政府勞動局",
+              "publishedDate": "2017-05-15",
+              "updatedDate": "2026-11-21",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/45560",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/537f704f-ab76-4546-8b9c-70166ad62066/resource/d55e5965-5917-4070-8b0d-77a9a2f7297b/download",
+              "description": "106-114年度桃園市產業及社福外籍勞工人數之統計資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：產業）",
+              "matchedKeywords": [
+                "產業"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taoyuan-2022-pol-16",
+          "title": "創意好展現",
+          "content": "闢建充裕的青年表演、策展、創作空間，融合到市民日常生活。",
+          "category": "文化",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年桃園市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": []
+        }
+      ],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年直轄市長選舉（桃園市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/05cc7b904c7a30cc7c88d5b10898c98e/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "1f7d9f4f6bfe06fdaf4db7df2ed4d60c",
+      "typeId": "ELC",
+      "subjectId": "P0",
+      "legislatorTypeId": "00",
+      "electionName": "第15任總統副總統選舉",
+      "electionYear": 2020,
+      "voteDate": "2020-01-11",
+      "office": "總統、副總統",
+      "constituency": "全國",
+      "isElected": false,
+      "votes": 5522119,
+      "votePercent": 38.61,
+      "turnoutPercent": 74.9,
+      "validVotes": 14300940,
+      "invalidVotes": 163631,
+      "totalVotesCast": 14464571,
+      "electorate": 19311105,
+      "candidates": [
+        {
+          "candNo": 3,
+          "candId": 8081,
+          "name": "蔡英文 / 賴清德",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 8170231,
+          "votePercent": 57.13,
+          "isElected": true,
+          "birthYear": "1956",
+          "education": "博士"
+        },
+        {
+          "candNo": 2,
+          "candId": 8079,
+          "name": "韓國瑜 / 張善政",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 5522119,
+          "votePercent": 38.61,
+          "isElected": false,
+          "birthYear": "1957",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 8077,
+          "name": "宋楚瑜 / 余湘",
+          "partyName": "親民黨",
+          "partyCode": 90,
+          "partyColor": "#F68D55",
+          "votes": 608590,
+          "votePercent": 4.26,
+          "isElected": false,
+          "birthYear": "1942",
+          "education": "博士"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第15任總統副總統選舉（全國）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/1f7d9f4f6bfe06fdaf4db7df2ed4d60c/N/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "桃園市市長",
+      "organization": "桃園市政府",
+      "periodText": "2026-12-25 ～ 2030-12-25（法定任期）",
+      "startDate": "2026-12-25",
+      "endDate": "2030-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會 115 年選舉計票資訊（桃園市）",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/68000000000000000.html",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "桃園市市長",
+      "organization": "桃園市政府",
+      "periodText": "2022-12-25 ～ 2026-12-25（法定任期）",
+      "startDate": "2022-12-25",
+      "endDate": "2026-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年直轄市長選舉（桃園市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/05cc7b904c7a30cc7c88d5b10898c98e/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "行政院院長",
+      "organization": "中華民國",
+      "periodText": "2016-02-01 ～ 2016-05-20",
+      "startDate": "2016-02-01",
+      "endDate": "2016-05-20",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q10294207) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q10294207",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "行政院副院長",
+      "organization": "中華民國",
+      "periodText": "2014-12-07 ～ 2016-01-02",
+      "startDate": "2014-12-07",
+      "endDate": "2016-01-02",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q10294207) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q10294207",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "Minister of Science and Technology",
+      "organization": "中華民國",
+      "periodText": "2014-03-03 ～ 2014-12-08",
+      "startDate": "2014-03-03",
+      "endDate": "2014-12-08",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q10294207) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q10294207",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "行政院院長、副院長、政務委員",
+      "organization": "選舉公報刊載經歷",
+      "periodText": "任職期間：公報未載明",
+      "tier": "official_bulletin",
+      "source": {
+        "label": "中選會 111 年桃園市選舉公報",
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+        "tier": "official_bulletin"
+      }
+    },
+    {
+      "role": "科技部部長",
+      "organization": "選舉公報刊載經歷",
+      "periodText": "任職期間：公報未載明",
+      "tier": "official_bulletin",
+      "source": {
+        "label": "中選會 111 年桃園市選舉公報",
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+        "tier": "official_bulletin"
+      }
+    },
+    {
+      "role": "國家高速電腦中心主任",
+      "organization": "選舉公報刊載經歷",
+      "periodText": "任職期間：公報未載明",
+      "tier": "official_bulletin",
+      "source": {
+        "label": "中選會 111 年桃園市選舉公報",
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+        "tier": "official_bulletin"
+      }
+    },
+    {
+      "role": "Google公司亞洲硬體營運總監",
+      "organization": "選舉公報刊載經歷",
+      "periodText": "任職期間：公報未載明",
+      "tier": "official_bulletin",
+      "source": {
+        "label": "中選會 111 年桃園市選舉公報",
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+        "tier": "official_bulletin"
+      }
+    },
+    {
+      "role": "宏碁電子化事業群副總經理",
+      "organization": "選舉公報刊載經歷",
+      "periodText": "任職期間：公報未載明",
+      "tier": "official_bulletin",
+      "source": {
+        "label": "中選會 111 年桃園市選舉公報",
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+        "tier": "official_bulletin"
+      }
+    }
+  ],
+  "officialDocuments": [
+    {
+      "datasetId": "46434",
+      "title": "桃園市總預算歲出機關別預算總表",
+      "publisher": "桃園市政府主計處",
+      "publishedDate": "2017-02-20",
+      "updatedDate": "2026-11-22",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/46434",
+      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/fd478059-c0e5-4122-90f5-59c3f2f9ac21/resource/da7538ad-6d98-488d-af53-7fbd9d57a90d/download",
+      "description": "提供桃園市總預算歲出機關別預算總表"
+    },
+    {
+      "datasetId": "46344",
+      "title": "桃園市總預算歲入歲出簡明比較分析表",
+      "publisher": "桃園市政府主計處",
+      "publishedDate": "2017-06-03",
+      "updatedDate": "2026-11-22",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/46344",
+      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/bbda1679-fc97-44bb-81f8-5528dd2244c1/resource/c9fcd487-91ec-4fab-9192-396ef627df33/download",
+      "description": "提供桃園市總預算歲入歲出簡明比較分析表"
+    },
+    {
+      "datasetId": "46224",
+      "title": "桃園市總預算歲出機關別預算比較總表",
+      "publisher": "桃園市政府主計處",
+      "publishedDate": "2017-02-20",
+      "updatedDate": "2026-11-21",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/46224",
+      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/0b00a7df-bdef-4fa3-97bc-db650901fcc5/resource/c591b2c2-c625-4775-bdb0-f332191bada8/download",
+      "description": "提供桃園市總預算歲出機關別預算比較總表"
+    },
+    {
+      "datasetId": "45959",
+      "title": "桃園市總預算歲入歲出性質及餘絀簡明比較分析表",
+      "publisher": "桃園市政府主計處",
+      "publishedDate": "2017-06-03",
+      "updatedDate": "2026-11-21",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/45959",
+      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/6669bdfc-f6e2-49bf-ac8a-66f651b80751/resource/78403f58-f0b6-44e3-9d91-a70ae6baaf8a/download",
+      "description": "提供桃園市總預算歲入歲出性質及餘絀簡明比較分析表"
+    },
+    {
+      "datasetId": "167730",
+      "title": "桃園市自願檢視報告施政計畫",
+      "publisher": "桃園市政府智慧城鄉發展委員會",
+      "publishedDate": "2024-02-16",
+      "updatedDate": "2026-11-21",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/167730",
+      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/2e85fa40-b157-4205-831f-e827b79c1e7e/resource/97958ea7-7637-44ad-a99d-e4d6f827210f/download",
+      "description": "桃園市自願檢視報告施政計畫列表，共337項"
+    },
+    {
+      "datasetId": "167731",
+      "title": "桃園市政府施政計畫",
+      "publisher": "桃園市政府智慧城鄉發展委員會",
+      "publishedDate": "2024-02-16",
+      "updatedDate": "2026-11-21",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/167731",
+      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/2f90004f-27f9-4596-a517-c9d4cef1183e/resource/d6a80ca2-ab43-45f9-83af-f0bbb13e238c/download",
+      "description": "提供桃園市政府施政計畫下載"
+    },
+    {
+      "datasetId": "43457",
+      "title": "桃園市總預算歲出政事別預算總表",
+      "publisher": "桃園市政府主計處",
+      "publishedDate": "2017-02-20",
+      "updatedDate": "2026-11-21",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/43457",
+      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/9450a871-05d5-48ad-b941-c722ca2521ff/resource/eb863d48-7f5d-4a22-a543-79e2040533c9/download",
+      "description": "提供桃園市總預算歲出政事別預算總表"
+    },
+    {
+      "datasetId": "43451",
+      "title": "桃園市總預算歲出政事別預算比較總表",
+      "publisher": "桃園市政府主計處",
+      "publishedDate": "2017-02-20",
+      "updatedDate": "2026-11-21",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/43451",
+      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/01065a15-38f3-47aa-91a9-f1971ce5d5fc/resource/00066909-1f6c-4696-a16d-7e7d693e4556/download",
+      "description": "提供桃園市總預算歲出政事別預算比較總表"
+    },
+    {
+      "datasetId": "43456",
+      "title": "桃園市總決算歲出機關別",
+      "publisher": "桃園市政府主計處",
+      "publishedDate": "2017-02-20",
+      "updatedDate": "2026-11-27",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/43456",
+      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/80220d81-086b-4a1b-b06b-074fd5665a00/resource/78cb6553-e65c-4fe7-9466-073152d40145/download",
+      "description": "提供桃園市總決算歲出機關別"
+    },
+    {
+      "datasetId": "46302",
+      "title": "桃園市總預算收支簡明比較分析表",
+      "publisher": "桃園市政府主計處",
+      "publishedDate": "2017-06-03",
+      "updatedDate": "2026-11-21",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/46302",
+      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/60750909-df80-454a-929d-8c11816792a0/resource/0555f50a-0e17-44b7-a0fe-a7774c73421d/download",
+      "description": "總預算收支簡明比較分析表-桃園市"
+    }
+  ],
+  "sources": [
+    {
+      "label": "中央選舉委員會 115 年選舉計票資訊（桃園市）",
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/68000000000000000.html",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 115 年桃園市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "政府資料開放平台 — 桃園市政府開放資料集",
+      "url": "https://data.gov.tw/datasets/search?p=1&size=10&s=_score_desc&rft=%E6%A1%83%E5%9C%92%E5%B8%82",
+      "tier": "official"
+    },
+    {
+      "label": "Wikidata (Q10294207) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q10294207",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

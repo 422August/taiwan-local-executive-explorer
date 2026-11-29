@@ -1,0 +1,893 @@
+{
+  "slug": "nantou-2018",
+  "citySlug": "nantou",
+  "cityName": "南投縣",
+  "cityType": "縣市",
+  "prvCode": "10",
+  "cityCode": "008",
+  "name": "林明溱",
+  "title": "南投縣縣長",
+  "partyName": "中國國民黨",
+  "partyColor": "#6B6BE4",
+  "termStart": "2018-12-25",
+  "termEnd": "2022-12-25",
+  "termNote": null,
+  "latestElectionYear": 2018,
+  "latestVotes": 195385,
+  "latestVotePercent": 66.71,
+  "latestTurnoutPercent": 72.75,
+  "electionYears": [
+    2018,
+    2014,
+    2012,
+    2008,
+    2005,
+    2002,
+    2001,
+    1998
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%8D%97%E6%8A%95%E7%B8%A3%E9%95%B7%E6%9E%97%E6%98%8E%E6%BA%B1%20%28cropped%29.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E6%8A%95%E7%B8%A3%E9%95%B7%E6%9E%97%E6%98%8E%E6%BA%B1%20%28cropped%29.jpg",
+  "birthYear": "1951",
+  "education": "碩士",
+  "policyCount": 0,
+  "careerCount": 9,
+  "governanceLinkCount": 0,
+  "officialDocCount": 8,
+  "wikidataId": "Q8274333",
+  "socialLinks": [
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/LiFaWeiYuanLinMingQin",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q8274333"
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/channel/UCOn5acrDukK-MDoExUudaQw",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q8274333"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "f75e94cad2958f8764f9d090e72b5567",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "107年縣市長選舉",
+      "electionYear": 2018,
+      "voteDate": "2018-11-24",
+      "office": "南投縣縣長",
+      "constituency": "南投縣",
+      "isElected": true,
+      "votes": 195385,
+      "votePercent": 66.71,
+      "turnoutPercent": 72.75,
+      "validVotes": 292845,
+      "invalidVotes": 7763,
+      "totalVotesCast": 300608,
+      "electorate": 413222,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 228,
+          "name": "林明溱",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 195385,
+          "votePercent": 66.71,
+          "isElected": true,
+          "birthYear": "1951",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 229,
+          "name": "洪國浩",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 97460,
+          "votePercent": 33.28,
+          "isElected": false,
+          "birthYear": "1958",
+          "education": "專科"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/107%E5%B9%B4/10%E5%8D%97%E6%8A%95%E7%B8%A3/%E5%8D%97%E6%8A%95%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 107 年南投縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年縣市長選舉（南投縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/f75e94cad2958f8764f9d090e72b5567/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "4d5371ae79267a6fd9bb78199c636cfb",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "103年縣市長選舉",
+      "electionYear": 2014,
+      "voteDate": "2014-11-29",
+      "office": "南投縣縣長",
+      "constituency": "南投縣",
+      "isElected": true,
+      "votes": 149361,
+      "votePercent": 50.96,
+      "turnoutPercent": 73.11,
+      "validVotes": 293080,
+      "invalidVotes": 9656,
+      "totalVotesCast": 302736,
+      "electorate": 414091,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 166,
+          "name": "林明溱",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 149361,
+          "votePercent": 50.96,
+          "isElected": true,
+          "birthYear": "1951",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 165,
+          "name": "李文忠",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 143719,
+          "votePercent": 49.03,
+          "isElected": false,
+          "birthYear": "1958",
+          "education": "高中(職)"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/103%E5%B9%B4/12%E5%8D%97%E6%8A%95%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 103 年南投縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年縣市長選舉（南投縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/4d5371ae79267a6fd9bb78199c636cfb/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "081e3c257ceca0979fd3f92797ce4b8a",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第08屆立法委員選舉 - 區域",
+      "electionYear": 2012,
+      "voteDate": "2012-01-14",
+      "office": "區域立法委員",
+      "constituency": "南投縣第02選舉區",
+      "isElected": true,
+      "votes": 79008,
+      "votePercent": 54.31,
+      "turnoutPercent": 72.18,
+      "validVotes": 145455,
+      "invalidVotes": 2094,
+      "totalVotesCast": 147549,
+      "electorate": 204413,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 6670,
+          "name": "林明溱",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 79008,
+          "votePercent": 54.31,
+          "isElected": true,
+          "birthYear": "1951",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 6668,
+          "name": "賴燕雪",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 66447,
+          "votePercent": 45.68,
+          "isElected": false,
+          "birthYear": "1964",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第08屆立法委員選舉 - 區域（南投縣第02選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/A/06_006_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "92981c3de397c3821d2d3688ca494021",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第07屆立法委員選舉 - 區域",
+      "electionYear": 2008,
+      "voteDate": "2008-01-12",
+      "office": "區域立法委員",
+      "constituency": "南投縣第02選舉區",
+      "isElected": true,
+      "votes": 62344,
+      "votePercent": 57.93,
+      "turnoutPercent": 54.01,
+      "validVotes": 107614,
+      "invalidVotes": 1325,
+      "totalVotesCast": 108939,
+      "electorate": 201707,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 187145,
+          "name": "林明溱",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 62344,
+          "votePercent": 57.93,
+          "isElected": true,
+          "birthYear": "1951",
+          "education": "大學"
+        },
+        {
+          "candNo": 2,
+          "candId": 187146,
+          "name": "湯火聖",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 44397,
+          "votePercent": 41.25,
+          "isElected": false,
+          "birthYear": "1956",
+          "education": "碩士"
+        },
+        {
+          "candNo": 3,
+          "candId": 187147,
+          "name": "陳翠容",
+          "partyName": "大道慈悲濟世黨",
+          "partyCode": 132,
+          "partyColor": "#CDCDCD",
+          "votes": 873,
+          "votePercent": 0.81,
+          "isElected": false,
+          "birthYear": "1973",
+          "education": "高中(職)以下"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第07屆立法委員選舉 - 區域（南投縣第02選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/A/10_008_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "0da76d11a1f55dded2bbc358b26cd293",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "94年縣市長選舉",
+      "electionYear": 2005,
+      "voteDate": "2005-12-03",
+      "office": "南投縣縣長",
+      "constituency": "南投縣",
+      "isElected": false,
+      "votes": 6271,
+      "votePercent": 2.28,
+      "turnoutPercent": 70.48,
+      "validVotes": 275344,
+      "invalidVotes": 5803,
+      "totalVotesCast": 281147,
+      "electorate": 398903,
+      "candidates": [
+        {
+          "candNo": 3,
+          "candId": 193275,
+          "name": "李朝卿",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 124777,
+          "votePercent": 45.32,
+          "isElected": true,
+          "birthYear": "1950",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 193276,
+          "name": "蔡煌瑯",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 83503,
+          "votePercent": 30.33,
+          "isElected": false,
+          "birthYear": "1960",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 193273,
+          "name": "林宗男",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 60793,
+          "votePercent": 22.08,
+          "isElected": false,
+          "birthYear": "1942",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 193274,
+          "name": "林明溱",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 6271,
+          "votePercent": 2.28,
+          "isElected": false,
+          "birthYear": "1951",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 94年縣市長選舉（南投縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/0da76d11a1f55dded2bbc358b26cd293/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "8178fcf3d7aabd51203614f208b75031",
+      "typeId": "ELC",
+      "subjectId": "T2",
+      "legislatorTypeId": "T1",
+      "electionName": "91年縣市議員選舉 - 區域",
+      "electionYear": 2002,
+      "voteDate": "2002-01-26",
+      "office": "縣市議員",
+      "constituency": "南投縣第03選舉區",
+      "isElected": true,
+      "votes": 4941,
+      "votePercent": 17.8,
+      "turnoutPercent": 62.06,
+      "validVotes": 27764,
+      "invalidVotes": 286,
+      "totalVotesCast": 28050,
+      "electorate": 45195,
+      "candidates": [
+        {
+          "candNo": 3,
+          "candId": 26404,
+          "name": "陳錦倫",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 5515,
+          "votePercent": 19.86,
+          "isElected": true,
+          "birthYear": "1965",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 26402,
+          "name": "林明溱",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 4941,
+          "votePercent": 17.8,
+          "isElected": true,
+          "birthYear": "1951",
+          "education": null
+        },
+        {
+          "candNo": 6,
+          "candId": 26407,
+          "name": "陳淑惠",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 4889,
+          "votePercent": 17.61,
+          "isElected": true,
+          "birthYear": "1957",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 26405,
+          "name": "謝明謀",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 4200,
+          "votePercent": 15.13,
+          "isElected": true,
+          "birthYear": "1950",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 26406,
+          "name": "陳垂堂",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 4127,
+          "votePercent": 14.86,
+          "isElected": false,
+          "birthYear": "1950",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 26403,
+          "name": "張王青",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 4092,
+          "votePercent": 14.74,
+          "isElected": false,
+          "birthYear": "1931",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 91年縣市議員選舉 - 區域（南投縣第03選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/A/01_008_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "333346bf02c9949349a6735cebaddf4f",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "90年縣市長選舉",
+      "electionYear": 2001,
+      "voteDate": "2001-12-01",
+      "office": "南投縣縣長",
+      "constituency": "南投縣",
+      "isElected": false,
+      "votes": 48268,
+      "votePercent": 18.76,
+      "turnoutPercent": 67.32,
+      "validVotes": 257243,
+      "invalidVotes": 3259,
+      "totalVotesCast": 260502,
+      "electorate": 386973,
+      "candidates": [
+        {
+          "candNo": 4,
+          "candId": 193487,
+          "name": "林宗男",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 94631,
+          "votePercent": 36.79,
+          "isElected": true,
+          "birthYear": "1942",
+          "education": null
+        },
+        {
+          "candNo": 6,
+          "candId": 193489,
+          "name": "陳振盛",
+          "partyName": "親民黨",
+          "partyCode": 90,
+          "partyColor": "#F68D55",
+          "votes": 63042,
+          "votePercent": 24.51,
+          "isElected": false,
+          "birthYear": "1950",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 193488,
+          "name": "林明溱",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 48268,
+          "votePercent": 18.76,
+          "isElected": false,
+          "birthYear": "1951",
+          "education": null
+        },
+        {
+          "candNo": 7,
+          "candId": 193490,
+          "name": "彭百顯",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 40412,
+          "votePercent": 15.71,
+          "isElected": false,
+          "birthYear": "1949",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 193485,
+          "name": "張明雄",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 7475,
+          "votePercent": 2.91,
+          "isElected": false,
+          "birthYear": "1944",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 193486,
+          "name": "陳胘富",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 2500,
+          "votePercent": 0.97,
+          "isElected": false,
+          "birthYear": "1960",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 193484,
+          "name": "姜君佩",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 915,
+          "votePercent": 0.36,
+          "isElected": false,
+          "birthYear": "1955",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 90年縣市長選舉（南投縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/333346bf02c9949349a6735cebaddf4f/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "1ede7a634ea2fcf6732faa49a71c5af8",
+      "typeId": "ELC",
+      "subjectId": "D2",
+      "legislatorTypeId": "00",
+      "electionName": "87年鄉鎮市長選舉",
+      "electionYear": 1998,
+      "voteDate": "1998-01-24",
+      "office": "鄉鎮市長",
+      "constituency": "南投縣集集鎮",
+      "isElected": true,
+      "votes": 4475,
+      "votePercent": 67.41,
+      "turnoutPercent": 75.16,
+      "validVotes": 6638,
+      "invalidVotes": 87,
+      "totalVotesCast": 6725,
+      "electorate": 8948,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 1984,
+          "name": "林明溱",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 4475,
+          "votePercent": 67.41,
+          "isElected": true,
+          "birthYear": "1951",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 1983,
+          "name": "黃炎明",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 2163,
+          "votePercent": 32.59,
+          "isElected": false,
+          "birthYear": "1942",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 87年鄉鎮市長選舉（南投縣集集鎮）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/1ede7a634ea2fcf6732faa49a71c5af8/D/03_008_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "南投縣縣長",
+      "organization": "南投縣政府",
+      "periodText": "2018-12-25 ～ 2022-12-25（法定任期）",
+      "startDate": "2018-12-25",
+      "endDate": "2022-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年縣市長選舉（南投縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/f75e94cad2958f8764f9d090e72b5567/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "南投縣縣長",
+      "organization": "南投縣政府",
+      "periodText": "2014-12-25 ～ 2018-12-25（法定任期）",
+      "startDate": "2014-12-25",
+      "endDate": "2018-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年縣市長選舉（南投縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/4d5371ae79267a6fd9bb78199c636cfb/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "立法院",
+      "periodText": "2012-02-01 ～ 2014-12-25",
+      "startDate": "2012-02-01",
+      "endDate": "2014-12-25",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8274333) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8274333",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "南投縣第02選舉區",
+      "periodText": "2012年當選（詳見選舉紀錄）",
+      "startDate": "2012-01-14",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第08屆立法委員選舉 - 區域（南投縣第02選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/A/06_006_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "2008-02-01 ～ 2012-01-31",
+      "startDate": "2008-02-01",
+      "endDate": "2012-01-31",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8274333) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8274333",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "南投縣第02選舉區",
+      "periodText": "2008年當選（詳見選舉紀錄）",
+      "startDate": "2008-01-12",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第07屆立法委員選舉 - 區域（南投縣第02選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/A/10_008_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "南投縣議員",
+      "organization": "南投縣",
+      "periodText": "2002-03-01 ～ 2006-02-28",
+      "startDate": "2002-03-01",
+      "endDate": "2006-02-28",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8274333) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8274333",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "縣市議員",
+      "organization": "南投縣第03選舉區",
+      "periodText": "2002年當選（詳見選舉紀錄）",
+      "startDate": "2002-01-26",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 91年縣市議員選舉 - 區域（南投縣第03選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/A/01_008_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "鄉鎮市長",
+      "organization": "南投縣集集鎮",
+      "periodText": "1998年當選（詳見選舉紀錄）",
+      "startDate": "1998-01-24",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 87年鄉鎮市長選舉（南投縣集集鎮）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/1ede7a634ea2fcf6732faa49a71c5af8/D/03_008_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "officialDocuments": [
+    {
+      "datasetId": "168461",
+      "title": "南投縣總預算歲出政事別預算總表",
+      "publisher": "南投縣政府",
+      "publishedDate": "2024-04-24",
+      "updatedDate": "2026-09-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/168461",
+      "downloadUrl": "https://data.nantou.gov.tw/dataset/f33bad70-ccb3-446c-850b-bf08eef4d247/resource/1902aa40-e67d-49cc-a649-537737eff021/download/68..csv",
+      "description": "款、項、科目名稱、經常門（千元）、資本門（千元）、合計（千元）"
+    },
+    {
+      "datasetId": "168463",
+      "title": "南投縣總預算歲入歲出簡明比較分析表",
+      "publisher": "南投縣政府",
+      "publishedDate": "2024-04-24",
+      "updatedDate": "2026-09-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/168463",
+      "downloadUrl": "https://data.nantou.gov.tw/dataset/a312a993-1d9f-410f-8d3f-79a56c8714a6/resource/e42cf4a3-4d5a-4bc3-aab8-941243b1d570/download/67113.csv",
+      "description": "歲入歲出、項目、本年度預算數金額（千元）、本年度預算數百分比（%）、上年度預算數金額（千元）、上年度預算數百分比（%）、前年度決算數金額（千元）、前年度決算數百分比（%）、本年度與上年度比較金額（千元）、本年度與上年度比較增加率（%）"
+    },
+    {
+      "datasetId": "168465",
+      "title": "南投縣總預算歲入歲出性質及餘絀簡明比較分析表",
+      "publisher": "南投縣政府",
+      "publishedDate": "2024-04-24",
+      "updatedDate": "2026-09-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/168465",
+      "downloadUrl": "https://data.nantou.gov.tw/dataset/085840d0-173d-4597-ab76-da514050a1e2/resource/f9cc01d3-100e-443f-9c6a-0f804ebe58d9/download/66113.csv",
+      "description": "經資門、歲入歲出、項目、本年度預算數金額（千元）、本年度預算數百分比（%）、上年度預算數金額（千元）、上年度預算數百分比（%）、前年度決算數金額（千元）、前年度決算數百分比（%）、本年度與上年度比較金額（千元）、本年度與上年度比較增加率（%）"
+    },
+    {
+      "datasetId": "168462",
+      "title": "南投縣總預算歲出機關別預算總表",
+      "publisher": "南投縣政府",
+      "publishedDate": "2024-04-24",
+      "updatedDate": "2026-09-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/168462",
+      "downloadUrl": "https://data.nantou.gov.tw/dataset/976e4da4-3c12-4022-99fc-5207fe74c913/resource/dec09049-107f-4398-aa86-06df69079a76/download/69..csv",
+      "description": "款、科目名稱、經常門（千元）、資本門（千元）、合計（千元）"
+    },
+    {
+      "datasetId": "168374",
+      "title": "南投縣總預算歲入來源別預算總表",
+      "publisher": "南投縣政府",
+      "publishedDate": "2024-04-23",
+      "updatedDate": "2026-09-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/168374",
+      "downloadUrl": "https://data.nantou.gov.tw/dataset/228e4cea-c89a-455a-bdf5-57794a0aef84/resource/fa812fcd-233f-421a-9871-a5614ee4319f/download/65114.csv",
+      "description": "款、項、科目名稱、經常門（千元）、資本門（千元）、合計（千元）"
+    },
+    {
+      "datasetId": "168464",
+      "title": "南投縣總決算歲入歲出決算審定數簡明比較表",
+      "publisher": "南投縣政府",
+      "publishedDate": "2024-04-24",
+      "updatedDate": "2026-09-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/168464",
+      "downloadUrl": "https://data.nantou.gov.tw/dataset/d3cf3453-cecf-4631-9e43-c7b7b1bfb62e/resource/f1664dca-892a-442e-befb-c6f3aad310a9/download/70.csv",
+      "description": "科目、預算數（元）、決算數（元）、決算審定數（元）、決算審定數金額占總數百分比（%）、決算審定數與預算數比較增減金額（元）、決算審定數與預算數比較增減百分比（%）、決算審定數與決算數比較增減金額（元）、決算審定數與決算數比較百分比（%）"
+    },
+    {
+      "datasetId": "57505",
+      "title": "南投縣政府稅務局歲出機關別預算表",
+      "publisher": "南投縣政府",
+      "publishedDate": "2019-12-17",
+      "updatedDate": "2023-07-28",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/57505",
+      "downloadUrl": "https://data.nantou.gov.tw/dataset/7702a464-6c83-4e38-8604-b50a8daefdcc/resource/0eb68dde-36d4-4418-9a69-0ba1b2d7e088/download/109a.csv",
+      "description": "提供本年度、上年度預算數及前年度決算數之比較"
+    },
+    {
+      "datasetId": "78406",
+      "title": "南投縣政府稅務局歲出機關別決算表",
+      "publisher": "南投縣政府",
+      "publishedDate": "2019-12-17",
+      "updatedDate": "2023-07-28",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/78406",
+      "downloadUrl": "https://data.nantou.gov.tw/dataset/88920ad6-c384-4331-9990-bd2d97c6a8c1/resource/f3dd6f38-9a00-4299-ba43-3d8a860fd896/download/107a1.csv",
+      "description": "提供預算數、決算數之實現數、預付數、尚未支付數、應付數、保留數等比較及剔除經費繳庫數"
+    }
+  ],
+  "sources": [
+    {
+      "label": "中央選舉委員會選舉資料庫 — 107年縣市長選舉（南投縣）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/f75e94cad2958f8764f9d090e72b5567/C/00_000_00_000_0000.json",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 107 年南投縣縣長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/107%E5%B9%B4/10%E5%8D%97%E6%8A%95%E7%B8%A3/%E5%8D%97%E6%8A%95%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "政府資料開放平台 — 南投縣政府開放資料集",
+      "url": "https://data.gov.tw/datasets/search?p=1&size=10&s=_score_desc&rft=%E5%8D%97%E6%8A%95%E7%B8%A3",
+      "tier": "official"
+    },
+    {
+      "label": "Wikidata (Q8274333) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q8274333",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

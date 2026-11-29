@@ -1,0 +1,553 @@
+{
+  "slug": "chiayi-county-2022",
+  "citySlug": "chiayi-county",
+  "cityName": "嘉義縣",
+  "cityType": "縣市",
+  "prvCode": "10",
+  "cityCode": "010",
+  "name": "翁章梁",
+  "title": "嘉義縣縣長",
+  "partyName": "民主進步黨",
+  "partyColor": "#76BC89",
+  "termStart": "2022-12-25",
+  "termEnd": "2026-12-25",
+  "termNote": null,
+  "latestElectionYear": 2022,
+  "latestVotes": 171777,
+  "latestVotePercent": 62.85,
+  "latestTurnoutPercent": 67.32,
+  "electionYears": [
+    2022,
+    2018,
+    2002,
+    1996
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%98%89%E7%BE%A9%E7%B8%A3%E9%95%B7%E7%BF%81%E7%AB%A0%E6%A2%81.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E7%B8%A3%E9%95%B7%E7%BF%81%E7%AB%A0%E6%A2%81.jpg",
+  "birthYear": "1965",
+  "education": "碩士",
+  "policyCount": 0,
+  "careerCount": 2,
+  "governanceLinkCount": 0,
+  "officialDocCount": 9,
+  "wikidataId": "Q48928203",
+  "socialLinks": [
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/166058943977155",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q48928203"
+    },
+    {
+      "platform": "instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/onlychiayi/",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q48928203"
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/channel/UCrZAx7Wngycnbni5JfK11_Q",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q48928203"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "63615098f5afa8ec53159c4a86fc01d3",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "111年縣市長選舉",
+      "electionYear": 2022,
+      "voteDate": "2022-11-26",
+      "office": "嘉義縣縣長",
+      "constituency": "嘉義縣",
+      "isElected": true,
+      "votes": 171777,
+      "votePercent": 62.85,
+      "turnoutPercent": 67.32,
+      "validVotes": 273294,
+      "invalidVotes": 11196,
+      "totalVotesCast": 284490,
+      "electorate": 422568,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 144847,
+          "name": "翁章梁",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 171777,
+          "votePercent": 62.85,
+          "isElected": true,
+          "birthYear": "1965",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 144846,
+          "name": "王育敏",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 101517,
+          "votePercent": 37.15,
+          "isElected": false,
+          "birthYear": "1971",
+          "education": "碩士"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/111%E5%B9%B4/01%E7%B4%99%E6%9C%AC%E5%85%AC%E5%A0%B1/%E5%98%89%E7%BE%A9%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/2022-chiayi-county-platform.jpg",
+      "bulletinLabel": "中選會 111 年嘉義縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年縣市長選舉（嘉義縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "f75e94cad2958f8764f9d090e72b5567",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "107年縣市長選舉",
+      "electionYear": 2018,
+      "voteDate": "2018-11-24",
+      "office": "嘉義縣縣長",
+      "constituency": "嘉義縣",
+      "isElected": true,
+      "votes": 145288,
+      "votePercent": 50.95,
+      "turnoutPercent": 70.75,
+      "validVotes": 285147,
+      "invalidVotes": 18122,
+      "totalVotesCast": 303269,
+      "electorate": 428649,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 234,
+          "name": "翁章梁",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 145288,
+          "votePercent": 50.95,
+          "isElected": true,
+          "birthYear": "1965",
+          "education": "碩士"
+        },
+        {
+          "candNo": 4,
+          "candId": 237,
+          "name": "吳育仁",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 84243,
+          "votePercent": 29.54,
+          "isElected": false,
+          "birthYear": "1969",
+          "education": "博士"
+        },
+        {
+          "candNo": 2,
+          "candId": 235,
+          "name": "吳芳銘",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 51020,
+          "votePercent": 17.89,
+          "isElected": false,
+          "birthYear": "1971",
+          "education": "博士"
+        },
+        {
+          "candNo": 3,
+          "candId": 236,
+          "name": "林國龍",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 4596,
+          "votePercent": 1.61,
+          "isElected": false,
+          "birthYear": "1950",
+          "education": "高中(職)"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/107%E5%B9%B4/12%E5%98%89%E7%BE%A9%E7%B8%A3/%E5%98%89%E7%BE%A9%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 107 年嘉義縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年縣市長選舉（嘉義縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/f75e94cad2958f8764f9d090e72b5567/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "32b6dc971e2bcdd8d865fbb37c44012b",
+      "typeId": "ELC",
+      "subjectId": "D2",
+      "legislatorTypeId": "00",
+      "electionName": "91年鄉鎮市長選舉",
+      "electionYear": 2002,
+      "voteDate": "2002-01-26",
+      "office": "鄉鎮市長",
+      "constituency": "嘉義縣義竹鄉",
+      "isElected": false,
+      "votes": 4850,
+      "votePercent": 34.62,
+      "turnoutPercent": 76.67,
+      "validVotes": 14011,
+      "invalidVotes": 196,
+      "totalVotesCast": 14207,
+      "electorate": 18531,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 2951,
+          "name": "李春茂",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 9161,
+          "votePercent": 65.38,
+          "isElected": true,
+          "birthYear": "1962",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 2952,
+          "name": "翁章梁",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 4850,
+          "votePercent": 34.62,
+          "isElected": false,
+          "birthYear": "1965",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 91年鄉鎮市長選舉（嘉義縣義竹鄉）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/32b6dc971e2bcdd8d865fbb37c44012b/D/03_010_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "040a6f261826dc8c7f3a8c15c679e4ef",
+      "typeId": "ELC",
+      "subjectId": "N0",
+      "legislatorTypeId": "N1",
+      "electionName": "第03屆國大代表選舉 - 區域",
+      "electionYear": 1996,
+      "voteDate": "1996-03-23",
+      "office": "第03屆國大代表 - 區域",
+      "constituency": "臺南縣第01選舉區",
+      "isElected": false,
+      "votes": 27747,
+      "votePercent": 10.33,
+      "turnoutPercent": 73.39,
+      "validVotes": 268705,
+      "invalidVotes": 8008,
+      "totalVotesCast": 276713,
+      "electorate": 377034,
+      "candidates": [
+        {
+          "candNo": 3,
+          "candId": 7893,
+          "name": "顏耀星",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 47866,
+          "votePercent": 17.81,
+          "isElected": true,
+          "birthYear": "1958",
+          "education": null
+        },
+        {
+          "candNo": 8,
+          "candId": 7903,
+          "name": "黃偉哲",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 45810,
+          "votePercent": 17.05,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": null
+        },
+        {
+          "candNo": 9,
+          "candId": 7905,
+          "name": "楊榮明",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 35641,
+          "votePercent": 13.26,
+          "isElected": true,
+          "birthYear": "1944",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 7897,
+          "name": "謝清文",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 35583,
+          "votePercent": 13.24,
+          "isElected": true,
+          "birthYear": "1942",
+          "education": null
+        },
+        {
+          "candNo": 7,
+          "candId": 7901,
+          "name": "翁興旺",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 32258,
+          "votePercent": 12.0,
+          "isElected": true,
+          "birthYear": "1948",
+          "education": null
+        },
+        {
+          "candNo": 6,
+          "candId": 7899,
+          "name": "洪秀菊",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 29328,
+          "votePercent": 10.91,
+          "isElected": true,
+          "birthYear": "1949",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 7889,
+          "name": "翁章梁",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 27747,
+          "votePercent": 10.33,
+          "isElected": false,
+          "birthYear": "1965",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 7891,
+          "name": "徐志仁",
+          "partyName": "新黨",
+          "partyCode": 74,
+          "partyColor": "#F4D625",
+          "votes": 8687,
+          "votePercent": 3.23,
+          "isElected": false,
+          "birthYear": "1952",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 7895,
+          "name": "劉輝雄",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 5785,
+          "votePercent": 2.15,
+          "isElected": false,
+          "birthYear": "1966",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第03屆國大代表選舉 - 區域（臺南縣第01選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/N0/N1/040a6f261826dc8c7f3a8c15c679e4ef/A/03_011_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "嘉義縣縣長",
+      "organization": "嘉義縣政府",
+      "periodText": "2022-12-25 ～ 2026-12-25（法定任期）",
+      "startDate": "2022-12-25",
+      "endDate": "2026-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年縣市長選舉（嘉義縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "嘉義縣縣長",
+      "organization": "嘉義縣政府",
+      "periodText": "2018-12-25 ～ 2022-12-25（法定任期）",
+      "startDate": "2018-12-25",
+      "endDate": "2022-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年縣市長選舉（嘉義縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/f75e94cad2958f8764f9d090e72b5567/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "officialDocuments": [
+    {
+      "datasetId": "133936",
+      "title": "嘉義縣警察局施政計畫",
+      "publisher": "嘉義縣警察局",
+      "publishedDate": "2017-06-30",
+      "updatedDate": "2026-01-26",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/133936",
+      "downloadUrl": "https://ws-tm.cyhg.gov.tw/001/Upload/0/relfile/0/0/b93ea698-fd8e-4dbc-8a12-0dd823efba19.csv",
+      "description": "提供本局年度施政計畫"
+    },
+    {
+      "datasetId": "133863",
+      "title": "嘉義縣政府年度施政計畫",
+      "publisher": "嘉義縣政府",
+      "publishedDate": "2017-02-09",
+      "updatedDate": "2025-12-30",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/133863",
+      "downloadUrl": "https://ws-tm.cyhg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTMzMC9yZWxmaWxlLzEyNjQ3LzE1NjMwMy8wOGQwYWQ0Zi02MzE4LTQzMTUtYTQ2Zi0zNWM3ZjgwYjk4NjIuY3N2&n=MS5jc3Y%3d",
+      "description": "為利本府重要施政計畫及預算編列緊密配合，每年度開始前請各局處撰寫施政計畫，內含施政目標與重點、預算配合對照表及重要施政計畫等3表件。"
+    },
+    {
+      "datasetId": "134011",
+      "title": "政府-資訊公開專區-施政計畫及業務統計",
+      "publisher": "嘉義縣政府",
+      "publishedDate": "2016-09-29",
+      "updatedDate": "2025-08-22",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/134011",
+      "downloadUrl": "https://www.cyhg.gov.tw/OpenData.aspx?SN=1D4A4EBE0DB43BDC",
+      "description": "政府-資訊公開專區-施政計畫及業務統計_資料集描述"
+    },
+    {
+      "datasetId": "133704",
+      "title": "嘉義縣竹崎地政事務所-政府公開資訊-施政計畫及業務統計",
+      "publisher": "嘉義縣竹崎地政事務所",
+      "publishedDate": "2016-12-07",
+      "updatedDate": "2024-12-06",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/133704",
+      "downloadUrl": "https://jhuci-land.cyhg.gov.tw/OpenData.aspx?SN=A1E30194B1C3ACDF",
+      "description": "嘉義縣竹崎地政事務所-施政計畫及業務統計"
+    },
+    {
+      "datasetId": "133669",
+      "title": "嘉義縣水上地政事務所-政府公開資訊-施政計畫及業務統計",
+      "publisher": "嘉義縣水上地政事務所",
+      "publishedDate": "2016-11-22",
+      "updatedDate": "2024-12-06",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/133669",
+      "downloadUrl": "https://shueishang-land.cyhg.gov.tw/OpenData.aspx?SN=E71DB76444A71465",
+      "description": "嘉義縣水上地政事務所_施政計畫及業務統計"
+    },
+    {
+      "datasetId": "133832",
+      "title": "嘉義縣水上戶政事務所-政府公開資訊-施政計畫與業務統計",
+      "publisher": "嘉義縣水上戶政事務所",
+      "publishedDate": "2016-12-07",
+      "updatedDate": "2024-12-06",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/133832",
+      "downloadUrl": "https://shueishang-hro.cyhg.gov.tw/OpenData.aspx?SN=89F2D70A41678F4B",
+      "description": "嘉義縣水上戶政事務所-施政計畫與業務統計"
+    },
+    {
+      "datasetId": "133958",
+      "title": "嘉義縣警察局歲出預算編列暨執行統計",
+      "publisher": "嘉義縣警察局",
+      "publishedDate": "2017-08-02",
+      "updatedDate": "2026-04-13",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/133958",
+      "downloadUrl": "https://ws-tm.cyhg.gov.tw/001/Upload/1330/relfile/13620/186239/58fe5a0d-7c13-47df-a591-2a05aa2e3112.csv",
+      "description": "歲出預算編列暨執行情形統計"
+    },
+    {
+      "datasetId": "78101",
+      "title": "嘉義縣消防局各年度歲出機關別預算表",
+      "publisher": "嘉義縣消防局",
+      "publishedDate": "2018-03-16",
+      "updatedDate": "2025-05-20",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/78101",
+      "downloadUrl": "https://ws-tm.cyhg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTMzMC9yZWxmaWxlLzEzNjIwLzE2NDM2NS9jNWE2MWM1MS00NGY4LTRiOGEtOTIwOC02NjhkNjY1NGM0NmUuY3N2&n=5ZiJ576p57ij5raI6Ziy5bGAMTA25bm05bqm5q2y5Ye65qmf6Zec5Yil6aCQ566X6KGoMS5jc3Y%3d&icon=.csv",
+      "description": "嘉義縣消防局各年度機關歲出預算"
+    },
+    {
+      "datasetId": "133803",
+      "title": "嘉義縣竹崎戶政事務所-政府公開資訊-施政計劃與業務統計",
+      "publisher": "嘉義縣竹崎戶政事務所",
+      "publishedDate": "2016-12-07",
+      "updatedDate": "2024-12-06",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/133803",
+      "downloadUrl": "https://chuchi-hro.cyhg.gov.tw/OpenData.aspx?SN=BBCA7394480E4BA9",
+      "description": "嘉義縣竹崎戶政事務所-施政計劃與業務統計"
+    }
+  ],
+  "sources": [
+    {
+      "label": "中央選舉委員會選舉資料庫 — 111年縣市長選舉（嘉義縣）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 111 年嘉義縣縣長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/111%E5%B9%B4/01%E7%B4%99%E6%9C%AC%E5%85%AC%E5%A0%B1/%E5%98%89%E7%BE%A9%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "政府資料開放平台 — 嘉義縣政府開放資料集",
+      "url": "https://data.gov.tw/datasets/search?p=1&size=10&s=_score_desc&rft=%E5%98%89%E7%BE%A9%E7%B8%A3",
+      "tier": "official"
+    },
+    {
+      "label": "Wikidata (Q48928203) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q48928203",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

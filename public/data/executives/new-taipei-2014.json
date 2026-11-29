@@ -1,0 +1,1068 @@
+{
+  "slug": "new-taipei-2014",
+  "citySlug": "new-taipei",
+  "cityName": "新北市",
+  "cityType": "直轄市",
+  "prvCode": "65",
+  "cityCode": "000",
+  "name": "朱立倫",
+  "title": "新北市市長",
+  "partyName": "中國國民黨",
+  "partyColor": "#6B6BE4",
+  "termStart": "2014-12-25",
+  "termEnd": "2018-12-25",
+  "termNote": null,
+  "latestElectionYear": 2014,
+  "latestVotes": 3813365,
+  "latestVotePercent": 31.04,
+  "latestTurnoutPercent": 66.27,
+  "electionYears": [
+    2016,
+    2014,
+    2010,
+    2005,
+    2001,
+    1998
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/LiLuan%20Chu.png?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:LiLuan%20Chu.png",
+  "birthYear": "1961",
+  "education": "博士",
+  "policyCount": 0,
+  "careerCount": 13,
+  "governanceLinkCount": 0,
+  "officialDocCount": 10,
+  "wikidataId": "Q5386280",
+  "socialLinks": [
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/llchu",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5386280"
+    },
+    {
+      "platform": "instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/eric_chu0607/",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5386280"
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/channel/UCLKkPdmVnQ07yYCua5OrPaw",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5386280"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "61b4dda0ebac3332203ef3729a9a0ada",
+      "typeId": "ELC",
+      "subjectId": "P0",
+      "legislatorTypeId": "00",
+      "electionName": "第14任總統副總統選舉",
+      "electionYear": 2016,
+      "voteDate": "2016-01-16",
+      "office": "總統、副總統",
+      "constituency": "全國",
+      "isElected": false,
+      "votes": 3813365,
+      "votePercent": 31.04,
+      "turnoutPercent": 66.27,
+      "validVotes": 12284970,
+      "invalidVotes": 163332,
+      "totalVotesCast": 12448302,
+      "electorate": 18782991,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 8073,
+          "name": "蔡英文 / 陳建仁",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 6894744,
+          "votePercent": 56.12,
+          "isElected": true,
+          "birthYear": "1956",
+          "education": "博士"
+        },
+        {
+          "candNo": 1,
+          "candId": 8071,
+          "name": "朱立倫 / 王如玄",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 3813365,
+          "votePercent": 31.04,
+          "isElected": false,
+          "birthYear": "1961",
+          "education": "博士"
+        },
+        {
+          "candNo": 3,
+          "candId": 8075,
+          "name": "宋楚瑜 / 徐欣瑩",
+          "partyName": "親民黨",
+          "partyCode": 90,
+          "partyColor": "#F68D55",
+          "votes": 1576861,
+          "votePercent": 12.83,
+          "isElected": false,
+          "birthYear": "1942",
+          "education": "博士"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第14任總統副總統選舉（全國）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/61b4dda0ebac3332203ef3729a9a0ada/N/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "45ca615ee3ff7b12238c79783524bd8f",
+      "typeId": "ELC",
+      "subjectId": "C1",
+      "legislatorTypeId": "00",
+      "electionName": "103年直轄市長選舉",
+      "electionYear": 2014,
+      "voteDate": "2014-11-29",
+      "office": "新北市市長",
+      "constituency": "新北市",
+      "isElected": true,
+      "votes": 959302,
+      "votePercent": 50.06,
+      "turnoutPercent": 61.65,
+      "validVotes": 1916283,
+      "invalidVotes": 29780,
+      "totalVotesCast": 1946063,
+      "electorate": 3156402,
+      "candidates": [
+        {
+          "candNo": 3,
+          "candId": 67,
+          "name": "朱立倫",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 959302,
+          "votePercent": 50.06,
+          "isElected": true,
+          "birthYear": "1961",
+          "education": "博士"
+        },
+        {
+          "candNo": 1,
+          "candId": 65,
+          "name": "游錫堃",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 934774,
+          "votePercent": 48.78,
+          "isElected": false,
+          "birthYear": "1948",
+          "education": "大學"
+        },
+        {
+          "candNo": 2,
+          "candId": 66,
+          "name": "李進順",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 22207,
+          "votePercent": 1.15,
+          "isElected": false,
+          "birthYear": "1960",
+          "education": "專科"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/02%E6%96%B0%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 103 年新北市市長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年直轄市長選舉（新北市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/45ca615ee3ff7b12238c79783524bd8f/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "e613c42ee1eddb1fc8c7a75a420ef033",
+      "typeId": "ELC",
+      "subjectId": "C1",
+      "legislatorTypeId": "00",
+      "electionName": "99年直轄市長選舉",
+      "electionYear": 2010,
+      "voteDate": "2010-11-27",
+      "office": "新北市市長",
+      "constituency": "新北市",
+      "isElected": true,
+      "votes": 1115536,
+      "votePercent": 52.6,
+      "turnoutPercent": 71.25,
+      "validVotes": 2120436,
+      "invalidVotes": 21974,
+      "totalVotesCast": 2142410,
+      "electorate": 3006877,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 142,
+          "name": "朱立倫",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 1115536,
+          "votePercent": 52.6,
+          "isElected": true,
+          "birthYear": "1961",
+          "education": "博士"
+        },
+        {
+          "candNo": 2,
+          "candId": 143,
+          "name": "蔡英文",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 1004900,
+          "votePercent": 47.39,
+          "isElected": false,
+          "birthYear": "1956",
+          "education": "博士"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 99年直轄市長選舉（新北市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/e613c42ee1eddb1fc8c7a75a420ef033/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "0da76d11a1f55dded2bbc358b26cd293",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "94年縣市長選舉",
+      "electionYear": 2005,
+      "voteDate": "2005-12-03",
+      "office": "桃園縣縣長",
+      "constituency": "桃園縣",
+      "isElected": true,
+      "votes": 488979,
+      "votePercent": 60.84,
+      "turnoutPercent": 61.77,
+      "validVotes": 803728,
+      "invalidVotes": 11180,
+      "totalVotesCast": 814908,
+      "electorate": 1319334,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 193256,
+          "name": "朱立倫",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 488979,
+          "votePercent": 60.84,
+          "isElected": true,
+          "birthYear": "1961",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 193257,
+          "name": "鄭寶清",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 307965,
+          "votePercent": 38.32,
+          "isElected": false,
+          "birthYear": "1955",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 193258,
+          "name": "吳家登",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 6784,
+          "votePercent": 0.84,
+          "isElected": false,
+          "birthYear": "1959",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 94年縣市長選舉（桃園縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/0da76d11a1f55dded2bbc358b26cd293/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "333346bf02c9949349a6735cebaddf4f",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "90年縣市長選舉",
+      "electionYear": 2001,
+      "voteDate": "2001-12-01",
+      "office": "桃園縣縣長",
+      "constituency": "桃園縣",
+      "isElected": true,
+      "votes": 441827,
+      "votePercent": 55.24,
+      "turnoutPercent": 68.32,
+      "validVotes": 799904,
+      "invalidVotes": 10819,
+      "totalVotesCast": 810723,
+      "electorate": 1186731,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 193468,
+          "name": "朱立倫",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 441827,
+          "votePercent": 55.24,
+          "isElected": true,
+          "birthYear": "1961",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 193467,
+          "name": "彭紹瑾",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 353568,
+          "votePercent": 44.2,
+          "isElected": false,
+          "birthYear": "1957",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 193469,
+          "name": "莊志忠",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 4509,
+          "votePercent": 0.56,
+          "isElected": false,
+          "birthYear": "1934",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 90年縣市長選舉（桃園縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/333346bf02c9949349a6735cebaddf4f/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "b09574a77dbe889722955d9fd9f3cb6b",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第04屆立法委員選舉 - 區域",
+      "electionYear": 1998,
+      "voteDate": "1998-12-05",
+      "office": "區域立法委員",
+      "constituency": "桃園縣桃園縣選舉區",
+      "isElected": true,
+      "votes": 34971,
+      "votePercent": 5.21,
+      "turnoutPercent": 64.33,
+      "validVotes": 670981,
+      "invalidVotes": 9769,
+      "totalVotesCast": 680750,
+      "electorate": 1058166,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 5058,
+          "name": "陳根德",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 61014,
+          "votePercent": 9.09,
+          "isElected": true,
+          "birthYear": "1956",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 5057,
+          "name": "朱鳳芝",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 56235,
+          "votePercent": 8.38,
+          "isElected": true,
+          "birthYear": "1948",
+          "education": null
+        },
+        {
+          "candNo": 22,
+          "candId": 5078,
+          "name": "彭紹瑾",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 46331,
+          "votePercent": 6.9,
+          "isElected": true,
+          "birthYear": "1957",
+          "education": null
+        },
+        {
+          "candNo": 25,
+          "candId": 5081,
+          "name": "邱垂貞",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 45855,
+          "votePercent": 6.83,
+          "isElected": true,
+          "birthYear": "1951",
+          "education": null
+        },
+        {
+          "candNo": 15,
+          "candId": 5071,
+          "name": "呂新民",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 42277,
+          "votePercent": 6.3,
+          "isElected": true,
+          "birthYear": "1940",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 5059,
+          "name": "許鍾碧霞",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 41752,
+          "votePercent": 6.22,
+          "isElected": true,
+          "birthYear": "1948",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 5060,
+          "name": "邱創良",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 38180,
+          "votePercent": 5.69,
+          "isElected": true,
+          "birthYear": "1955",
+          "education": null
+        },
+        {
+          "candNo": 8,
+          "candId": 5064,
+          "name": "鄭寶清",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 37386,
+          "votePercent": 5.57,
+          "isElected": true,
+          "birthYear": "1955",
+          "education": null
+        },
+        {
+          "candNo": 11,
+          "candId": 5067,
+          "name": "鄭金玲",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 36361,
+          "votePercent": 5.42,
+          "isElected": true,
+          "birthYear": "1946",
+          "education": null
+        },
+        {
+          "candNo": 19,
+          "candId": 5075,
+          "name": "朱立倫",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 34971,
+          "votePercent": 5.21,
+          "isElected": true,
+          "birthYear": "1961",
+          "education": null
+        },
+        {
+          "candNo": 16,
+          "candId": 5072,
+          "name": "吳克清",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 30089,
+          "votePercent": 4.48,
+          "isElected": true,
+          "birthYear": "1954",
+          "education": null
+        },
+        {
+          "candNo": 21,
+          "candId": 5077,
+          "name": "黃木添",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 28926,
+          "votePercent": 4.31,
+          "isElected": true,
+          "birthYear": "1936",
+          "education": null
+        },
+        {
+          "candNo": 13,
+          "candId": 5069,
+          "name": "彭添富",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 28895,
+          "votePercent": 4.31,
+          "isElected": false,
+          "birthYear": "1951",
+          "education": null
+        },
+        {
+          "candNo": 9,
+          "candId": 5065,
+          "name": "徐鴻進",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 27432,
+          "votePercent": 4.09,
+          "isElected": false,
+          "birthYear": "1941",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 5061,
+          "name": "郁慕明",
+          "partyName": "新黨",
+          "partyCode": 74,
+          "partyColor": "#F4D625",
+          "votes": 24459,
+          "votePercent": 3.65,
+          "isElected": false,
+          "birthYear": "1940",
+          "education": null
+        },
+        {
+          "candNo": 23,
+          "candId": 5079,
+          "name": "賴來焜",
+          "partyName": "新黨",
+          "partyCode": 74,
+          "partyColor": "#F4D625",
+          "votes": 23101,
+          "votePercent": 3.44,
+          "isElected": false,
+          "birthYear": "1956",
+          "education": null
+        },
+        {
+          "candNo": 26,
+          "candId": 5082,
+          "name": "陳鄭權",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 20385,
+          "votePercent": 3.04,
+          "isElected": false,
+          "birthYear": "1956",
+          "education": null
+        },
+        {
+          "candNo": 20,
+          "candId": 5076,
+          "name": "張慶惠",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 16297,
+          "votePercent": 2.43,
+          "isElected": false,
+          "birthYear": "1942",
+          "education": null
+        },
+        {
+          "candNo": 14,
+          "candId": 5070,
+          "name": "黃智銘",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 14137,
+          "votePercent": 2.11,
+          "isElected": false,
+          "birthYear": "1953",
+          "education": null
+        },
+        {
+          "candNo": 10,
+          "candId": 5066,
+          "name": "曾茂興",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 9335,
+          "votePercent": 1.39,
+          "isElected": false,
+          "birthYear": "1941",
+          "education": null
+        },
+        {
+          "candNo": 17,
+          "candId": 5073,
+          "name": "李光源",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 2055,
+          "votePercent": 0.31,
+          "isElected": false,
+          "birthYear": "1962",
+          "education": null
+        },
+        {
+          "candNo": 12,
+          "candId": 5068,
+          "name": "戴浙",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1953,
+          "votePercent": 0.29,
+          "isElected": false,
+          "birthYear": "1948",
+          "education": null
+        },
+        {
+          "candNo": 24,
+          "candId": 5080,
+          "name": "黃玉嬌",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1885,
+          "votePercent": 0.28,
+          "isElected": false,
+          "birthYear": "1919",
+          "education": null
+        },
+        {
+          "candNo": 6,
+          "candId": 5062,
+          "name": "藍照慶",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 644,
+          "votePercent": 0.1,
+          "isElected": false,
+          "birthYear": "1959",
+          "education": null
+        },
+        {
+          "candNo": 18,
+          "candId": 5074,
+          "name": "余惠南",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 527,
+          "votePercent": 0.08,
+          "isElected": false,
+          "birthYear": "1955",
+          "education": null
+        },
+        {
+          "candNo": 7,
+          "candId": 5063,
+          "name": "關介福",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 499,
+          "votePercent": 0.07,
+          "isElected": false,
+          "birthYear": "1945",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第04屆立法委員選舉 - 區域（桃園縣桃園縣選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/b09574a77dbe889722955d9fd9f3cb6b/A/03_003_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "中國國民黨主席",
+      "organization": "公職機關（詳見 Wikidata 來源）",
+      "periodText": "2021-10-05 ～ 至今／未載明",
+      "startDate": "2021-10-05",
+      "endDate": null,
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5386280) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5386280",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "中國國民黨主席",
+      "organization": "公職機關（詳見 Wikidata 來源）",
+      "periodText": "2015-01-19 ～ 2016-01-01",
+      "startDate": "2015-01-19",
+      "endDate": "2016-01-01",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5386280) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5386280",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "新北市市長",
+      "organization": "新北市政府",
+      "periodText": "2014-12-25 ～ 2018-12-25（法定任期）",
+      "startDate": "2014-12-25",
+      "endDate": "2018-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年直轄市長選舉（新北市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/45ca615ee3ff7b12238c79783524bd8f/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "中國國民黨副主席",
+      "organization": "中國國民黨",
+      "periodText": "2014-04-30 ～ 2015-01-19",
+      "startDate": "2014-04-30",
+      "endDate": "2015-01-19",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5386280) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5386280",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "新北市市長",
+      "organization": "新北市政府",
+      "periodText": "2010-12-25 ～ 2014-12-25（法定任期）",
+      "startDate": "2010-12-25",
+      "endDate": "2014-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 99年直轄市長選舉（新北市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/e613c42ee1eddb1fc8c7a75a420ef033/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "新北市市長",
+      "organization": "新北市政府",
+      "periodText": "2010-12-25 ～ 2018-12-25",
+      "startDate": "2010-12-25",
+      "endDate": "2018-12-25",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5386280) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5386280",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "行政院副院長",
+      "organization": "中華民國",
+      "periodText": "2009-09-10 ～ 2010-05-17",
+      "startDate": "2009-09-10",
+      "endDate": "2010-05-17",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5386280) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5386280",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "中國國民黨副主席",
+      "organization": "中國國民黨",
+      "periodText": "2008-11-22 ～ 2009-10-16",
+      "startDate": "2008-11-22",
+      "endDate": "2009-10-16",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5386280) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5386280",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "桃園縣縣長",
+      "organization": "桃園縣政府",
+      "periodText": "2005-12-25 ～ 2009-12-25（法定任期）",
+      "startDate": "2005-12-25",
+      "endDate": "2009-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 94年縣市長選舉（桃園縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/0da76d11a1f55dded2bbc358b26cd293/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "桃園縣縣長",
+      "organization": "桃園縣政府",
+      "periodText": "2001-12-25 ～ 2005-12-25（法定任期）",
+      "startDate": "2001-12-25",
+      "endDate": "2005-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 90年縣市長選舉（桃園縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/333346bf02c9949349a6735cebaddf4f/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "桃園縣縣長",
+      "organization": "桃園縣",
+      "periodText": "2001-12-20 ～ 2009-09-10",
+      "startDate": "2001-12-20",
+      "endDate": "2009-09-10",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5386280) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5386280",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "1999-02-01 ～ 2001-12-20",
+      "startDate": "1999-02-01",
+      "endDate": "2001-12-20",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q5386280) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q5386280",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "桃園縣桃園縣選舉區",
+      "periodText": "1998年當選（詳見選舉紀錄）",
+      "startDate": "1998-12-05",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第04屆立法委員選舉 - 區域（桃園縣桃園縣選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/b09574a77dbe889722955d9fd9f3cb6b/A/03_003_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "officialDocuments": [
+    {
+      "datasetId": "179114",
+      "title": "116年度新北市總預算案歲出政事別預算比較總表（經資門併計）",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2026-11-13",
+      "updatedDate": "2026-11-17",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/179114",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/59e26cc4-930b-47e2-a73a-eeb81ec459bc/csv/file",
+      "description": "1.116年度新北市總預算案歲出政事別預算比較總表（經資門併計） 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->116年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d8bf58b2f71362064837b29531822b41)或電洽主計處查詢。"
+    },
+    {
+      "datasetId": "179123",
+      "title": "116年度新北市總預算案歲入歲出性質及餘絀簡明比較分析表",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2026-11-13",
+      "updatedDate": "2026-11-17",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/179123",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/963d1d54-ac13-494d-8264-9446251613ca/csv/file",
+      "description": "1.116年度新北市總預算案歲入歲出性質及餘絀簡明比較分析表 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->116年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d8bf58b2f71362064837b29531822b39)或電洽主計處查詢。"
+    },
+    {
+      "datasetId": "179115",
+      "title": "116年度新北市總預算案歲出政事別預算總表",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2026-11-13",
+      "updatedDate": "2026-11-17",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/179115",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/5376ddfe-b8df-4ed6-8df1-a6e854439077/csv/file",
+      "description": "1.116年度新北市總預算案歲出政事別預算總表 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->116年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d8bf58b2f71362064837b29531822b42)或電洽主計處查詢。"
+    },
+    {
+      "datasetId": "179118",
+      "title": "116年度新北市總預算案歲出機關別預算比較總表(經資門併計)",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2026-11-13",
+      "updatedDate": "2026-11-17",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/179118",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/d96f4323-e552-4ea0-af15-453bce97c3b0/csv/file",
+      "description": "1.116年度新北市總預算案歲出機關別預算比較總表(經資門併計) 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->116年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d8bf58b2f71362064837b29531822b43)或電洽主計處查詢。"
+    },
+    {
+      "datasetId": "179116",
+      "title": "116年度新北市總預算案歲出機關別預算總表",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2026-11-13",
+      "updatedDate": "2026-11-17",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/179116",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/0694d608-3154-4297-b189-5f790917973a/csv/file",
+      "description": "1.116年度新北市總預算案歲出機關別預算總表 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->116年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d8bf58b2f71362064837b29531822b44)或電洽主計處查詢。"
+    },
+    {
+      "datasetId": "179124",
+      "title": "116年度新北市總預算案歲入歲出簡明比較分析表",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2026-11-13",
+      "updatedDate": "2026-11-17",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/179124",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/e0ef77d8-270c-4c2b-ad71-c0db2a58a64c/csv/file",
+      "description": "1.116年度新北市總預算案歲入歲出簡明比較分析表 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->116年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d8bf58b2f71362064837b29531822b40)或電洽主計處查詢。"
+    },
+    {
+      "datasetId": "132568",
+      "title": "101年度新北市總預算歲出政事別預算比較總表",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2020-11-10",
+      "updatedDate": "2026-09-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/132568",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/d8d58988-b579-4040-a309-c014e7cf54c9/csv/file",
+      "description": "1.101年度新北市總預算歲出政事別預算比較總表 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->101年度\"(http://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d7bc58f03a37bfb787205e21e4d69679)或電洽主計處查詢。"
+    },
+    {
+      "datasetId": "132653",
+      "title": "101年度新北市總預算歲入歲出簡明比較分析表",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2020-11-12",
+      "updatedDate": "2026-09-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/132653",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/d1520f6b-5467-43d5-b1dd-94bfa4a2abf8/csv/file",
+      "description": "1.101年度新北市總預算歲入歲出簡明比較分析表 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->101年度\"(http://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d7bc58f03a37bfb787205e21e4d69679)或電洽主計處查詢。"
+    },
+    {
+      "datasetId": "146909",
+      "title": "100年度新北市總預算歲出機關別預算比較總表",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2021-12-08",
+      "updatedDate": "2026-09-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/146909",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/24b66f1c-39b4-4ea2-95ef-822c7794cf4b/csv/file",
+      "description": "1.100年度新北市總預算歲出機關別預算比較總表(經資門併計) 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->100年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d7bc58f03a37bfb787205e21e4d69679)或電洽主計處查詢。"
+    },
+    {
+      "datasetId": "146911",
+      "title": "100年度新北市總預算歲出政事別預算比較總表",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2021-12-08",
+      "updatedDate": "2026-09-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/146911",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/5dc201e8-8242-46f9-b17d-0ebfff52f255/csv/file",
+      "description": "1.100年度新北市總預算歲出政事別預算比較總表(經資門併計) 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->100年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d7bc58f03a37bfb787205e21e4d69679)或電洽主計處查詢。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "中央選舉委員會選舉資料庫 — 第14任總統副總統選舉（全國）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/61b4dda0ebac3332203ef3729a9a0ada/N/00_000_00_000_0000.json",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 103 年新北市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/02%E6%96%B0%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "政府資料開放平台 — 新北市政府開放資料集",
+      "url": "https://data.gov.tw/datasets/search?p=1&size=10&s=_score_desc&rft=%E6%96%B0%E5%8C%97%E5%B8%82",
+      "tier": "official"
+    },
+    {
+      "label": "Wikidata (Q5386280) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q5386280",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

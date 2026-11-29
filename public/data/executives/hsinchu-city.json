@@ -1,0 +1,298 @@
+{
+  "slug": "hsinchu-city",
+  "citySlug": "hsinchu-city",
+  "cityName": "新竹市",
+  "cityType": "縣市",
+  "prvCode": "10",
+  "cityCode": "018",
+  "name": "高虹安",
+  "title": "新竹市市長",
+  "partyName": "無黨籍及未經政黨推薦",
+  "partyColor": "#9D9D9D",
+  "termStart": "2026-12-25",
+  "termEnd": "2030-12-25",
+  "termNote": "2022–2026任期曾因案停職並由副市長邱臣遠代理，2026年連任當選。",
+  "latestElectionYear": 2026,
+  "latestVotes": 129159,
+  "latestVotePercent": 57.44,
+  "latestTurnoutPercent": 62.51,
+  "electionYears": [
+    2026,
+    2022
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hung-An%20Kao.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:Hung-An%20Kao.jpg",
+  "birthYear": "1984",
+  "education": "博士",
+  "policyCount": 0,
+  "careerCount": 3,
+  "governanceLinkCount": 0,
+  "officialDocCount": 0,
+  "wikidataId": "Q85885392",
+  "socialLinks": [
+    {
+      "platform": "official_site",
+      "label": "新竹市政府官網",
+      "url": "https://www.hccg.gov.tw/",
+      "tier": "official",
+      "sourceUrl": "https://www.hccg.gov.tw/"
+    },
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/DrAnnKao",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q85885392"
+    },
+    {
+      "platform": "instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/drannkao2021/",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q85885392"
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/channel/UCErtvCkLIhuaplyP-eV1NNg",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q85885392"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "2026-10018",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "115年縣市長選舉",
+      "electionYear": 2026,
+      "voteDate": "2026-11-28",
+      "office": "新竹市市長",
+      "constituency": "新竹市",
+      "isElected": true,
+      "votes": 129159,
+      "votePercent": 57.44,
+      "turnoutPercent": 62.51,
+      "validVotes": 224842,
+      "invalidVotes": 2450,
+      "totalVotesCast": 227292,
+      "electorate": 363638,
+      "candidates": [
+        {
+          "candNo": 1,
+          "name": "高虹安",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyColor": "#9D9D9D",
+          "votes": 129159,
+          "votePercent": 57.44,
+          "isElected": true
+        },
+        {
+          "candNo": 3,
+          "name": "莊競程",
+          "partyName": "民主進步黨",
+          "partyColor": "#53A66F",
+          "votes": 89261,
+          "votePercent": 39.7,
+          "isElected": false
+        },
+        {
+          "candNo": 2,
+          "name": "何志勇",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyColor": "#9D9D9D",
+          "votes": 6422,
+          "votePercent": 2.86,
+          "isElected": false
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%96%B0%E7%AB%B9%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/2026-hsinchu-city-platform.jpg",
+      "bulletinLabel": "中選會 115 年新竹市市長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會 115 年選舉計票資訊（新竹市）",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10018000000000000.html",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "63615098f5afa8ec53159c4a86fc01d3",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "111年縣市長選舉",
+      "electionYear": 2022,
+      "voteDate": "2022-11-26",
+      "office": "新竹市市長",
+      "constituency": "新竹市",
+      "isElected": true,
+      "votes": 98121,
+      "votePercent": 45.02,
+      "turnoutPercent": 62.94,
+      "validVotes": 217941,
+      "invalidVotes": 2842,
+      "totalVotesCast": 220783,
+      "electorate": 350758,
+      "candidates": [
+        {
+          "candNo": 6,
+          "candId": 144870,
+          "name": "高虹安",
+          "partyName": "台灣民眾黨",
+          "partyCode": 350,
+          "partyColor": "#80CED4",
+          "votes": 98121,
+          "votePercent": 45.02,
+          "isElected": true,
+          "birthYear": "1984",
+          "education": "博士"
+        },
+        {
+          "candNo": 5,
+          "candId": 144869,
+          "name": "沈慧虹",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 77764,
+          "votePercent": 35.68,
+          "isElected": false,
+          "birthYear": "1967",
+          "education": "碩士"
+        },
+        {
+          "candNo": 3,
+          "candId": 144867,
+          "name": "林耕仁",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 39391,
+          "votePercent": 18.07,
+          "isElected": false,
+          "birthYear": "1960",
+          "education": "碩士"
+        },
+        {
+          "candNo": 4,
+          "candId": 144868,
+          "name": "李驥羣",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1108,
+          "votePercent": 0.51,
+          "isElected": false,
+          "birthYear": "1956",
+          "education": "高中(職)以下"
+        },
+        {
+          "candNo": 1,
+          "candId": 144865,
+          "name": "黃源甫",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1049,
+          "votePercent": 0.48,
+          "isElected": false,
+          "birthYear": "1954",
+          "education": "博士"
+        },
+        {
+          "candNo": 2,
+          "candId": 144866,
+          "name": "龔偉綸",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 508,
+          "votePercent": 0.23,
+          "isElected": false,
+          "birthYear": "1982",
+          "education": "其他"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/111%E5%B9%B4/01%E7%B4%99%E6%9C%AC%E5%85%AC%E5%A0%B1/%E6%96%B0%E7%AB%B9%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/2022-hsinchu-city-platform.jpg",
+      "bulletinLabel": "中選會 111 年新竹市市長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年縣市長選舉（新竹市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [
+    {
+      "themeId": "7ce3e11b5eb5cfb6f26b4cd8acc333af",
+      "title": "新竹市第11屆市長高虹安罷免案",
+      "voteDate": "2025-07-26",
+      "result": "未通過",
+      "sourceUrl": "https://db.cec.gov.tw/ElecTable/Recall?dataType=tickets&typeId=RCL&subjectId=C2&legisId=00&themeId=7ce3e11b5eb5cfb6f26b4cd8acc333af&dataLevel=C&prvCode=10&cityCode=018&areaCode=00&deptCode=000&liCode=0000"
+    }
+  ],
+  "career": [
+    {
+      "role": "新竹市市長",
+      "organization": "新竹市政府",
+      "periodText": "2026-12-25 ～ 2030-12-25（法定任期）",
+      "startDate": "2026-12-25",
+      "endDate": "2030-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會 115 年選舉計票資訊（新竹市）",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10018000000000000.html",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "新竹市市長",
+      "organization": "新竹市政府",
+      "periodText": "2022-12-25 ～ 2026-12-25（法定任期）",
+      "startDate": "2022-12-25",
+      "endDate": "2026-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年縣市長選舉（新竹市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "2020-02-01 ～ 2022-12-25",
+      "startDate": "2020-02-01",
+      "endDate": "2022-12-25",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q85885392) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q85885392",
+        "tier": "third_party"
+      }
+    }
+  ],
+  "officialDocuments": [],
+  "sources": [
+    {
+      "label": "中央選舉委員會 115 年選舉計票資訊（新竹市）",
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10018000000000000.html",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 115 年新竹市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%96%B0%E7%AB%B9%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "Wikidata (Q85885392) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q85885392",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

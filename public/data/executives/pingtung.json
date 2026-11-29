@@ -1,0 +1,255 @@
+{
+  "slug": "pingtung",
+  "citySlug": "pingtung",
+  "cityName": "屏東縣",
+  "cityType": "縣市",
+  "prvCode": "10",
+  "cityCode": "013",
+  "name": "周春米",
+  "title": "屏東縣縣長",
+  "partyName": "民主進步黨",
+  "partyColor": "#53A66F",
+  "termStart": "2026-12-25",
+  "termEnd": "2030-12-25",
+  "termNote": null,
+  "latestElectionYear": 2026,
+  "latestVotes": 271019,
+  "latestVotePercent": 61.46,
+  "latestTurnoutPercent": 67.44,
+  "electionYears": [
+    2026,
+    2022
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%91%A8%E6%98%A5%E7%B1%B3.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:%E5%91%A8%E6%98%A5%E7%B1%B3.jpg",
+  "birthYear": "1966",
+  "education": "大學",
+  "policyCount": 0,
+  "careerCount": 4,
+  "governanceLinkCount": 0,
+  "officialDocCount": 0,
+  "wikidataId": "Q22774121",
+  "socialLinks": [
+    {
+      "platform": "official_site",
+      "label": "屏東縣政府官網",
+      "url": "https://www.pthg.gov.tw/",
+      "tier": "official",
+      "sourceUrl": "https://www.pthg.gov.tw/"
+    },
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/RiceChouChunMi",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q22774121"
+    },
+    {
+      "platform": "instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/choulittlerice/",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q22774121"
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/channel/UCG80oQ-0M1tZyJkhiGJ8C6g",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q22774121"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "2026-10013",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "115年縣市長選舉",
+      "electionYear": 2026,
+      "voteDate": "2026-11-28",
+      "office": "屏東縣縣長",
+      "constituency": "屏東縣",
+      "isElected": true,
+      "votes": 271019,
+      "votePercent": 61.46,
+      "turnoutPercent": 67.44,
+      "validVotes": 440972,
+      "invalidVotes": 10918,
+      "totalVotesCast": 451890,
+      "electorate": 670027,
+      "candidates": [
+        {
+          "candNo": 2,
+          "name": "周春米",
+          "partyName": "民主進步黨",
+          "partyColor": "#53A66F",
+          "votes": 271019,
+          "votePercent": 61.46,
+          "isElected": true
+        },
+        {
+          "candNo": 1,
+          "name": "蘇清泉",
+          "partyName": "中國國民黨",
+          "partyColor": "#6B6BE4",
+          "votes": 169953,
+          "votePercent": 38.54,
+          "isElected": false
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/2026-pingtung-platform.jpg",
+      "bulletinLabel": "中選會 115 年屏東縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會 115 年選舉計票資訊（屏東縣）",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10013000000000000.html",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "63615098f5afa8ec53159c4a86fc01d3",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "111年縣市長選舉",
+      "electionYear": 2022,
+      "voteDate": "2022-11-26",
+      "office": "屏東縣縣長",
+      "constituency": "屏東縣",
+      "isElected": true,
+      "votes": 217537,
+      "votePercent": 49.09,
+      "turnoutPercent": 67.18,
+      "validVotes": 443153,
+      "invalidVotes": 13229,
+      "totalVotesCast": 456382,
+      "electorate": 679330,
+      "candidates": [
+        {
+          "candNo": 3,
+          "candId": 144850,
+          "name": "周春米",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 217537,
+          "votePercent": 49.09,
+          "isElected": true,
+          "birthYear": "1966",
+          "education": "大學"
+        },
+        {
+          "candNo": 2,
+          "candId": 144849,
+          "name": "蘇清泉",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 206460,
+          "votePercent": 46.59,
+          "isElected": false,
+          "birthYear": "1957",
+          "education": "博士"
+        },
+        {
+          "candNo": 1,
+          "candId": 144848,
+          "name": "詹智鈞",
+          "partyName": "時代力量",
+          "partyCode": 267,
+          "partyColor": "#F2CB0D",
+          "votes": 19156,
+          "votePercent": 4.32,
+          "isElected": false,
+          "birthYear": "1976",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/111%E5%B9%B4/01%E7%B4%99%E6%9C%AC%E5%85%AC%E5%A0%B1/%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/2022-pingtung-platform.jpg",
+      "bulletinLabel": "中選會 111 年屏東縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年縣市長選舉（屏東縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "屏東縣縣長",
+      "organization": "屏東縣政府",
+      "periodText": "2026-12-25 ～ 2030-12-25（法定任期）",
+      "startDate": "2026-12-25",
+      "endDate": "2030-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會 115 年選舉計票資訊（屏東縣）",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10013000000000000.html",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "屏東縣縣長",
+      "organization": "屏東縣政府",
+      "periodText": "2022-12-25 ～ 2026-12-25（法定任期）",
+      "startDate": "2022-12-25",
+      "endDate": "2026-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年縣市長選舉（屏東縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "2020-02-01 ～ 2022-12-25",
+      "startDate": "2020-02-01",
+      "endDate": "2022-12-25",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q22774121) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q22774121",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "2016-02-01 ～ 2020-01-31",
+      "startDate": "2016-02-01",
+      "endDate": "2020-01-31",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q22774121) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q22774121",
+        "tier": "third_party"
+      }
+    }
+  ],
+  "officialDocuments": [],
+  "sources": [
+    {
+      "label": "中央選舉委員會 115 年選舉計票資訊（屏東縣）",
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10013000000000000.html",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 115 年屏東縣縣長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "Wikidata (Q22774121) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q22774121",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

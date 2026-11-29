@@ -1,0 +1,1488 @@
+{
+  "slug": "taichung-2014",
+  "citySlug": "taichung",
+  "cityName": "臺中市",
+  "cityType": "直轄市",
+  "prvCode": "66",
+  "cityCode": "000",
+  "name": "林佳龍",
+  "title": "臺中市市長",
+  "partyName": "民主進步黨",
+  "partyColor": "#76BC89",
+  "termStart": "2014-12-25",
+  "termEnd": "2018-12-25",
+  "termNote": null,
+  "latestElectionYear": 2014,
+  "latestVotes": 693976,
+  "latestVotePercent": 37.58,
+  "latestTurnoutPercent": 56.6,
+  "electionYears": [
+    2022,
+    2018,
+    2014,
+    2012,
+    2005
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%9E%97%E4%BD%B3%E9%BE%8D%E9%83%A8%E9%95%B7.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:%E6%9E%97%E4%BD%B3%E9%BE%8D%E9%83%A8%E9%95%B7.jpg",
+  "birthYear": "1964",
+  "education": "博士",
+  "policyCount": 15,
+  "careerCount": 8,
+  "governanceLinkCount": 38,
+  "officialDocCount": 10,
+  "wikidataId": "Q6550004",
+  "socialLinks": [
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/forpeople",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q6550004"
+    },
+    {
+      "platform": "instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/dragonforpeople/",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q6550004"
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/channel/UC6QNYm12We0CdQZYc6_mWIg",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q6550004"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "05cc7b904c7a30cc7c88d5b10898c98e",
+      "typeId": "ELC",
+      "subjectId": "C1",
+      "legislatorTypeId": "00",
+      "electionName": "111年直轄市長選舉",
+      "electionYear": 2022,
+      "voteDate": "2022-11-26",
+      "office": "新北市市長",
+      "constituency": "新北市",
+      "isElected": false,
+      "votes": 693976,
+      "votePercent": 37.58,
+      "turnoutPercent": 56.6,
+      "validVotes": 1846531,
+      "invalidVotes": 30655,
+      "totalVotesCast": 1877186,
+      "electorate": 3316517,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 120950,
+          "name": "侯友宜",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 1152555,
+          "votePercent": 62.42,
+          "isElected": true,
+          "birthYear": "1957",
+          "education": "博士"
+        },
+        {
+          "candNo": 1,
+          "candId": 120949,
+          "name": "林佳龍",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 693976,
+          "votePercent": 37.58,
+          "isElected": false,
+          "birthYear": "1964",
+          "education": "博士"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/taichung-2022-platform.jpg",
+      "bulletinLabel": "中選會 111 年臺中市市長選舉公報",
+      "policies": [
+        {
+          "id": "taichung-2014-2022-pol-1",
+          "title": "發展軌道捷運，是台中刻不容緩的交通建設",
+          "content": "捷運藍線動工，推動已通車之綠線及藍線延伸，發展機場橘線、屯區紫線、崇德豐原紅線、科工綠松線、豐科黃線、山海環線。",
+          "category": "交通",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺中市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "179122",
+              "title": "115年第三季臺中市外送員交通事故統計",
+              "publisher": "臺中市政府警察局",
+              "publishedDate": "2026-11-17",
+              "updatedDate": "2026-11-17",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/179122",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=f7d1fd2e-9606-45aa-bdd6-d1beaa2fe6f4",
+              "description": "臺中市外送平台外送員交通事故統計表",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通）",
+              "matchedKeywords": [
+                "交通"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "178923",
+              "title": "訂正暨變更臺中市都市計畫主要計畫(配合西屯區捷運​G8a站)案",
+              "publisher": "臺中市政府都市發展局",
+              "publishedDate": "2026-10-16",
+              "updatedDate": "2026-10-16",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/178923",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=f33eb6fb-e584-4127-8bf9-355e06a420eb",
+              "description": "整理發布實施「訂正暨變更臺中市都市計畫主要計畫(配合西屯區捷運​G8a站)案」計畫書、圖，並自115年1月13日起生效，請以原公告資訊為準。",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：捷運）",
+              "matchedKeywords": [
+                "捷運"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "178922",
+              "title": "變更台中港特定區計畫(配合臺中都會區大眾捷運系統藍線建設計畫)(第一階段)案",
+              "publisher": "臺中市政府都市發展局",
+              "publishedDate": "2026-10-16",
+              "updatedDate": "2026-10-16",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/178922",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=5d8bbee2-a927-4604-ac44-794b65c07e9a",
+              "description": "整理發布實施「變更台中港特定區計畫(配合臺中都會區大眾捷運系統藍線建設計畫)(第一階段)案」計畫書、圖，並自114年8月18日起生效，請以原公告資訊為準。",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：捷運）",
+              "matchedKeywords": [
+                "捷運"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taichung-2014-2022-pol-2",
+          "title": "暢通公路轉運，縫合山海屯都",
+          "content": "開闢重要幹道、增設立體匝道，以「山、海、屯、都」轉運中心結合捷運、鐵路、客運、雙十公車、小黃公車、汽機車、iBike。",
+          "category": "交通",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺中市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "176986",
+              "title": "變更高速公路王田交流道附近特定區計畫(高速鐵路台中車站地區)主要計畫通盤檢討案",
+              "publisher": "臺中市政府都市發展局",
+              "publishedDate": "2026-03-02",
+              "updatedDate": "2026-10-16",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/176986",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=8d42420e-2e6a-4b0e-9f52-d2019d6ea2ef",
+              "description": "發布實施「變更高速公路王田交流道附近特定區計畫(高速鐵路台中車站地區)主要計畫通盤檢討案」都市計畫書、圖，並自109年1月17日零時起生效。",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：鐵路、公路）",
+              "matchedKeywords": [
+                "鐵路",
+                "公路"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "177074",
+              "title": "擬定高速公路王田交流道附近特定區計畫（不包括 高速鐵路台中車站地區）（兒五西側整體開發區）細部計畫案",
+              "publisher": "臺中市政府都市發展局",
+              "publishedDate": "2026-03-02",
+              "updatedDate": "2026-10-16",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/177074",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=983c55b4-5786-4ce3-8387-13e969d257c9",
+              "description": "發布實施「擬定高速公路王田交流道附近特定區計畫（不包括 高速鐵路台中車站地區）（兒五西側整體開發區）細部計畫案」都市計畫書、圖，並自109年12月25日零時起生效。",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：鐵路、公路）",
+              "matchedKeywords": [
+                "鐵路",
+                "公路"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "171919",
+              "title": "變更高速公路王田交流道附近特定區計畫（不包括高速鐵路台中車站地區）（第二次通盤檢討暫予保留第4案兒五西側（原廣二用地附近）變更 ）案",
+              "publisher": "臺中市政府都市發展局",
+              "publishedDate": "2024-12-11",
+              "updatedDate": "2026-06-22",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/171919",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=8dbabb1c-4a09-4b15-8b51-a89346a7992d",
+              "description": "發布實施「變更高速公路王田交流道附近特定區計畫（不包括高速鐵路台中車站地區）（第二次通盤檢討暫予保留第4案兒五西側（原廣二用地附近）變更 ）案」都市計畫書、圖，並自109年12月24日零時起生效。",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：鐵路、公路）",
+              "matchedKeywords": [
+                "鐵路",
+                "公路"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taichung-2014-2022-pol-3",
+          "title": "嚴加管控污染源已見成效，持續大力改善空品",
+          "content": "台中是中南部首座達成符合國家空品標準的城市；強力控污管煤、輔導公民營事業能源轉型，增加電動運具及充電設施，逐步落實淨零碳排。",
+          "category": "環境",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺中市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": []
+        },
+        {
+          "id": "taichung-2014-2022-pol-4",
+          "title": "營造市民人本環境、友善毛小孩，持續改善城市生活空間",
+          "content": "持續闢建美樂地共融公園、道路燙平計畫，優化通勤通學、自行車、慢跑、步行空間，發展智慧交通管理平台；增設毛小孩遛寵專區，深化動保教育。",
+          "category": "都市發展",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺中市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "176967",
+              "title": "變更臺中市都市計畫（臺灣省實施區段徵收五年計畫範圍－廍子地區）細部計畫（部分文中小用地 文中小3）為社會福利設施用地（配合社會住宅興辦計畫）案",
+              "publisher": "臺中市政府都市發展局",
+              "publishedDate": "2026-03-02",
+              "updatedDate": "2026-10-14",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/176967",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=8140f3b9-5911-4553-9691-fb0ce9e5094d",
+              "description": "整理發布實施「變更臺中市都市計畫(臺灣省實施區段徵收五年計畫範圍－廍子地區)細部計畫(部分文中小用地(文中小3)為社會福利設施用地)(配合社會住宅興辦計畫)案」計畫書、圖，並自112年11月21日零時起生效，請以原公告資訊為準。",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：社會住宅）",
+              "matchedKeywords": [
+                "社會住宅"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "177009",
+              "title": "變更臺中市都市計畫主要計畫(部分文中小用地（文中小3）為社會福利設施用地）（配合社會住宅興辦計畫）案",
+              "publisher": "臺中市政府都市發展局",
+              "publishedDate": "2026-03-02",
+              "updatedDate": "2026-10-14",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/177009",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=e9046a47-c03c-439a-a69f-e610edfb8c7f",
+              "description": "整理發布實施「變更臺中市都市計畫主要計畫(部分文中小用地(文中小3)為社會福利設施用地)(配合社會住宅興辦計畫)案」計畫書、圖，並自112年11月21日零時起生效，請以原公告資訊為準。",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：社會住宅）",
+              "matchedKeywords": [
+                "社會住宅"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "83957",
+              "title": "臺中市都市更新辦理進度",
+              "publisher": "臺中市政府都市發展局",
+              "publishedDate": "2018-05-28",
+              "updatedDate": "2026-03-18",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/83957",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=5038e29c-fdc7-4962-a4c2-bf6787c02af4",
+              "description": "提供臺中市都市更新辦理進度，包含審議中及已審定未核定。",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：都市更新）",
+              "matchedKeywords": [
+                "都市更新"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taichung-2014-2022-pol-5",
+          "title": "托育少負擔、養老多服務、運動增健康，是照顧市民不變的堅持",
+          "content": "公托收托數倍倍增、公幼再加量，推動區區有親子館，持續老人健保補助，擴大敬老愛心卡服務，增設國民暨兒童運動中心及各種運動場域。",
+          "category": "社會福利",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺中市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "98861",
+              "title": "10730-04-22-2 臺中市中低收入老人租賃房屋租金或住宅修繕補助",
+              "publisher": "臺中市政府社會局",
+              "publishedDate": "2019-02-14",
+              "updatedDate": "2026-08-06",
+              "format": "XML",
+              "datasetUrl": "https://data.gov.tw/dataset/98861",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=8ffa0c54-5c26-4e2b-bb40-031dbb700396",
+              "description": "臺中市中低收入老人租賃房屋租金或住宅修繕補助半年報",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：老人、補助）",
+              "matchedKeywords": [
+                "老人",
+                "補助"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "115897",
+              "title": "30220-02-02-2 臺中市原住民學前教育及兒童托育補助情形",
+              "publisher": "臺中市政府原住民族事務委員會",
+              "publishedDate": "2020-01-31",
+              "updatedDate": "2026-03-18",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/115897",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=0581df23-bf53-4f95-936b-080b1bec6012",
+              "description": "本市各公私立幼兒園原住民學前教育及兒童托育補助情形",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：托育、補助）",
+              "matchedKeywords": [
+                "托育",
+                "補助"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "113591",
+              "title": "10730-04-06-2 臺中市老人福利服務成果(三)-中低收入老人補助裝置假牙服務",
+              "publisher": "臺中市政府社會局",
+              "publishedDate": "2019-12-19",
+              "updatedDate": "2026-03-18",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/113591",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=dbfcccec-cee7-4e8d-9a39-06050d109cc9",
+              "description": "低(中低)收入65歲以上老人暨55歲以上原住民補助裝置假牙服務",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：老人、補助）",
+              "matchedKeywords": [
+                "老人",
+                "補助"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taichung-2014-2022-pol-6",
+          "title": "構築八大安心網，給市民最妥善的生活照護",
+          "content": "加強警政治安、消防公安、兒童安全、醫療服務、捍衛食安、迅實防疫、身障服務、長期照護八大安心網；興建市立醫院，提升醫療長照量能。",
+          "category": "治安",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺中市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "110071",
+              "title": "10983-01-03-2 臺中市消防緊急救護到院前心肺功能停止傷病患統計",
+              "publisher": "臺中市政府消防局",
+              "publishedDate": "2019-10-31",
+              "updatedDate": "2026-11-06",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/110071",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=347595b6-8a7a-4b77-a5c1-52c7e0ff4bc6",
+              "description": "緊急救護到院前心肺功能停止傷病患統計",
+              "matchMethod": "領域與關鍵字自動比對（領域：治安；比對關鍵字：消防）",
+              "matchedKeywords": [
+                "消防"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "177049",
+              "title": "變更大肚都市計畫主要計畫(部分廣場兼停車場用地為機關用地)(配合大肚消防分隊遷建計畫)案",
+              "publisher": "臺中市政府都市發展局",
+              "publishedDate": "2026-03-02",
+              "updatedDate": "2026-10-16",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/177049",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=c1ecdce8-bfe9-4680-90bc-e87c71805052",
+              "description": "發布實施「變更大肚都市計畫主要計畫(部分廣場兼停車場用地為機關用地)(配合大肚消防分隊遷建計畫)案」都市計畫書、圖，並自109年1月14日零時起生效。",
+              "matchMethod": "領域與關鍵字自動比對（領域：治安；比對關鍵字：消防）",
+              "matchedKeywords": [
+                "消防"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "178846",
+              "title": "114年度消防局統計年報",
+              "publisher": "臺中市政府消防局",
+              "publishedDate": "2026-10-13",
+              "updatedDate": "2026-10-13",
+              "format": "PDF",
+              "datasetUrl": "https://data.gov.tw/dataset/178846",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=74a5268d-d54f-4594-8b69-4eebf7cf62cc",
+              "description": "本資料集為114年度消防局統計年報，旨在提供全面且精確的消防安全數據，以提升市民生活安全品質。內容涵蓋火災發生次數、起火原因分析、消防人員配置與訓練狀況、消防設備維護情形等重要指標。透過對這些數據，可了解本市消防安全現況，並針對潛在風險提出改善建議。\n\n此資料集不僅可供消防局內部進行決策參考，亦可供相關研究機構作為防災教育與研究之用。此外，亦可作為本市消防安全政策制定與成效評估的重要依據，進而提升整體防災體系效能。",
+              "matchMethod": "領域與關鍵字自動比對（領域：治安；比對關鍵字：消防）",
+              "matchedKeywords": [
+                "消防"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taichung-2014-2022-pol-7",
+          "title": "優化適才適性教育，改善校園軟硬體設施，重視教師權益",
+          "content": "推行適性及多樣化課程，加強雙語教學環境；增進本職學能，重視品德教育；持續提升教師工作權益，擴大辦理本市首創教師全時進修計畫。",
+          "category": "教育",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺中市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "103707",
+              "title": "10460-01-01-2 臺中市國民中學受輔學生及認輔教師統計",
+              "publisher": "臺中市政府教育局",
+              "publishedDate": "2019-06-19",
+              "updatedDate": "2026-06-21",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/103707",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=5554a152-c2fc-411d-bcc3-c5ae35cafe72",
+              "description": "臺中市國民中學受輔學生及認輔教師統計",
+              "matchMethod": "領域與關鍵字自動比對（領域：教育；比對關鍵字：教育、教師）",
+              "matchedKeywords": [
+                "教育",
+                "教師"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "90033",
+              "title": "10420-01-04-2 臺中市國中教師主要任教領域統計",
+              "publisher": "臺中市政府教育局",
+              "publishedDate": "2018-08-23",
+              "updatedDate": "2026-06-21",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/90033",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=12b943f2-1c55-4ddf-974a-be6f64f5f4ad",
+              "description": "臺中市國中教師主要任教領域統計",
+              "matchMethod": "領域與關鍵字自動比對（領域：教育；比對關鍵字：教育、教師）",
+              "matchedKeywords": [
+                "教育",
+                "教師"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "90034",
+              "title": "10420-01-05-2 臺中市國小教師主要任教領域統計",
+              "publisher": "臺中市政府教育局",
+              "publishedDate": "2018-08-23",
+              "updatedDate": "2026-06-21",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/90034",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=61b2c64d-c9af-4359-a530-e9f6b6e1e75a",
+              "description": "臺中市國小教師主要任教領域統計",
+              "matchMethod": "領域與關鍵字自動比對（領域：教育；比對關鍵字：教育、教師）",
+              "matchedKeywords": [
+                "教育",
+                "教師"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taichung-2014-2022-pol-8",
+          "title": "培育青年專業技能及職涯發展，協助青年落地深耕，並深化公民參與",
+          "content": "輔導青年創業及就業，設立青創夢想家單一服務窗口；增進青年國際視野，擴大青年參與公共政策。",
+          "category": "經濟與產業",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺中市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "130579",
+              "title": "臺中市就業服務處就業相關補助措施",
+              "publisher": "臺中市政府勞工局",
+              "publishedDate": "2020-10-06",
+              "updatedDate": "2026-09-08",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/130579",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=8db36e3e-3264-429c-9608-fdeedf4c1c0d",
+              "description": "收錄臺中市就業服務處就業相關補助措施，含類別、補助名稱、補助內容、補助對象、設籍條件、居住日數是否需大於183日、收入條件每人每月上限、其他補助條件與資格、應備文件、收件洽辦單位、聯繫方式\t、申辦流程、網址、洽辦單位等。",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：就業）",
+              "matchedKeywords": [
+                "就業"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "90463",
+              "title": "30220-09-01-2 臺中市輔導原住民職業訓練及就業服務統計",
+              "publisher": "臺中市政府原住民族事務委員會",
+              "publishedDate": "2018-09-03",
+              "updatedDate": "2026-09-06",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/90463",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=034c819e-2f74-4815-bee0-793ad1d8ece4",
+              "description": "有關本市辦理輔導原住民職業訓練（含甲乙丙級）及就業服務統計",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：就業）",
+              "matchedKeywords": [
+                "就業"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "84985",
+              "title": "臺中市違反就業服務法僱用外籍移工案件統計",
+              "publisher": "臺中市政府勞工局",
+              "publishedDate": "2018-05-04",
+              "updatedDate": "2026-03-18",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/84985",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=a5b595e4-8954-4f79-9078-cf3dc8679703",
+              "description": "臺中市政府勞工局裁處違反就業服務法統計表",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：就業）",
+              "matchedKeywords": [
+                "就業"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taichung-2014-2022-pol-9",
+          "title": "任內承諾社會住宅5千戶已達標，將持續建置達1萬8千戶",
+          "content": "本市24處基地已興辦7146戶，接續興辦達1萬8千戶台中好宅（台中自辦1萬戶，併計中央興建8千戶）。",
+          "category": "都市發展",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺中市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "176967",
+              "title": "變更臺中市都市計畫（臺灣省實施區段徵收五年計畫範圍－廍子地區）細部計畫（部分文中小用地 文中小3）為社會福利設施用地（配合社會住宅興辦計畫）案",
+              "publisher": "臺中市政府都市發展局",
+              "publishedDate": "2026-03-02",
+              "updatedDate": "2026-10-14",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/176967",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=8140f3b9-5911-4553-9691-fb0ce9e5094d",
+              "description": "整理發布實施「變更臺中市都市計畫(臺灣省實施區段徵收五年計畫範圍－廍子地區)細部計畫(部分文中小用地(文中小3)為社會福利設施用地)(配合社會住宅興辦計畫)案」計畫書、圖，並自112年11月21日零時起生效，請以原公告資訊為準。",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：社會住宅、住宅）",
+              "matchedKeywords": [
+                "社會住宅",
+                "住宅"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "177009",
+              "title": "變更臺中市都市計畫主要計畫(部分文中小用地（文中小3）為社會福利設施用地）（配合社會住宅興辦計畫）案",
+              "publisher": "臺中市政府都市發展局",
+              "publishedDate": "2026-03-02",
+              "updatedDate": "2026-10-14",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/177009",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=e9046a47-c03c-439a-a69f-e610edfb8c7f",
+              "description": "整理發布實施「變更臺中市都市計畫主要計畫(部分文中小用地(文中小3)為社會福利設施用地)(配合社會住宅興辦計畫)案」計畫書、圖，並自112年11月21日零時起生效，請以原公告資訊為準。",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：社會住宅、住宅）",
+              "matchedKeywords": [
+                "社會住宅",
+                "住宅"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "84140",
+              "title": "臺中市社會住宅基地地號及面積表",
+              "publisher": "臺中市政府都市發展局",
+              "publishedDate": "2018-05-28",
+              "updatedDate": "2026-03-18",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/84140",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=0b7524c6-e550-45a3-90b1-79af9e43aa10",
+              "description": "臺中市社會住宅基地地號及面積表資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：社會住宅、住宅）",
+              "matchedKeywords": [
+                "社會住宅",
+                "住宅"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taichung-2014-2022-pol-10",
+          "title": "保障勞工權益，提高農漁民收益，厚植勞動力及農作力",
+          "content": "輔導勞工創業及就業多元技能，保障勞工權益；輔導、補助農漁友生產技術及機具設施，拓展農產品國內外市場，推動智慧產銷及產學聯盟。",
+          "category": "經濟與產業",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺中市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "177004",
+              "title": "變更臺中市都市計畫主要計畫(部分市場用地為宗教專用區、廣場兼停車場用地及電力用地、部分公園用地及電力用地為市場用地)案",
+              "publisher": "臺中市政府都市發展局",
+              "publishedDate": "2026-03-02",
+              "updatedDate": "2026-10-16",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/177004",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=34f34f72-cad0-4e29-a241-16af40631c65",
+              "description": "整理發布實施「變更臺中市都市計畫主要計畫(部分市場用地為宗教專用區、廣場兼停車場用地及電力用地、部分公園用地及電力用地為市場用地)案」計劃書、圖，並自110年12月14日零時起生效，請以原公告資訊為準",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：市場）",
+              "matchedKeywords": [
+                "市場"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "177060",
+              "title": "變更台中港特定區計畫(市場用地(市64-2)為第四種住宅區及道路用地)案",
+              "publisher": "臺中市政府都市發展局",
+              "publishedDate": "2026-03-02",
+              "updatedDate": "2026-10-16",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/177060",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=67250b0c-ee14-4666-a401-1ac2a75b7e37",
+              "description": "發布實施「變更台中港特定區計畫(市場用地(市64-2)為第四種住宅區及道路用地)案」都市計畫書、圖，並自109年6月18日零時起生效。",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：市場）",
+              "matchedKeywords": [
+                "市場"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "176994",
+              "title": "「變更台中港特定區計畫(「市37」市場用地為住宅區及停車場用地)案」",
+              "publisher": "臺中市政府都市發展局",
+              "publishedDate": "2026-03-02",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/176994",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=84b86b13-e44b-4296-9421-e9f8ee7089d8",
+              "description": "發布實施「變更台中港特定區計畫(「市37」市場用地為住宅區及停車場用地)案」都市計畫書、圖，並自107年12月22日零時起生效。",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：市場）",
+              "matchedKeywords": [
+                "市場"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taichung-2014-2022-pol-11",
+          "title": "招商引資產業升級，提高市民所得，全力拚經濟",
+          "content": "持續開發產業園區，發展精密機械、手工具機、光電、半導體等核心產業，並推動會展產業經濟模式；活化市場、優化商圈。",
+          "category": "經濟與產業",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺中市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "177004",
+              "title": "變更臺中市都市計畫主要計畫(部分市場用地為宗教專用區、廣場兼停車場用地及電力用地、部分公園用地及電力用地為市場用地)案",
+              "publisher": "臺中市政府都市發展局",
+              "publishedDate": "2026-03-02",
+              "updatedDate": "2026-10-16",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/177004",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=34f34f72-cad0-4e29-a241-16af40631c65",
+              "description": "整理發布實施「變更臺中市都市計畫主要計畫(部分市場用地為宗教專用區、廣場兼停車場用地及電力用地、部分公園用地及電力用地為市場用地)案」計劃書、圖，並自110年12月14日零時起生效，請以原公告資訊為準",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：市場）",
+              "matchedKeywords": [
+                "市場"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "177060",
+              "title": "變更台中港特定區計畫(市場用地(市64-2)為第四種住宅區及道路用地)案",
+              "publisher": "臺中市政府都市發展局",
+              "publishedDate": "2026-03-02",
+              "updatedDate": "2026-10-16",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/177060",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=67250b0c-ee14-4666-a401-1ac2a75b7e37",
+              "description": "發布實施「變更台中港特定區計畫(市場用地(市64-2)為第四種住宅區及道路用地)案」都市計畫書、圖，並自109年6月18日零時起生效。",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：市場）",
+              "matchedKeywords": [
+                "市場"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "177015",
+              "title": "變更臺中市烏日都市計畫主要計畫(明傳產業園區部分)案",
+              "publisher": "臺中市政府都市發展局",
+              "publishedDate": "2026-03-02",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/177015",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=b26f8cf6-e4b9-43c5-91e8-47d2ecea0f83",
+              "description": "發布實施「變更臺中市烏日都市計畫主要計畫(明傳產業園區部分)案」都市計畫書、圖，並自108年3月20日零時起生效。",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：產業）",
+              "matchedKeywords": [
+                "產業"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taichung-2014-2022-pol-12",
+          "title": "尊重原住民、客家、新住民，保障族群權益",
+          "content": "保存傳承各族群文化及語言；加強原鄉建設，擴大原民服務；營造各客庄基地，發展客家經濟；單一窗口服務新住民，友善多元族群。",
+          "category": "文化",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺中市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "89792",
+              "title": "30210-01-01-2 臺中市客家文化活動補助申請情形",
+              "publisher": "臺中市政府客家事務委員會",
+              "publishedDate": "2018-08-15",
+              "updatedDate": "2026-11-06",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/89792",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=7241d339-ce10-40bb-945e-2b9363392d4d",
+              "description": "臺中市政府客家事務委員會辦理文化活動統計資訊，資料時間從2018起，客委會開辦了多項文化活動，包括音樂會、舞蹈表演、藝術展覽等。這些活動不僅讓市民能夠欣賞到豐富多彩的文化內容，也讓年輕人能夠接觸到傳統文化的精髓。",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化、客家）",
+              "matchedKeywords": [
+                "文化",
+                "客家"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "89794",
+              "title": "30210-01-02-2 臺中市辦理文化活動統計",
+              "publisher": "臺中市政府客家事務委員會",
+              "publishedDate": "2018-08-15",
+              "updatedDate": "2026-11-06",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/89794",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=30829f1b-f661-4469-b5e7-075f3a7fe113",
+              "description": "臺中市政府客家事務委員會辦理文化活動統計",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化、客家）",
+              "matchedKeywords": [
+                "文化",
+                "客家"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "178074",
+              "title": "臺中客家文化期刊",
+              "publisher": "臺中市政府客家事務委員會",
+              "publishedDate": "2026-07-15",
+              "updatedDate": "2026-07-15",
+              "format": "PDF",
+              "datasetUrl": "https://data.gov.tw/dataset/178074",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=a16d828f-be0d-4c08-b8ae-32db2d5b95cd",
+              "description": "客家文化期刊資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化、客家）",
+              "matchedKeywords": [
+                "文化",
+                "客家"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taichung-2014-2022-pol-13",
+          "title": "用文化、創生、生態、盛典，打造台中城市魅力",
+          "content": "以在地文資結合文創，扶植影視、動漫、音樂、電競，形塑台中文化特色流域；持續推動都更、地方創生、親山樂水，營造生態廊道。",
+          "category": "文化",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺中市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "89792",
+              "title": "30210-01-01-2 臺中市客家文化活動補助申請情形",
+              "publisher": "臺中市政府客家事務委員會",
+              "publishedDate": "2018-08-15",
+              "updatedDate": "2026-11-06",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/89792",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=7241d339-ce10-40bb-945e-2b9363392d4d",
+              "description": "臺中市政府客家事務委員會辦理文化活動統計資訊，資料時間從2018起，客委會開辦了多項文化活動，包括音樂會、舞蹈表演、藝術展覽等。這些活動不僅讓市民能夠欣賞到豐富多彩的文化內容，也讓年輕人能夠接觸到傳統文化的精髓。",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化）",
+              "matchedKeywords": [
+                "文化"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "87842",
+              "title": "11032-03-01-2 臺中市政府文化局暨所屬機關藝文經費補助情形",
+              "publisher": "臺中市政府文化局",
+              "publishedDate": "2018-07-18",
+              "updatedDate": "2026-11-06",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/87842",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=eea5dbf8-4102-4f43-a641-16b93d0353ba",
+              "description": "本局藝文活動補助相關情形",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化）",
+              "matchedKeywords": [
+                "文化"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "89794",
+              "title": "30210-01-02-2 臺中市辦理文化活動統計",
+              "publisher": "臺中市政府客家事務委員會",
+              "publishedDate": "2018-08-15",
+              "updatedDate": "2026-11-06",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/89794",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=30829f1b-f661-4469-b5e7-075f3a7fe113",
+              "description": "臺中市政府客家事務委員會辦理文化活動統計",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化）",
+              "matchedKeywords": [
+                "文化"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taichung-2014-2022-pol-14",
+          "title": "堅持清廉陽光政治，打造智慧城市，提高政府效能",
+          "content": "致力資訊公開透明，落實廉政平台；設立數位發展局，推動政府創新智慧化服務；建置大數據平台，廣布數位基礎建設。",
+          "category": "其他",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺中市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": []
+        },
+        {
+          "id": "taichung-2014-2022-pol-15",
+          "title": "韌性防災降低衝擊，是守護城市安全永續的根本",
+          "content": "以引風、增綠、留藍三大策略進行都市降溫，強化韌性防災基礎建設，減緩及調適氣候變遷衝擊，提供市民安全、安心、舒適的生活環境。",
+          "category": "治安",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺中市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "178846",
+              "title": "114年度消防局統計年報",
+              "publisher": "臺中市政府消防局",
+              "publishedDate": "2026-10-13",
+              "updatedDate": "2026-10-13",
+              "format": "PDF",
+              "datasetUrl": "https://data.gov.tw/dataset/178846",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=74a5268d-d54f-4594-8b69-4eebf7cf62cc",
+              "description": "本資料集為114年度消防局統計年報，旨在提供全面且精確的消防安全數據，以提升市民生活安全品質。內容涵蓋火災發生次數、起火原因分析、消防人員配置與訓練狀況、消防設備維護情形等重要指標。透過對這些數據，可了解本市消防安全現況，並針對潛在風險提出改善建議。\n\n此資料集不僅可供消防局內部進行決策參考，亦可供相關研究機構作為防災教育與研究之用。此外，亦可作為本市消防安全政策制定與成效評估的重要依據，進而提升整體防災體系效能。",
+              "matchMethod": "領域與關鍵字自動比對（領域：治安；比對關鍵字：防災）",
+              "matchedKeywords": [
+                "防災"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "176899",
+              "title": "臺中市防災公園地圖",
+              "publisher": "臺中市政府數位發展局",
+              "publishedDate": "2026-02-24",
+              "updatedDate": "2026-07-17",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/176899",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=67d7a6e1-c672-4e5c-8d34-6a702ae7143f",
+              "description": "公園平時除提供民眾休憩外，災害來臨時亦可作為臨時避難場域，並視空間及地域特性增加收容需求，為提升本市整體防救災能量，經主管機關社會局依「臺中市臨時避難收容處所設置作業要點」辦理評估及調查本市轄內如區公所、活動中心、學校及公園等非潛勢區之公共設施空間， 盤點本市40處公園可作為臨時避難收容處所，本局除提供公園用地供作臨時避難收容處所外，為強化收容處所防災公園設置管理，視區公所需求協助改善相關設施，並完成製作防災公園急避難收容所告示牌，未來將協助優化公園場域硬體，並已修訂「臺中市",
+              "matchMethod": "領域與關鍵字自動比對（領域：治安；比對關鍵字：防災）",
+              "matchedKeywords": [
+                "防災"
+              ],
+              "tier": "official"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年直轄市長選舉（新北市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/05cc7b904c7a30cc7c88d5b10898c98e/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "a0222f6529a3ff2192a1a04f209eaac3",
+      "typeId": "ELC",
+      "subjectId": "C1",
+      "legislatorTypeId": "00",
+      "electionName": "107年直轄市長選舉",
+      "electionYear": 2018,
+      "voteDate": "2018-11-24",
+      "office": "臺中市市長",
+      "constituency": "臺中市",
+      "isElected": false,
+      "votes": 619855,
+      "votePercent": 42.34,
+      "turnoutPercent": 67.46,
+      "validVotes": 1463770,
+      "invalidVotes": 29595,
+      "totalVotesCast": 1493365,
+      "electorate": 2213789,
+      "candidates": [
+        {
+          "candNo": 3,
+          "candId": 91,
+          "name": "盧秀燕",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 827996,
+          "votePercent": 56.56,
+          "isElected": true,
+          "birthYear": "1961",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 90,
+          "name": "林佳龍",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 619855,
+          "votePercent": 42.34,
+          "isElected": false,
+          "birthYear": "1964",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 89,
+          "name": "宋原通",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 15919,
+          "votePercent": 1.08,
+          "isElected": false,
+          "birthYear": "1959",
+          "education": "碩士"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 107 年臺中市市長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年直轄市長選舉（臺中市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/a0222f6529a3ff2192a1a04f209eaac3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "45ca615ee3ff7b12238c79783524bd8f",
+      "typeId": "ELC",
+      "subjectId": "C1",
+      "legislatorTypeId": "00",
+      "electionName": "103年直轄市長選舉",
+      "electionYear": 2014,
+      "voteDate": "2014-11-29",
+      "office": "臺中市市長",
+      "constituency": "臺中市",
+      "isElected": true,
+      "votes": 847284,
+      "votePercent": 57.06,
+      "turnoutPercent": 71.93,
+      "validVotes": 1484815,
+      "invalidVotes": 21208,
+      "totalVotesCast": 1506023,
+      "electorate": 2093689,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 72,
+          "name": "林佳龍",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 847284,
+          "votePercent": 57.06,
+          "isElected": true,
+          "birthYear": "1964",
+          "education": "博士"
+        },
+        {
+          "candNo": 1,
+          "candId": 71,
+          "name": "胡志強",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 637531,
+          "votePercent": 42.93,
+          "isElected": false,
+          "birthYear": "1948",
+          "education": "博士"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 103 年臺中市市長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年直轄市長選舉（臺中市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/45ca615ee3ff7b12238c79783524bd8f/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "081e3c257ceca0979fd3f92797ce4b8a",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第08屆立法委員選舉 - 區域",
+      "electionYear": 2012,
+      "voteDate": "2012-01-14",
+      "office": "區域立法委員",
+      "constituency": "臺中市第06選舉區",
+      "isElected": true,
+      "votes": 96685,
+      "votePercent": 51.78,
+      "turnoutPercent": 76.13,
+      "validVotes": 186719,
+      "invalidVotes": 2433,
+      "totalVotesCast": 189152,
+      "electorate": 248462,
+      "candidates": [
+        {
+          "candNo": 4,
+          "candId": 6569,
+          "name": "林佳龍",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 96685,
+          "votePercent": 51.78,
+          "isElected": true,
+          "birthYear": "1964",
+          "education": "博士"
+        },
+        {
+          "candNo": 1,
+          "candId": 6550,
+          "name": "黃義交",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 84937,
+          "votePercent": 45.48,
+          "isElected": false,
+          "birthYear": "1953",
+          "education": "碩士"
+        },
+        {
+          "candNo": 5,
+          "candId": 6572,
+          "name": "賀姿華",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 2307,
+          "votePercent": 1.23,
+          "isElected": false,
+          "birthYear": "1967",
+          "education": "其他"
+        },
+        {
+          "candNo": 3,
+          "candId": 6565,
+          "name": "曾坤炳",
+          "partyName": "健保免費連線",
+          "partyCode": 10189,
+          "partyColor": "#CDCDCD",
+          "votes": 1322,
+          "votePercent": 0.7,
+          "isElected": false,
+          "birthYear": "1950",
+          "education": "大學"
+        },
+        {
+          "candNo": 7,
+          "candId": 6575,
+          "name": "蔡和興",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 607,
+          "votePercent": 0.32,
+          "isElected": false,
+          "birthYear": "1979",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 6558,
+          "name": "王名江",
+          "partyName": "中華民國臺灣基本法連線",
+          "partyCode": 10195,
+          "partyColor": "#CDCDCD",
+          "votes": 507,
+          "votePercent": 0.27,
+          "isElected": false,
+          "birthYear": "1950",
+          "education": "其他"
+        },
+        {
+          "candNo": 6,
+          "candId": 6574,
+          "name": "林幸杰",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 354,
+          "votePercent": 0.18,
+          "isElected": false,
+          "birthYear": "1951",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第08屆立法委員選舉 - 區域（臺中市第06選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/A/03_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "0da76d11a1f55dded2bbc358b26cd293",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "94年縣市長選舉",
+      "electionYear": 2005,
+      "voteDate": "2005-12-03",
+      "office": "臺中市市長",
+      "constituency": "臺中市",
+      "isElected": false,
+      "votes": 175592,
+      "votePercent": 39.0,
+      "turnoutPercent": 62.27,
+      "validVotes": 450217,
+      "invalidVotes": 4341,
+      "totalVotesCast": 454558,
+      "electorate": 729990,
+      "candidates": [
+        {
+          "candNo": 4,
+          "candId": 193311,
+          "name": "胡志強",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 262667,
+          "votePercent": 58.34,
+          "isElected": true,
+          "birthYear": "1948",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 193310,
+          "name": "林佳龍",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 175592,
+          "votePercent": 39.0,
+          "isElected": false,
+          "birthYear": "1964",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 193309,
+          "name": "沈智慧",
+          "partyName": "親民黨",
+          "partyCode": 90,
+          "partyColor": "#F68D55",
+          "votes": 10061,
+          "votePercent": 2.23,
+          "isElected": false,
+          "birthYear": "1957",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 193308,
+          "name": "李貴富",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1897,
+          "votePercent": 0.42,
+          "isElected": false,
+          "birthYear": "1961",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 94年縣市長選舉（臺中市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/0da76d11a1f55dded2bbc358b26cd293/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "中華民國外交部長",
+      "organization": "中華民國",
+      "periodText": "2024-05-20 ～ 至今／未載明",
+      "startDate": "2024-05-20",
+      "endDate": null,
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q6550004) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q6550004",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "中華民國總統府秘書長",
+      "organization": "中華民國",
+      "periodText": "2023-01-31 ～ 2024-05-20",
+      "startDate": "2023-01-31",
+      "endDate": "2024-05-20",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q6550004) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q6550004",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "中華民國交通部部長",
+      "organization": "行政院",
+      "periodText": "2019-01-14 ～ 2021-04-19",
+      "startDate": "2019-01-14",
+      "endDate": "2021-04-19",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q6550004) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q6550004",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "臺中市市長",
+      "organization": "臺中市政府",
+      "periodText": "2014-12-25 ～ 2018-12-25（法定任期）",
+      "startDate": "2014-12-25",
+      "endDate": "2018-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年直轄市長選舉（臺中市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/45ca615ee3ff7b12238c79783524bd8f/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "2012-02-01 ～ 2014-11-25",
+      "startDate": "2012-02-01",
+      "endDate": "2014-11-25",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q6550004) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q6550004",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "臺中市第06選舉區",
+      "periodText": "2012年當選（詳見選舉紀錄）",
+      "startDate": "2012-01-14",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第08屆立法委員選舉 - 區域（臺中市第06選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/A/03_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "民主進步黨秘書長",
+      "organization": "民主進步黨",
+      "periodText": "2006-01-25 ～ 2007-10-15",
+      "startDate": "2006-01-25",
+      "endDate": "2007-10-15",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q6550004) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q6550004",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "中華民國國民大會代表",
+      "organization": "中華民國",
+      "periodText": "2005-05-01 ～ 2005-06-01",
+      "startDate": "2005-05-01",
+      "endDate": "2005-06-01",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q6550004) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q6550004",
+        "tier": "third_party"
+      }
+    }
+  ],
+  "officialDocuments": [
+    {
+      "datasetId": "178037",
+      "title": "臺中市政府勞工局年度施政計畫及中程施政計畫",
+      "publisher": "臺中市政府勞工局",
+      "publishedDate": "2026-07-13",
+      "updatedDate": "2026-11-02",
+      "format": "PDF",
+      "datasetUrl": "https://data.gov.tw/dataset/178037",
+      "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=31571d1f-106a-49d0-b240-1c4483b78c9b",
+      "description": "臺中市政府勞工局年度施政計畫與中程施政計畫，內含各部門年度目標、施政計畫、績效評估等相關資訊，提供市民了解政府工作方向與績效。"
+    },
+    {
+      "datasetId": "178033",
+      "title": "臺中市政府民政局中程施政計畫(104-107年、108-111年、112- 115 年)",
+      "publisher": "臺中市政府民政局",
+      "publishedDate": "2026-07-10",
+      "updatedDate": "2026-09-14",
+      "format": "PDF",
+      "datasetUrl": "https://data.gov.tw/dataset/178033",
+      "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=be57b2bf-87c0-4bbf-a3ee-1ab6ce691acd",
+      "description": "為落實施政願景，依據長期發展目標所擬定的中期施政藍圖。"
+    },
+    {
+      "datasetId": "178093",
+      "title": "臺中市政府水利局施政計畫與中程施政計畫",
+      "publisher": "臺中市政府水利局",
+      "publishedDate": "2026-07-15",
+      "updatedDate": "2026-09-14",
+      "format": "PDF",
+      "datasetUrl": "https://data.gov.tw/dataset/178093",
+      "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=49c29666-1caa-4e70-9115-0b6be65a26ab",
+      "description": "臺中市政府水利局108-115年度施政計畫"
+    },
+    {
+      "datasetId": "177955",
+      "title": "臺中市政府地政局年度施政計畫",
+      "publisher": "臺中市政府地政局",
+      "publishedDate": "2026-07-07",
+      "updatedDate": "2026-09-07",
+      "format": "PDF",
+      "datasetUrl": "https://data.gov.tw/dataset/177955",
+      "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=77a360ce-1212-4541-baf8-e1d0f36385a6",
+      "description": "臺中市政府地政局年度施政計畫是年度之政策藍圖，包含年度施政目標及策略、年度重要計畫。"
+    },
+    {
+      "datasetId": "177956",
+      "title": "臺中市政府地政局中程施政計畫",
+      "publisher": "臺中市政府地政局",
+      "publishedDate": "2026-07-07",
+      "updatedDate": "2026-09-07",
+      "format": "PDF",
+      "datasetUrl": "https://data.gov.tw/dataset/177956",
+      "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=23548e68-9e33-4e7f-84c2-4eaa31ab552f",
+      "description": "臺中市政府地政局中程施政計畫是一份綜合性的政策文件，講述地政局的中期(4年)發展藍圖，涵蓋願景、核心價值及策略目標。"
+    },
+    {
+      "datasetId": "177931",
+      "title": "臺中市政府主計處年度施政計畫及中程施政計畫",
+      "publisher": "臺中市政府主計處",
+      "publishedDate": "2026-07-06",
+      "updatedDate": "2026-08-28",
+      "format": "PDF",
+      "datasetUrl": "https://data.gov.tw/dataset/177931",
+      "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=92076b23-8fc5-4f66-a1f5-ffe2e1be63ce",
+      "description": "臺中市政府主計處年度施政目標及策略、年度重要計畫"
+    },
+    {
+      "datasetId": "177950",
+      "title": "臺中市議會施政報告",
+      "publisher": "臺中市政府研究發展考核委員會",
+      "publishedDate": "2026-07-07",
+      "updatedDate": "2026-08-24",
+      "format": "PDF",
+      "datasetUrl": "https://data.gov.tw/dataset/177950",
+      "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=cea7827f-83ee-48f5-b084-76e23c29f685",
+      "description": "臺中市議會施政報告(第3屆第1次定期會-第4屆第7次定期會)"
+    },
+    {
+      "datasetId": "177947",
+      "title": "臺中市政府交通局年度施政計畫及中程施政計畫",
+      "publisher": "臺中市政府交通局",
+      "publishedDate": "2026-07-07",
+      "updatedDate": "2026-08-19",
+      "format": "PDF",
+      "datasetUrl": "https://data.gov.tw/dataset/177947",
+      "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=7c8de6c3-f83d-42e9-a3ce-e35433a5344c",
+      "description": "臺中市政府交通局年度施政計畫與中程施政計畫，內含政府各部門年度目標、施政計畫、績效評估等相關資訊，提供市民了解政府工作方向與績效。"
+    },
+    {
+      "datasetId": "178022",
+      "title": "臺中市政府警察局年度施政計畫",
+      "publisher": "臺中市政府警察局",
+      "publishedDate": "2026-07-10",
+      "updatedDate": "2026-07-23",
+      "format": "PDF",
+      "datasetUrl": "https://data.gov.tw/dataset/178022",
+      "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=2ede972e-be43-4ed9-b96c-c36bd0ca11af",
+      "description": "105至115年度"
+    },
+    {
+      "datasetId": "178158",
+      "title": "臺中市政府警察局中程施政計畫",
+      "publisher": "臺中市政府警察局",
+      "publishedDate": "2026-07-23",
+      "updatedDate": "2026-07-23",
+      "format": "PDF",
+      "datasetUrl": "https://data.gov.tw/dataset/178158",
+      "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=52ca4892-82f6-411d-b10d-a9c13cc4ee48",
+      "description": "100至111年度"
+    }
+  ],
+  "sources": [
+    {
+      "label": "中央選舉委員會選舉資料庫 — 111年直轄市長選舉（新北市）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/05cc7b904c7a30cc7c88d5b10898c98e/C/00_000_00_000_0000.json",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 111 年臺中市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "政府資料開放平台 — 臺中市政府開放資料集",
+      "url": "https://data.gov.tw/datasets/search?p=1&size=10&s=_score_desc&rft=%E8%87%BA%E4%B8%AD%E5%B8%82",
+      "tier": "official"
+    },
+    {
+      "label": "Wikidata (Q6550004) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q6550004",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

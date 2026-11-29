@@ -1,0 +1,532 @@
+{
+  "slug": "kaohsiung-2014",
+  "citySlug": "kaohsiung",
+  "cityName": "高雄市",
+  "cityType": "直轄市",
+  "prvCode": "64",
+  "cityCode": "000",
+  "name": "陳菊",
+  "title": "高雄市市長",
+  "partyName": "民主進步黨",
+  "partyColor": "#76BC89",
+  "termStart": "2014-12-25",
+  "termEnd": "2018-12-25",
+  "termNote": null,
+  "latestElectionYear": 2014,
+  "latestVotes": 993300,
+  "latestVotePercent": 68.08,
+  "latestTurnoutPercent": 66.44,
+  "electionYears": [
+    2014,
+    2010,
+    2006
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chen%20Chu%20in%20August%202020.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:Chen%20Chu%20in%20August%202020.jpg",
+  "birthYear": "1950",
+  "education": "碩士",
+  "policyCount": 0,
+  "careerCount": 9,
+  "governanceLinkCount": 0,
+  "officialDocCount": 10,
+  "wikidataId": "Q465280",
+  "socialLinks": [
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/kikuChen",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q465280"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "45ca615ee3ff7b12238c79783524bd8f",
+      "typeId": "ELC",
+      "subjectId": "C1",
+      "legislatorTypeId": "00",
+      "electionName": "103年直轄市長選舉",
+      "electionYear": 2014,
+      "voteDate": "2014-11-29",
+      "office": "高雄市市長",
+      "constituency": "高雄市",
+      "isElected": true,
+      "votes": 993300,
+      "votePercent": 68.08,
+      "turnoutPercent": 66.44,
+      "validVotes": 1458872,
+      "invalidVotes": 23553,
+      "totalVotesCast": 1482425,
+      "electorate": 2231225,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 76,
+          "name": "陳菊",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 993300,
+          "votePercent": 68.08,
+          "isElected": true,
+          "birthYear": "1950",
+          "education": "碩士"
+        },
+        {
+          "candNo": 3,
+          "candId": 77,
+          "name": "楊秋興",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 450647,
+          "votePercent": 30.89,
+          "isElected": false,
+          "birthYear": "1956",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 75,
+          "name": "周可盛",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 14925,
+          "votePercent": 1.02,
+          "isElected": false,
+          "birthYear": "1957",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/06%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 103 年高雄市市長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年直轄市長選舉（高雄市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/45ca615ee3ff7b12238c79783524bd8f/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "e613c42ee1eddb1fc8c7a75a420ef033",
+      "typeId": "ELC",
+      "subjectId": "C1",
+      "legislatorTypeId": "00",
+      "electionName": "99年直轄市長選舉",
+      "electionYear": 2010,
+      "voteDate": "2010-11-27",
+      "office": "高雄市市長",
+      "constituency": "高雄市",
+      "isElected": true,
+      "votes": 821089,
+      "votePercent": 52.79,
+      "turnoutPercent": 72.52,
+      "validVotes": 1555210,
+      "invalidVotes": 15685,
+      "totalVotesCast": 1570895,
+      "electorate": 2166119,
+      "candidates": [
+        {
+          "candNo": 3,
+          "candId": 150,
+          "name": "陳菊",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 821089,
+          "votePercent": 52.79,
+          "isElected": true,
+          "birthYear": "1950",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 148,
+          "name": "楊秋興",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 414950,
+          "votePercent": 26.68,
+          "isElected": false,
+          "birthYear": "1956",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 149,
+          "name": "黃昭順",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 319171,
+          "votePercent": 20.52,
+          "isElected": false,
+          "birthYear": "1953",
+          "education": "碩士"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 99年直轄市長選舉（高雄市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/e613c42ee1eddb1fc8c7a75a420ef033/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "d2ce132760640611c410338a3136e810",
+      "typeId": "ELC",
+      "subjectId": "C1",
+      "legislatorTypeId": "00",
+      "electionName": "95年直轄市長選舉",
+      "electionYear": 2006,
+      "voteDate": "2006-12-09",
+      "office": "高雄市市長",
+      "constituency": "高雄市",
+      "isElected": true,
+      "votes": 379417,
+      "votePercent": 49.41,
+      "turnoutPercent": 67.93,
+      "validVotes": 767868,
+      "invalidVotes": 6622,
+      "totalVotesCast": 774490,
+      "electorate": 1140110,
+      "candidates": [
+        {
+          "candNo": 5,
+          "candId": 136,
+          "name": "陳菊",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 379417,
+          "votePercent": 49.41,
+          "isElected": true,
+          "birthYear": "1950",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 132,
+          "name": "黃俊英",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 378303,
+          "votePercent": 49.27,
+          "isElected": false,
+          "birthYear": "1941",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 134,
+          "name": "羅志明",
+          "partyName": "台灣團結聯盟",
+          "partyCode": 95,
+          "partyColor": "#D2AF79",
+          "votes": 6599,
+          "votePercent": 0.86,
+          "isElected": false,
+          "birthYear": "1957",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 135,
+          "name": "林景元",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1803,
+          "votePercent": 0.23,
+          "isElected": false,
+          "birthYear": "1925",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 133,
+          "name": "林志昇",
+          "partyName": "保護台灣大聯盟",
+          "partyCode": 110,
+          "partyColor": "#CDCDCD",
+          "votes": 1746,
+          "votePercent": 0.23,
+          "isElected": false,
+          "birthYear": "1950",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 95年直轄市長選舉（高雄市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/d2ce132760640611c410338a3136e810/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "監察院院長",
+      "organization": "中華民國",
+      "periodText": "2020-08-01 ～ 至今／未載明",
+      "startDate": "2020-08-01",
+      "endDate": null,
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q465280) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q465280",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "中華民國總統府秘書長",
+      "organization": "中華民國",
+      "periodText": "2018-04-23 ～ 2020-05-20",
+      "startDate": "2018-04-23",
+      "endDate": "2020-05-20",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q465280) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q465280",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "高雄市市長",
+      "organization": "高雄市政府",
+      "periodText": "2014-12-25 ～ 2018-12-25（法定任期）",
+      "startDate": "2014-12-25",
+      "endDate": "2018-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年直轄市長選舉（高雄市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/45ca615ee3ff7b12238c79783524bd8f/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "民主進步黨主席",
+      "organization": "中華民國",
+      "periodText": "2012-02-29 ～ 2012-05-30",
+      "startDate": "2012-02-29",
+      "endDate": "2012-05-30",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q465280) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q465280",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "高雄市市長",
+      "organization": "高雄市政府",
+      "periodText": "2010-12-25 ～ 2014-12-25（法定任期）",
+      "startDate": "2010-12-25",
+      "endDate": "2014-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 99年直轄市長選舉（高雄市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/e613c42ee1eddb1fc8c7a75a420ef033/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "高雄市市長",
+      "organization": "高雄市政府",
+      "periodText": "2006-12-25 ～ 2010-12-25（法定任期）",
+      "startDate": "2006-12-25",
+      "endDate": "2010-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 95年直轄市長選舉（高雄市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/d2ce132760640611c410338a3136e810/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "高雄市市長",
+      "organization": "高雄市",
+      "periodText": "2006-12-25 ～ 2018-04-22",
+      "startDate": "2006-12-25",
+      "endDate": "2018-04-22",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q465280) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q465280",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "勞動部長",
+      "organization": "中華民國",
+      "periodText": "2000-05-20 ～ 2005-09-19",
+      "startDate": "2000-05-20",
+      "endDate": "2005-09-19",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q465280) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q465280",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "中華民國國民大會代表",
+      "organization": "中華民國大陸時期",
+      "periodText": "1992-01-01 ～ 1995-01-01",
+      "startDate": "1992-01-01",
+      "endDate": "1995-01-01",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q465280) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q465280",
+        "tier": "third_party"
+      }
+    }
+  ],
+  "officialDocuments": [
+    {
+      "datasetId": "101171",
+      "title": "高雄市總預算歲出機關別預算總表",
+      "publisher": "高雄市政府主計處",
+      "publishedDate": "2019-04-11",
+      "updatedDate": "2026-09-11",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/101171",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/f2d04bf7-1682-460b-ba89-02f6fb52a5d5",
+      "description": "高雄市總預算歲出機關別預算總表，單位：新臺幣千元，%"
+    },
+    {
+      "datasetId": "101178",
+      "title": "高雄市總預算歲入歲出性質及餘絀簡明比較分析表",
+      "publisher": "高雄市政府主計處",
+      "publishedDate": "2019-04-11",
+      "updatedDate": "2026-08-25",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/101178",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/c6db8c0c-1ae7-41cc-bcea-18c8a3a33f9c",
+      "description": "高雄市總預算歲入歲出性質及餘絀簡明比較分析表，單位：新臺幣千元"
+    },
+    {
+      "datasetId": "101176",
+      "title": "高雄市總預算歲出政事別預算比較總表",
+      "publisher": "高雄市政府主計處",
+      "publishedDate": "2019-04-11",
+      "updatedDate": "2026-06-03",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/101176",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/49f92da9-564f-4f1e-9704-15e3dad06864",
+      "description": "高雄市總預算歲出政事別預算比較總表，單位：新臺幣千元"
+    },
+    {
+      "datasetId": "101175",
+      "title": "高雄市總預算歲出政事別預算總表",
+      "publisher": "高雄市政府主計處",
+      "publishedDate": "2019-04-11",
+      "updatedDate": "2026-06-03",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/101175",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/70835000-f12b-4d78-abfe-12d19026ba1d",
+      "description": "高雄市總預算歲出政事別預算總表，單位：新臺幣千元"
+    },
+    {
+      "datasetId": "101177",
+      "title": "高雄市總預算歲入歲出簡明比較分析表",
+      "publisher": "高雄市政府主計處",
+      "publishedDate": "2019-04-11",
+      "updatedDate": "2026-06-03",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/101177",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/bd07ec4c-ade1-4100-b894-01b1294e778e",
+      "description": "高雄市總預算歲入歲出簡明比較分析表，單位：新臺幣千元"
+    },
+    {
+      "datasetId": "101174",
+      "title": "高雄市總預算歲出機關別預算比較總表",
+      "publisher": "高雄市政府主計處",
+      "publishedDate": "2019-04-11",
+      "updatedDate": "2026-06-03",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/101174",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/6712fdb8-c0ff-4f0c-901f-03023c17e15d",
+      "description": "高雄市總預算歲出機關別預算比較總表，單位：新臺幣千元"
+    },
+    {
+      "datasetId": "78312",
+      "title": "高雄市政府重要施政計畫實施性別影響評估案件一覽表",
+      "publisher": "高雄市政府研究發展考核委員會",
+      "publishedDate": "2018-03-23",
+      "updatedDate": "2025-06-30",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/78312",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/a6d75611-7e95-495b-99ee-1edd8e44cd70",
+      "description": "提供高雄市政府重要施政計畫實施性別影響評估案件一覽表"
+    },
+    {
+      "datasetId": "138049",
+      "title": "違章建築處理大隊施政計畫",
+      "publisher": "高雄市政府工務局",
+      "publishedDate": "2021-03-09",
+      "updatedDate": "2025-06-30",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/138049",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/722f89b8-0611-4b1f-b0dc-069f4dc2d243",
+      "description": "違章建築處理大隊施政計畫資料"
+    },
+    {
+      "datasetId": "47082",
+      "title": "高雄市政府所屬各機關106年度施政計畫列管案件總表",
+      "publisher": "高雄市政府研究發展考核委員會",
+      "publishedDate": "2017-05-17",
+      "updatedDate": "2025-06-30",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/47082",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/b3e8bb28-a06c-4488-8930-913e8337b4f4",
+      "description": "提供高雄市政府所屬各機關106年度施政計畫列管案件總表"
+    },
+    {
+      "datasetId": "87716",
+      "title": "高雄市政府中程施政計畫目標體系",
+      "publisher": "高雄市政府研究發展考核委員會",
+      "publishedDate": "2017-05-17",
+      "updatedDate": "2025-06-30",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/87716",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/3f3f117b-cc2d-453f-901b-38c8fa315605",
+      "description": "提供高雄市政府中程施政計畫"
+    }
+  ],
+  "sources": [
+    {
+      "label": "中央選舉委員會選舉資料庫 — 103年直轄市長選舉（高雄市）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/45ca615ee3ff7b12238c79783524bd8f/C/00_000_00_000_0000.json",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 103 年高雄市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/06%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "政府資料開放平台 — 高雄市政府開放資料集",
+      "url": "https://data.gov.tw/datasets/search?p=1&size=10&s=_score_desc&rft=%E9%AB%98%E9%9B%84%E5%B8%82",
+      "tier": "official"
+    },
+    {
+      "label": "Wikidata (Q465280) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q465280",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

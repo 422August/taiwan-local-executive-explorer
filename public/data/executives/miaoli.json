@@ -1,0 +1,842 @@
+{
+  "slug": "miaoli",
+  "citySlug": "miaoli",
+  "cityName": "苗栗縣",
+  "cityType": "縣市",
+  "prvCode": "10",
+  "cityCode": "005",
+  "name": "鍾東錦",
+  "title": "苗栗縣縣長",
+  "partyName": "中國國民黨",
+  "partyColor": "#6B6BE4",
+  "termStart": "2026-12-25",
+  "termEnd": "2030-12-25",
+  "termNote": null,
+  "latestElectionYear": 2026,
+  "latestVotes": 176917,
+  "latestVotePercent": 62.21,
+  "latestTurnoutPercent": 65.02,
+  "electionYears": [
+    2026,
+    2022,
+    2018,
+    2014
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%8D%BE%E6%9D%B1%E9%8C%A6%E8%82%96%E5%83%8F.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:%E9%8D%BE%E6%9D%B1%E9%8C%A6%E8%82%96%E5%83%8F.jpg",
+  "birthYear": "1963",
+  "education": "大學",
+  "policyCount": 0,
+  "careerCount": 6,
+  "governanceLinkCount": 0,
+  "officialDocCount": 10,
+  "wikidataId": "Q50088349",
+  "socialLinks": [
+    {
+      "platform": "official_site",
+      "label": "苗栗縣政府官網",
+      "url": "https://www.miaoli.gov.tw/",
+      "tier": "official",
+      "sourceUrl": "https://www.miaoli.gov.tw/"
+    },
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/DongJinZhong",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q50088349"
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/channel/UCmXEmRs2eP0GJWMooJ2skSg",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q50088349"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "2026-10005",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "115年縣市長選舉",
+      "electionYear": 2026,
+      "voteDate": "2026-11-28",
+      "office": "苗栗縣縣長",
+      "constituency": "苗栗縣",
+      "isElected": true,
+      "votes": 176917,
+      "votePercent": 62.21,
+      "turnoutPercent": 65.02,
+      "validVotes": 284378,
+      "invalidVotes": 5861,
+      "totalVotesCast": 290239,
+      "electorate": 446401,
+      "candidates": [
+        {
+          "candNo": 2,
+          "name": "鍾東錦",
+          "partyName": "中國國民黨",
+          "partyColor": "#6B6BE4",
+          "votes": 176917,
+          "votePercent": 62.21,
+          "isElected": true
+        },
+        {
+          "candNo": 1,
+          "name": "陳品安",
+          "partyName": "民主進步黨",
+          "partyColor": "#53A66F",
+          "votes": 107461,
+          "votePercent": 37.79,
+          "isElected": false
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E8%8B%97%E6%A0%97%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/2026-miaoli-platform.jpg",
+      "bulletinLabel": "中選會 115 年苗栗縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會 115 年選舉計票資訊（苗栗縣）",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10005000000000000.html",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "63615098f5afa8ec53159c4a86fc01d3",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "111年縣市長選舉",
+      "electionYear": 2022,
+      "voteDate": "2022-11-26",
+      "office": "苗栗縣縣長",
+      "constituency": "苗栗縣",
+      "isElected": true,
+      "votes": 124603,
+      "votePercent": 42.66,
+      "turnoutPercent": 67.2,
+      "validVotes": 292100,
+      "invalidVotes": 6219,
+      "totalVotesCast": 298319,
+      "electorate": 443908,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 144832,
+          "name": "鍾東錦",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 124603,
+          "votePercent": 42.66,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": "大學"
+        },
+        {
+          "candNo": 4,
+          "candId": 144835,
+          "name": "徐定禎",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 91260,
+          "votePercent": 31.24,
+          "isElected": false,
+          "birthYear": "1961",
+          "education": "大學"
+        },
+        {
+          "candNo": 5,
+          "candId": 144836,
+          "name": "宋國鼎",
+          "partyName": "時代力量",
+          "partyCode": 267,
+          "partyColor": "#F2CB0D",
+          "votes": 39347,
+          "votePercent": 13.47,
+          "isElected": false,
+          "birthYear": "1981",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 144833,
+          "name": "謝福弘",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 32026,
+          "votePercent": 10.96,
+          "isElected": false,
+          "birthYear": "1956",
+          "education": "碩士"
+        },
+        {
+          "candNo": 3,
+          "candId": 144834,
+          "name": "吳盛聖",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 4864,
+          "votePercent": 1.67,
+          "isElected": false,
+          "birthYear": "1979",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/111%E5%B9%B4/01%E7%B4%99%E6%9C%AC%E5%85%AC%E5%A0%B1/%E8%8B%97%E6%A0%97%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/2022-miaoli-platform.jpg",
+      "bulletinLabel": "中選會 111 年苗栗縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年縣市長選舉（苗栗縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "0863f605f58b84d598be62fabc0b3a7f",
+      "typeId": "ELC",
+      "subjectId": "T2",
+      "legislatorTypeId": "T1",
+      "electionName": "107年縣市議員選舉 - 區域",
+      "electionYear": 2018,
+      "voteDate": "2018-11-24",
+      "office": "縣市議員",
+      "constituency": "苗栗縣第05選舉區",
+      "isElected": true,
+      "votes": 7990,
+      "votePercent": 13.31,
+      "turnoutPercent": 67.46,
+      "validVotes": 60008,
+      "invalidVotes": 2175,
+      "totalVotesCast": 62183,
+      "electorate": 92179,
+      "candidates": [
+        {
+          "candNo": 13,
+          "candId": 22759,
+          "name": "鍾東錦",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 7990,
+          "votePercent": 13.31,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": "大學"
+        },
+        {
+          "candNo": 8,
+          "candId": 22754,
+          "name": "張淑芬",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 6096,
+          "votePercent": 10.15,
+          "isElected": true,
+          "birthYear": "1971",
+          "education": "碩士"
+        },
+        {
+          "candNo": 6,
+          "candId": 22752,
+          "name": "黎煥強",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 5929,
+          "votePercent": 9.88,
+          "isElected": true,
+          "birthYear": "1982",
+          "education": "碩士"
+        },
+        {
+          "candNo": 9,
+          "candId": 22755,
+          "name": "曾玟學",
+          "partyName": "時代力量",
+          "partyCode": 267,
+          "partyColor": "#F2CB0D",
+          "votes": 5030,
+          "votePercent": 8.38,
+          "isElected": true,
+          "birthYear": "1987",
+          "education": "碩士"
+        },
+        {
+          "candNo": 17,
+          "candId": 22763,
+          "name": "徐功凡",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 4003,
+          "votePercent": 6.67,
+          "isElected": true,
+          "birthYear": "1982",
+          "education": "碩士"
+        },
+        {
+          "candNo": 7,
+          "candId": 22753,
+          "name": "鄭聚然",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 3821,
+          "votePercent": 6.36,
+          "isElected": true,
+          "birthYear": "1960",
+          "education": "專科"
+        },
+        {
+          "candNo": 1,
+          "candId": 22747,
+          "name": "陳光軒",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 3746,
+          "votePercent": 6.24,
+          "isElected": true,
+          "birthYear": "1985",
+          "education": "大學"
+        },
+        {
+          "candNo": 11,
+          "candId": 22757,
+          "name": "李貴富",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 3432,
+          "votePercent": 5.71,
+          "isElected": false,
+          "birthYear": "1970",
+          "education": "大學"
+        },
+        {
+          "candNo": 5,
+          "candId": 22751,
+          "name": "温宜靜",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 3388,
+          "votePercent": 5.64,
+          "isElected": false,
+          "birthYear": "1978",
+          "education": "高中(職)"
+        },
+        {
+          "candNo": 4,
+          "candId": 22750,
+          "name": "張愛炫",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 3323,
+          "votePercent": 5.53,
+          "isElected": false,
+          "birthYear": "1958",
+          "education": "高中(職)"
+        },
+        {
+          "candNo": 2,
+          "candId": 22748,
+          "name": "黃桂坤",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 2924,
+          "votePercent": 4.87,
+          "isElected": false,
+          "birthYear": "1963",
+          "education": "專科"
+        },
+        {
+          "candNo": 14,
+          "candId": 22760,
+          "name": "鍾褔貴",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 2868,
+          "votePercent": 4.77,
+          "isElected": false,
+          "birthYear": "1962",
+          "education": "碩士"
+        },
+        {
+          "candNo": 10,
+          "candId": 22756,
+          "name": "陳慧萍",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 2555,
+          "votePercent": 4.25,
+          "isElected": false,
+          "birthYear": "1972",
+          "education": "高中(職)"
+        },
+        {
+          "candNo": 3,
+          "candId": 22749,
+          "name": "徐維均",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 2147,
+          "votePercent": 3.57,
+          "isElected": false,
+          "birthYear": "1983",
+          "education": "大學"
+        },
+        {
+          "candNo": 15,
+          "candId": 22761,
+          "name": "許綉春",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 1153,
+          "votePercent": 1.92,
+          "isElected": false,
+          "birthYear": "1968",
+          "education": "碩士"
+        },
+        {
+          "candNo": 16,
+          "candId": 22762,
+          "name": "鍾道明",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1044,
+          "votePercent": 1.73,
+          "isElected": false,
+          "birthYear": "1956",
+          "education": "博士"
+        },
+        {
+          "candNo": 12,
+          "candId": 22758,
+          "name": "曾正生",
+          "partyName": "中華統一促進黨",
+          "partyCode": 113,
+          "partyColor": "#707FC2",
+          "votes": 559,
+          "votePercent": 0.93,
+          "isElected": false,
+          "birthYear": "1962",
+          "education": "高中(職)"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年縣市議員選舉 - 區域（苗栗縣第05選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/0863f605f58b84d598be62fabc0b3a7f/A/10_005_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "11316a6845489f12a74b9a505e5212ab",
+      "typeId": "ELC",
+      "subjectId": "T2",
+      "legislatorTypeId": "T1",
+      "electionName": "103年縣市議員選舉 - 區域",
+      "electionYear": 2014,
+      "voteDate": "2014-11-29",
+      "office": "縣市議員",
+      "constituency": "苗栗縣第05選舉區",
+      "isElected": true,
+      "votes": 7754,
+      "votePercent": 13.0,
+      "turnoutPercent": 68.71,
+      "validVotes": 59635,
+      "invalidVotes": 1988,
+      "totalVotesCast": 61623,
+      "electorate": 89686,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 21817,
+          "name": "陳永賢",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 8401,
+          "votePercent": 14.08,
+          "isElected": true,
+          "birthYear": "1956",
+          "education": "高中(職)"
+        },
+        {
+          "candNo": 1,
+          "candId": 21816,
+          "name": "游忠鈿",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 7986,
+          "votePercent": 13.39,
+          "isElected": true,
+          "birthYear": "1954",
+          "education": "大學"
+        },
+        {
+          "candNo": 8,
+          "candId": 21823,
+          "name": "鍾東錦",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 7754,
+          "votePercent": 13.0,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": "高中(職)"
+        },
+        {
+          "candNo": 5,
+          "candId": 21820,
+          "name": "陳光軒",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 7417,
+          "votePercent": 12.43,
+          "isElected": true,
+          "birthYear": "1985",
+          "education": "大學"
+        },
+        {
+          "candNo": 3,
+          "candId": 21818,
+          "name": "羅雪珠",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 6654,
+          "votePercent": 11.15,
+          "isElected": true,
+          "birthYear": "1958",
+          "education": "專科"
+        },
+        {
+          "candNo": 4,
+          "candId": 21819,
+          "name": "陳漢清",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 5274,
+          "votePercent": 8.84,
+          "isElected": true,
+          "birthYear": "1977",
+          "education": "大學"
+        },
+        {
+          "candNo": 6,
+          "candId": 21821,
+          "name": "邱秋琴",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 4976,
+          "votePercent": 8.34,
+          "isElected": true,
+          "birthYear": "1958",
+          "education": "高中(職)"
+        },
+        {
+          "candNo": 11,
+          "candId": 21826,
+          "name": "鍾福貴",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 4602,
+          "votePercent": 7.71,
+          "isElected": false,
+          "birthYear": "1962",
+          "education": "碩士"
+        },
+        {
+          "candNo": 10,
+          "candId": 21825,
+          "name": "李貴富",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 4533,
+          "votePercent": 7.6,
+          "isElected": false,
+          "birthYear": "1970",
+          "education": "大學"
+        },
+        {
+          "candNo": 7,
+          "candId": 21822,
+          "name": "張淑芬",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1242,
+          "votePercent": 2.08,
+          "isElected": false,
+          "birthYear": "1971",
+          "education": "專科"
+        },
+        {
+          "candNo": 9,
+          "candId": 21824,
+          "name": "彭宇綸",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 796,
+          "votePercent": 1.33,
+          "isElected": false,
+          "birthYear": "1953",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年縣市議員選舉 - 區域（苗栗縣第05選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/11316a6845489f12a74b9a505e5212ab/A/10_005_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "苗栗縣縣長",
+      "organization": "苗栗縣政府",
+      "periodText": "2026-12-25 ～ 2030-12-25（法定任期）",
+      "startDate": "2026-12-25",
+      "endDate": "2030-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會 115 年選舉計票資訊（苗栗縣）",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10005000000000000.html",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "苗栗縣縣長",
+      "organization": "苗栗縣政府",
+      "periodText": "2022-12-25 ～ 2026-12-25（法定任期）",
+      "startDate": "2022-12-25",
+      "endDate": "2026-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年縣市長選舉（苗栗縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "苗栗縣議員",
+      "organization": "苗栗縣議會",
+      "periodText": "2018-12-25 ～ 2022-12-24",
+      "startDate": "2018-12-25",
+      "endDate": "2022-12-24",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q50088349) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q50088349",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "縣市議員",
+      "organization": "苗栗縣第05選舉區",
+      "periodText": "2018年當選（詳見選舉紀錄）",
+      "startDate": "2018-11-24",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年縣市議員選舉 - 區域（苗栗縣第05選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/0863f605f58b84d598be62fabc0b3a7f/A/10_005_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "苗栗縣議員",
+      "organization": "苗栗縣議會",
+      "periodText": "2014-12-25 ～ 2018-12-24",
+      "startDate": "2014-12-25",
+      "endDate": "2018-12-24",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q50088349) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q50088349",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "縣市議員",
+      "organization": "苗栗縣第05選舉區",
+      "periodText": "2014年當選（詳見選舉紀錄）",
+      "startDate": "2014-11-29",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年縣市議員選舉 - 區域（苗栗縣第05選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/11316a6845489f12a74b9a505e5212ab/A/10_005_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "officialDocuments": [
+    {
+      "datasetId": "171671",
+      "title": "苗栗縣總決算歲出政事別決算表",
+      "publisher": "苗栗縣政府主計處",
+      "publishedDate": "2024-12-04",
+      "updatedDate": "2026-08-24",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/171671",
+      "downloadUrl": "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvb3BlbmRhdGEvMTY0My84ZGUxODFmNy02MTExLTQ1OTQtYTUwMi0wYjQ1NzA3ZTI1YmUuY3N2&n=MTEy5bm057i95rG6566X5q2y5Ye65pS%2f5LqL5Yil5rG6566X6KGoLmNzdg%3d%3d&icon=.csv",
+      "description": "總決算歲出政事別決算表"
+    },
+    {
+      "datasetId": "172517",
+      "title": "苗栗縣109年度歲出機關別預算表",
+      "publisher": "苗栗縣政府稅務局",
+      "publishedDate": "2020-01-22",
+      "updatedDate": "2025-01-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/172517",
+      "downloadUrl": "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvb3BlbmRhdGEvMTAzNC8wOGY4M2FiMi05ZTk0LTQxZWUtODE1ZC00NWZhY2VmZDkzNzcuY3N2&n=6IuX5qCX57ijMTA55bm05bqm5q2y5Ye65qmf6Zec5Yil6aCQ566X6KGoLmNzdg%3d%3d&icon=.csv",
+      "description": "苗栗縣109年度歲出機關別預算表(csv格式)"
+    },
+    {
+      "datasetId": "172521",
+      "title": "苗栗縣113年度歲出機關別預算表",
+      "publisher": "苗栗縣政府稅務局",
+      "publishedDate": "2024-01-03",
+      "updatedDate": "2025-01-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/172521",
+      "downloadUrl": "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvb3BlbmRhdGEvMTQ4OS8wOTlhMjBlNi04ZDY1LTRmYmEtYmMyMy1iYTMyNDdkZDJkNzAuY3N2&n=6IuX5qCX57ijMTEz5bm05bqm5q2y5Ye65qmf6Zec5Yil6aCQ566X6KGoLmNzdg%3d%3d&icon=.csv",
+      "description": "苗栗縣113年度歲出機關別預算表(csv格式)"
+    },
+    {
+      "datasetId": "172518",
+      "title": "苗栗縣110年度歲出機關別預算表",
+      "publisher": "苗栗縣政府稅務局",
+      "publishedDate": "2021-08-04",
+      "updatedDate": "2025-01-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/172518",
+      "downloadUrl": "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvb3BlbmRhdGEvMTE5MS9hM2Q3MDg5ZS01ZWFiLTRiYzItODMwYS02MWMzOWI3OTI2NzYuY3N2&n=6IuX5qCX57ijMTEw5bm05bqm5q2y5Ye65qmf6Zec5Yil6aCQ566X6KGoLmNzdg%3d%3d&icon=.csv",
+      "description": "苗栗縣110年度歲出機關別預算表(csv格式)"
+    },
+    {
+      "datasetId": "172520",
+      "title": "苗栗縣112年度歲出機關別預算表",
+      "publisher": "苗栗縣政府稅務局",
+      "publishedDate": "2023-02-24",
+      "updatedDate": "2025-01-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/172520",
+      "downloadUrl": "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvb3BlbmRhdGEvMTM2MS82M2M5NzA3Mi03NDRkLTQzN2YtYWU3Zi01YjcxMjkzOTQxNmIuY3N2&n=6IuX5qCX57ijMTEy5bm05bqm5q2y5Ye65qmf6Zec5Yil6aCQ566X6KGoLmNzdg%3d%3d&icon=.csv",
+      "description": "苗栗縣112年度歲出機關別預算表(csv格式)"
+    },
+    {
+      "datasetId": "172519",
+      "title": "苗栗縣111年度歲出機關別預算表",
+      "publisher": "苗栗縣政府稅務局",
+      "publishedDate": "2022-01-19",
+      "updatedDate": "2025-01-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/172519",
+      "downloadUrl": "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvb3BlbmRhdGEvMTI0NS82MzQ5NjJiNS04MWU1LTQwOTktOTAxNy02YTNiNTBhMzg1Y2UuY3N2&n=6IuX5qCX57ijMTEx5bm05bqm5q2y5Ye65qmf6Zec5Yil6aCQ566X6KGoLmNzdg%3d%3d&icon=.csv",
+      "description": "苗栗縣111年度歲出機關別預算表(csv格式)"
+    },
+    {
+      "datasetId": "172522",
+      "title": "苗栗縣114年度歲出機關別預算表",
+      "publisher": "苗栗縣政府稅務局",
+      "publishedDate": "2024-12-04",
+      "updatedDate": "2025-01-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/172522",
+      "downloadUrl": "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvb3BlbmRhdGEvMTc0NS9lZmE4ZDJiYy1jYWZlLTRlNWYtYTJlZS0wMmM3N2U1ZDJhYjQuY3N2&n=6IuX5qCX57ijMTE05bm05bqm5q2y5Ye65qmf6Zec5Yil6aCQ566X6KGoLmNzdg%3d%3d&icon=.csv",
+      "description": "苗栗縣114年度歲出機關別預算表(csv格式)"
+    },
+    {
+      "datasetId": "172516",
+      "title": "苗栗縣108年度歲出機關別預算表",
+      "publisher": "苗栗縣政府稅務局",
+      "publishedDate": "2021-08-04",
+      "updatedDate": "2025-01-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/172516",
+      "downloadUrl": "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvb3BlbmRhdGEvMTE4OS8zMDhhODEyNi01OTM3LTQ1NjUtODhjYy04ZGQ2NTBiMGI3ZWYuY3N2&n=6IuX5qCX57ijMTA45bm05bqm5q2y5Ye65qmf6Zec5Yil6aCQ566X6KGoLmNzdg%3d%3d&icon=.csv",
+      "description": "苗栗縣108年度歲出機關別預算表(csv格式)"
+    },
+    {
+      "datasetId": "172497",
+      "title": "苗栗縣107年度歲出機關別決算表",
+      "publisher": "苗栗縣政府稅務局",
+      "publishedDate": "2019-08-27",
+      "updatedDate": "2025-01-13",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/172497",
+      "downloadUrl": "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvb3BlbmRhdGEvMTM2Ny9iMDdmYmZiZS05OWI5LTRiZmQtYTdhYy0xOTVkYmQ0YTBhZWUuY3N2&n=6IuX5qCX57ijMTA35bm05bqm5q2y5Ye65qmf6Zec5Yil5rG6566X6KGoLmNzdg%3d%3d&icon=.csv",
+      "description": "苗栗縣107年度歲出機關別決算表(csv格式)"
+    },
+    {
+      "datasetId": "172501",
+      "title": "苗栗縣111年度歲出機關別決算表",
+      "publisher": "苗栗縣政府稅務局",
+      "publishedDate": "2023-08-28",
+      "updatedDate": "2025-01-13",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/172501",
+      "downloadUrl": "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvb3BlbmRhdGEvMTQxOC83ZTc3MWU3NC1iMzAyLTQ4MmEtYjA5Yy1iOGYyNDQyMzVmY2MuY3N2&n=6IuX5qCX57ijMTEx5bm05bqm5q2y5Ye65qmf6Zec5Yil5rG6566X6KGoLmNzdg%3d%3d&icon=.csv",
+      "description": "苗栗縣111年度歲出機關別決算表(csv格式)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "中央選舉委員會 115 年選舉計票資訊（苗栗縣）",
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10005000000000000.html",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 115 年苗栗縣縣長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E8%8B%97%E6%A0%97%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "政府資料開放平台 — 苗栗縣政府開放資料集",
+      "url": "https://data.gov.tw/datasets/search?p=1&size=10&s=_score_desc&rft=%E8%8B%97%E6%A0%97%E7%B8%A3",
+      "tier": "official"
+    },
+    {
+      "label": "Wikidata (Q50088349) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q50088349",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

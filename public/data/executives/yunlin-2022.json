@@ -1,0 +1,610 @@
+{
+  "slug": "yunlin-2022",
+  "citySlug": "yunlin",
+  "cityName": "雲林縣",
+  "cityType": "縣市",
+  "prvCode": "10",
+  "cityCode": "009",
+  "name": "張麗善",
+  "title": "雲林縣縣長",
+  "partyName": "中國國民黨",
+  "partyColor": "#6B6BE4",
+  "termStart": "2022-12-25",
+  "termEnd": "2026-12-25",
+  "termNote": null,
+  "latestElectionYear": 2022,
+  "latestVotes": 207519,
+  "latestVotePercent": 56.57,
+  "latestTurnoutPercent": 67.35,
+  "electionYears": [
+    2022,
+    2018,
+    2014,
+    2004
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%BC%B5%E5%A7%94%E5%93%A1%E9%BA%97%E5%96%84%20%28%E7%AC%AC%E4%B9%9D%E5%B1%86%29.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:%E5%BC%B5%E5%A7%94%E5%93%A1%E9%BA%97%E5%96%84%20%28%E7%AC%AC%E4%B9%9D%E5%B1%86%29.jpg",
+  "birthYear": "1964",
+  "education": "碩士",
+  "policyCount": 0,
+  "careerCount": 5,
+  "governanceLinkCount": 0,
+  "officialDocCount": 0,
+  "wikidataId": "Q8273132",
+  "socialLinks": [
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/yunlin.lishan",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q8273132"
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/channel/UCtLHX14Z7FLO6KAFHfKV-9g",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q8273132"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "63615098f5afa8ec53159c4a86fc01d3",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "111年縣市長選舉",
+      "electionYear": 2022,
+      "voteDate": "2022-11-26",
+      "office": "雲林縣縣長",
+      "constituency": "雲林縣",
+      "isElected": true,
+      "votes": 207519,
+      "votePercent": 56.57,
+      "turnoutPercent": 67.35,
+      "validVotes": 366833,
+      "invalidVotes": 9816,
+      "totalVotesCast": 376649,
+      "electorate": 559273,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 144843,
+          "name": "張麗善",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 207519,
+          "votePercent": 56.57,
+          "isElected": true,
+          "birthYear": "1964",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 144844,
+          "name": "劉建國",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 152620,
+          "votePercent": 41.6,
+          "isElected": false,
+          "birthYear": "1969",
+          "education": "碩士"
+        },
+        {
+          "candNo": 3,
+          "candId": 144845,
+          "name": "林佳瑜",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 6694,
+          "votePercent": 1.82,
+          "isElected": false,
+          "birthYear": "1959",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/111%E5%B9%B4/01%E7%B4%99%E6%9C%AC%E5%85%AC%E5%A0%B1/%E9%9B%B2%E6%9E%97%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/2022-yunlin-platform.jpg",
+      "bulletinLabel": "中選會 111 年雲林縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年縣市長選舉（雲林縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "f75e94cad2958f8764f9d090e72b5567",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "107年縣市長選舉",
+      "electionYear": 2018,
+      "voteDate": "2018-11-24",
+      "office": "雲林縣縣長",
+      "constituency": "雲林縣",
+      "isElected": true,
+      "votes": 210770,
+      "votePercent": 53.83,
+      "turnoutPercent": 71.57,
+      "validVotes": 391519,
+      "invalidVotes": 12928,
+      "totalVotesCast": 404447,
+      "electorate": 565078,
+      "candidates": [
+        {
+          "candNo": 4,
+          "candId": 233,
+          "name": "張麗善",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 210770,
+          "votePercent": 53.83,
+          "isElected": true,
+          "birthYear": "1964",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 231,
+          "name": "李進勇",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 163325,
+          "votePercent": 41.71,
+          "isElected": false,
+          "birthYear": "1951",
+          "education": "碩士"
+        },
+        {
+          "candNo": 3,
+          "candId": 232,
+          "name": "王麗萍",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 11261,
+          "votePercent": 2.87,
+          "isElected": false,
+          "birthYear": "1962",
+          "education": "大學"
+        },
+        {
+          "candNo": 1,
+          "candId": 230,
+          "name": "林佳瑜",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 6163,
+          "votePercent": 1.57,
+          "isElected": false,
+          "birthYear": "1959",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/107%E5%B9%B4/11%E9%9B%B2%E6%9E%97%E7%B8%A3/%E7%AC%AC18%E5%B1%86%E7%B8%A3%E9%95%B7%E5%80%99%E9%81%B8%E4%BA%BA%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 107 年雲林縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年縣市長選舉（雲林縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/f75e94cad2958f8764f9d090e72b5567/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "4d5371ae79267a6fd9bb78199c636cfb",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "103年縣市長選舉",
+      "electionYear": 2014,
+      "voteDate": "2014-11-29",
+      "office": "雲林縣縣長",
+      "constituency": "雲林縣",
+      "isElected": false,
+      "votes": 175862,
+      "votePercent": 43.02,
+      "turnoutPercent": 74.09,
+      "validVotes": 408762,
+      "invalidVotes": 10268,
+      "totalVotesCast": 419030,
+      "electorate": 565557,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 168,
+          "name": "李進勇",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 232900,
+          "votePercent": 56.97,
+          "isElected": true,
+          "birthYear": "1951",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 167,
+          "name": "張麗善",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 175862,
+          "votePercent": 43.02,
+          "isElected": false,
+          "birthYear": "1964",
+          "education": "碩士"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/103%E5%B9%B4/13%E9%9B%B2%E6%9E%97%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 103 年雲林縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年縣市長選舉（雲林縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/4d5371ae79267a6fd9bb78199c636cfb/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "d36526e5df9fd2ca60c91b0efba2cbf9",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第06屆立法委員選舉 - 區域",
+      "electionYear": 2004,
+      "voteDate": "2004-12-11",
+      "office": "區域立法委員",
+      "constituency": "雲林縣雲林縣選舉區",
+      "isElected": true,
+      "votes": 51436,
+      "votePercent": 14.7,
+      "turnoutPercent": 64.07,
+      "validVotes": 349862,
+      "invalidVotes": 3451,
+      "totalVotesCast": 353313,
+      "electorate": 551467,
+      "candidates": [
+        {
+          "candNo": 8,
+          "candId": 186806,
+          "name": "張麗善",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 51436,
+          "votePercent": 14.7,
+          "isElected": true,
+          "birthYear": "1964",
+          "education": null
+        },
+        {
+          "candNo": 14,
+          "candId": 186812,
+          "name": "張碩文",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 42221,
+          "votePercent": 12.07,
+          "isElected": true,
+          "birthYear": "1971",
+          "education": null
+        },
+        {
+          "candNo": 6,
+          "candId": 186804,
+          "name": "許舒博",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 39233,
+          "votePercent": 11.21,
+          "isElected": true,
+          "birthYear": "1963",
+          "education": null
+        },
+        {
+          "candNo": 10,
+          "candId": 186808,
+          "name": "林樹山",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 38313,
+          "votePercent": 10.95,
+          "isElected": true,
+          "birthYear": "1958",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 186801,
+          "name": "陳憲中",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 34226,
+          "votePercent": 9.78,
+          "isElected": true,
+          "birthYear": "1948",
+          "education": null
+        },
+        {
+          "candNo": 18,
+          "candId": 186816,
+          "name": "尹伶瑛",
+          "partyName": "台灣團結聯盟",
+          "partyCode": 95,
+          "partyColor": "#D2AF79",
+          "votes": 33053,
+          "votePercent": 9.45,
+          "isElected": true,
+          "birthYear": "1957",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 186802,
+          "name": "林國華",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 29034,
+          "votePercent": 8.3,
+          "isElected": false,
+          "birthYear": "1935",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 186799,
+          "name": "陳劍松",
+          "partyName": "親民黨",
+          "partyCode": 90,
+          "partyColor": "#F68D55",
+          "votes": 28817,
+          "votePercent": 8.24,
+          "isElected": false,
+          "birthYear": "1968",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 186803,
+          "name": "曾蔡美佐",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 20310,
+          "votePercent": 5.81,
+          "isElected": false,
+          "birthYear": "1945",
+          "education": null
+        },
+        {
+          "candNo": 11,
+          "candId": 186809,
+          "name": "侯惠仙",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 18021,
+          "votePercent": 5.15,
+          "isElected": false,
+          "birthYear": "1958",
+          "education": null
+        },
+        {
+          "candNo": 12,
+          "candId": 186810,
+          "name": "林明義",
+          "partyName": "無黨團結聯盟",
+          "partyCode": 106,
+          "partyColor": "#CC6688",
+          "votes": 6256,
+          "votePercent": 1.79,
+          "isElected": false,
+          "birthYear": "1954",
+          "education": null
+        },
+        {
+          "candNo": 15,
+          "candId": 186813,
+          "name": "鄭東來",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 5347,
+          "votePercent": 1.53,
+          "isElected": false,
+          "birthYear": "1955",
+          "education": null
+        },
+        {
+          "candNo": 9,
+          "candId": 186807,
+          "name": "廖福本",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 780,
+          "votePercent": 0.22,
+          "isElected": false,
+          "birthYear": "1938",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 186800,
+          "name": "高金郎",
+          "partyName": "建國黨",
+          "partyCode": 6,
+          "partyColor": "#6B7280",
+          "votes": 730,
+          "votePercent": 0.21,
+          "isElected": false,
+          "birthYear": "1940",
+          "education": null
+        },
+        {
+          "candNo": 13,
+          "candId": 186811,
+          "name": "蔡桓生",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 658,
+          "votePercent": 0.19,
+          "isElected": false,
+          "birthYear": "1964",
+          "education": null
+        },
+        {
+          "candNo": 17,
+          "candId": 186815,
+          "name": "吳炳輝",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 487,
+          "votePercent": 0.14,
+          "isElected": false,
+          "birthYear": "1967",
+          "education": null
+        },
+        {
+          "candNo": 7,
+          "candId": 186805,
+          "name": "劉調銅",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 483,
+          "votePercent": 0.14,
+          "isElected": false,
+          "birthYear": "1949",
+          "education": null
+        },
+        {
+          "candNo": 16,
+          "candId": 186814,
+          "name": "許樹福",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 457,
+          "votePercent": 0.13,
+          "isElected": false,
+          "birthYear": "1969",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第06屆立法委員選舉 - 區域（雲林縣雲林縣選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/A/10_009_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "雲林縣縣長",
+      "organization": "雲林縣政府",
+      "periodText": "2022-12-25 ～ 2026-12-25（法定任期）",
+      "startDate": "2022-12-25",
+      "endDate": "2026-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年縣市長選舉（雲林縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "雲林縣縣長",
+      "organization": "雲林縣政府",
+      "periodText": "2018-12-25 ～ 2022-12-25（法定任期）",
+      "startDate": "2018-12-25",
+      "endDate": "2022-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年縣市長選舉（雲林縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/f75e94cad2958f8764f9d090e72b5567/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "立法院",
+      "periodText": "2016-02-01 ～ 2018-11-02",
+      "startDate": "2016-02-01",
+      "endDate": "2018-11-02",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8273132) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8273132",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "2005-02-01 ～ 2008-01-31",
+      "startDate": "2005-02-01",
+      "endDate": "2008-01-31",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8273132) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8273132",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "雲林縣雲林縣選舉區",
+      "periodText": "2004年當選（詳見選舉紀錄）",
+      "startDate": "2004-12-11",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第06屆立法委員選舉 - 區域（雲林縣雲林縣選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/A/10_009_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "officialDocuments": [],
+  "sources": [
+    {
+      "label": "中央選舉委員會選舉資料庫 — 111年縣市長選舉（雲林縣）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 111 年雲林縣縣長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/111%E5%B9%B4/01%E7%B4%99%E6%9C%AC%E5%85%AC%E5%A0%B1/%E9%9B%B2%E6%9E%97%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "Wikidata (Q8273132) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q8273132",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

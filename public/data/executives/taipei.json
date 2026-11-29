@@ -1,0 +1,1885 @@
+{
+  "slug": "taipei",
+  "citySlug": "taipei",
+  "cityName": "臺北市",
+  "cityType": "直轄市",
+  "prvCode": "63",
+  "cityCode": "000",
+  "name": "蔣萬安",
+  "title": "臺北市市長",
+  "partyName": "中國國民黨",
+  "partyColor": "#6B6BE4",
+  "termStart": "2026-12-25",
+  "termEnd": "2030-12-25",
+  "termNote": null,
+  "latestElectionYear": 2026,
+  "latestVotes": 781312,
+  "latestVotePercent": 53.72,
+  "latestTurnoutPercent": 72.14,
+  "electionYears": [
+    2026,
+    2022,
+    2020,
+    2016
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Wan-An%20Jiang%20Portrait%2020150613.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:Wan-An%20Jiang%20Portrait%2020150613.jpg",
+  "birthYear": "1978",
+  "education": "博士",
+  "policyCount": 20,
+  "careerCount": 11,
+  "governanceLinkCount": 49,
+  "officialDocCount": 10,
+  "wikidataId": "Q15920021",
+  "socialLinks": [
+    {
+      "platform": "official_site",
+      "label": "臺北市政府官網",
+      "url": "https://www.gov.taipei/",
+      "tier": "official",
+      "sourceUrl": "https://www.gov.taipei/"
+    },
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/chiangwanan",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q15920021"
+    },
+    {
+      "platform": "instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/wanan.chiang/",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q15920021"
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/channel/UC9EWrkZoT3agfx45s6FdVtQ",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q15920021"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "2026-63000",
+      "typeId": "ELC",
+      "subjectId": "C1",
+      "legislatorTypeId": "00",
+      "electionName": "115年直轄市長選舉",
+      "electionYear": 2026,
+      "voteDate": "2026-11-28",
+      "office": "臺北市市長",
+      "constituency": "臺北市",
+      "isElected": true,
+      "votes": 781312,
+      "votePercent": 53.72,
+      "turnoutPercent": 72.14,
+      "validVotes": 1454408,
+      "invalidVotes": 11090,
+      "totalVotesCast": 1465498,
+      "electorate": 2031431,
+      "candidates": [
+        {
+          "candNo": 5,
+          "name": "蔣萬安",
+          "partyName": "中國國民黨",
+          "partyColor": "#6B6BE4",
+          "votes": 781312,
+          "votePercent": 53.72,
+          "isElected": true
+        },
+        {
+          "candNo": 3,
+          "name": "沈伯洋",
+          "partyName": "民主進步黨",
+          "partyColor": "#53A66F",
+          "votes": 664586,
+          "votePercent": 45.69,
+          "isElected": false
+        },
+        {
+          "candNo": 6,
+          "name": "唐新民",
+          "partyName": "三勢團結促進聯盟",
+          "partyColor": "#6B7280",
+          "votes": 2911,
+          "votePercent": 0.2,
+          "isElected": false
+        },
+        {
+          "candNo": 1,
+          "name": "郭璽",
+          "partyName": "台灣麻將最大黨",
+          "partyColor": "#6B7280",
+          "votes": 2547,
+          "votePercent": 0.18,
+          "isElected": false
+        },
+        {
+          "candNo": 4,
+          "name": "蕭文乾",
+          "partyName": "臺灣SoR無法黨",
+          "partyColor": "#6B7280",
+          "votes": 2017,
+          "votePercent": 0.14,
+          "isElected": false
+        },
+        {
+          "candNo": 2,
+          "name": "林志成",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyColor": "#9D9D9D",
+          "votes": 1035,
+          "votePercent": 0.07,
+          "isElected": false
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/2026-taipei-platform.jpg",
+      "bulletinLabel": "中選會 115 年臺北市市長選舉公報",
+      "policies": [
+        {
+          "id": "taipei-2026-pol-1",
+          "title": "安心生｜婚育居住與生育支持",
+          "content": "提供1萬戶婚育居住資源；減免婚育家庭房屋稅、地價稅；好孕2U PLUS補助加碼、期限延長；3萬元月子加菜金、醫療性凍卵補助；新生兒8小時免費臨托券、擴大私立幼兒園補助。",
+          "category": "社會福利",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年臺北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "121490",
+              "title": "臺北市低收入戶暨中低收入戶生育補助申請",
+              "publisher": "臺北市政府社會局",
+              "publishedDate": "2020-05-04",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/121490",
+              "downloadUrl": "https://data.taipei/api/dataset/40391121-1f09-4aff-8978-8a38aa65bf86/resource/67c2951e-4187-4e1e-8dce-174b11f6caf5/download",
+              "description": "低收入戶暨中低收入戶生育補助申請資料呈現於【社會局局網> 社會救助 > 健保及醫療補助】",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：生育、補助、醫療）",
+              "matchedKeywords": [
+                "生育",
+                "補助",
+                "醫療"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "133060",
+              "title": "臺北市市民醫療補助",
+              "publisher": "臺北市政府主計處",
+              "publishedDate": "2020-11-14",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/133060",
+              "downloadUrl": "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=5700&kind=21&type=0&funid=a05027601&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1",
+              "description": "臺北市市民醫療補助時間數列統計資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：補助、醫療）",
+              "matchedKeywords": [
+                "補助",
+                "醫療"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "121368",
+              "title": "社會福利統計_臺北市弱勢兒童及少年醫療補助",
+              "publisher": "臺北市政府社會局",
+              "publishedDate": "2020-05-04",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/121368",
+              "downloadUrl": "https://data.taipei/api/dataset/3fd97cfd-7410-4d32-a870-38ec50e0a2f0/resource/85094d5b-2d37-4084-a73b-6766e7a3f8b0/download",
+              "description": "社會福利統計_臺北市弱勢兒童及少年醫療補助資料呈現於【社會局局網> 兒童與少年服務 > 統計資料】",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：補助、醫療）",
+              "matchedKeywords": [
+                "補助",
+                "醫療"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taipei-2026-pol-2",
+          "title": "安心拼｜青年職能與心理支持",
+          "content": "推出青年「心空間 × 心生活」心理支持；打造玉成AI青年職住基地、延吉青職培力基地；設立青年發展與投資基金；擴大職前訓練、職能進修及AI／數位職訓；強化兒少、女性、職場及社區心理健康服務；建置新職能大樓與跨世代學習空間。",
+          "category": "經濟與產業",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年臺北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "121377",
+              "title": "臺北市政府歷年投資富邦金控股權及獲配股利一覽表",
+              "publisher": "臺北市政府財政局",
+              "publishedDate": "2015-05-15",
+              "updatedDate": "2026-11-19",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/121377",
+              "downloadUrl": "https://data.taipei/api/dataset/abbf2c06-ead6-46c5-97ba-e5e8400368f7/resource/477016da-fd31-453d-bed5-030092329714/download",
+              "description": "臺北市政府歷年投資富邦金控獲配股利及持股比例",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：投資）",
+              "matchedKeywords": [
+                "投資"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taipei-2026-pol-3",
+          "title": "安心住｜樂齡住宅與青銀換居",
+          "content": "轉型公有住宅為樂齡住宅；推動增建電梯、青銀換居；增加高齡友善住宅及照護服務；活化閒置公有土地，整合托幼、長照、醫療、文化。",
+          "category": "都市發展",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年臺北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "121521",
+              "title": "臺北市政府公教人員住宅貸款貸放戶歷年賸餘戶數統計表",
+              "publisher": "臺北市政府人事處",
+              "publishedDate": "2019-07-17",
+              "updatedDate": "2026-11-17",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/121521",
+              "downloadUrl": "https://data.taipei/api/dataset/5cadf79d-b762-4d71-9296-81a2b3027055/resource/86746efa-bcff-4a33-babe-8276ecaf0272/download",
+              "description": "自97年起歷年臺北市政府公教人員住宅貸款貸放戶賸餘戶數",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：住宅）",
+              "matchedKeywords": [
+                "住宅"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "134702",
+              "title": "臺北市經濟弱勢原住民家庭建購或修繕住宅補助統計",
+              "publisher": "臺北市政府原住民族事務委員會",
+              "publishedDate": "2020-12-11",
+              "updatedDate": "2026-11-06",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/134702",
+              "downloadUrl": "https://data.taipei/api/dataset/46f7b6fc-c4f7-431d-afb4-be9b58af2d1c/resource/749850e4-8983-4620-a173-193f0d7dd475/download",
+              "description": "針對臺北市經濟弱勢原住民家庭建購或修繕住宅補助統計",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：住宅）",
+              "matchedKeywords": [
+                "住宅"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "132047",
+              "title": "臺北市歷年住宅補貼受理情形統計表",
+              "publisher": "臺北市政府都市發展局",
+              "publishedDate": "2020-10-14",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/132047",
+              "downloadUrl": "https://data.taipei/api/dataset/6297943a-1e71-480d-967c-635855df66fe/resource/e54950a4-86b4-407b-bccf-180f17e1b310/download",
+              "description": "臺北市歷年住宅補貼受理申請戶數、計畫戶數及核定戶數情形統計表",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：住宅）",
+              "matchedKeywords": [
+                "住宅"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taipei-2026-pol-4",
+          "title": "安心顧｜動保、災後復原與消保",
+          "content": "擴大寵物保險補助，提供高齡／長期收容認養犬貓免費健檢；完善災後心理復原及第一線工作者照顧；升級U-Sport Family；率先成立臺北市消費者保護基金會，確保消費者權益。",
+          "category": "環境",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年臺北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "121717",
+              "title": "臺北市特定寵物業分區名冊",
+              "publisher": "臺北市動物保護處",
+              "publishedDate": "2020-05-04",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/121717",
+              "downloadUrl": "https://data.taipei/api/dataset/b9bc6499-e5de-4f10-a340-b7788c66bc1f/resource/609df33e-d8f1-4c8a-ac47-12cc5767ff03/download",
+              "description": "提供臺北市特定寵物業分區名冊",
+              "matchMethod": "領域與關鍵字自動比對（領域：環境；比對關鍵字：寵物）",
+              "matchedKeywords": [
+                "寵物"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "145731",
+              "title": "臺北市特定寵物業評鑑成果",
+              "publisher": "臺北市動物保護處",
+              "publishedDate": "2020-12-14",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/145731",
+              "downloadUrl": "https://data.taipei/api/dataset/c32bc515-c984-4929-881f-31528e24fb13/resource/ba160db9-1b96-4a77-91ac-badc2b4f49cd/download",
+              "description": "臺北市寵物業者評鑑結果及業者相關資訊",
+              "matchMethod": "領域與關鍵字自動比對（領域：環境；比對關鍵字：寵物）",
+              "matchedKeywords": [
+                "寵物"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "121581",
+              "title": "臺北市寵物登記站名冊",
+              "publisher": "臺北市動物保護處",
+              "publishedDate": "2016-11-30",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/121581",
+              "downloadUrl": "https://data.taipei/api/dataset/a3b0ca64-9901-4e4d-8a6d-93f43326d407/resource/019f0f9d-ae73-468a-a33b-840ac52d2272/download",
+              "description": "提供臺北市寵物登記站名冊",
+              "matchMethod": "領域與關鍵字自動比對（領域：環境；比對關鍵字：寵物）",
+              "matchedKeywords": [
+                "寵物"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taipei-2026-pol-5",
+          "title": "可智慧｜AI數位治理與自駕示範",
+          "content": "導入CiviClaw市府AI數位助理；推出AI旅遊秘書；打造自駕交通示範城市。",
+          "category": "交通",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年臺北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "156673",
+              "title": "臺北市交通事件裁決所駕牌照吊扣銷件數統計表",
+              "publisher": "臺北市交通事件裁決所",
+              "publishedDate": "2022-07-26",
+              "updatedDate": "2026-11-09",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/156673",
+              "downloadUrl": "https://data.taipei/api/dataset/ee582f24-d3c1-422e-badd-d948cf6bf9a1/resource/5e209562-544d-4b66-8bc2-c8b99be5a1e2/download",
+              "description": "駕牌照吊扣銷件數統計表（依駕牌照吊扣銷分列）",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通）",
+              "matchedKeywords": [
+                "交通"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "155949",
+              "title": "臺北市交通事件裁決所本年度交通違規入案件數統計表",
+              "publisher": "臺北市交通事件裁決所",
+              "publishedDate": "2022-06-27",
+              "updatedDate": "2026-11-03",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/155949",
+              "downloadUrl": "https://data.taipei/api/dataset/600001c4-f4f8-49e7-85a3-d3a73a3ba9ef/resource/71d63d39-50e2-4ee9-a52a-74edb2dcfe84/download",
+              "description": "入案件數統計表(依月份分列)",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通）",
+              "matchedKeywords": [
+                "交通"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "135546",
+              "title": "臺北市交通事故統計",
+              "publisher": "臺北市政府交通局",
+              "publishedDate": "2020-12-28",
+              "updatedDate": "2026-10-05",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/135546",
+              "downloadUrl": "https://data.taipei/api/dataset/446eca64-c4f9-4a31-bf0b-db2765c7bb01/resource/44bcdf5d-ffcf-466b-b65d-7e7bdfe1bf1c/download",
+              "description": "臺北市交通事故統計資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通）",
+              "matchedKeywords": [
+                "交通"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taipei-2026-pol-6",
+          "title": "可創新｜AI+Bio與算力中樞",
+          "content": "串聯北士科、內科與南港為AI+Bio共同創新中心；建置台北AI算力點、公共GPU算力中樞；成立台北AI旗艦創業基金；推動台北AI全球起飛計畫，提供國際法遵、專利及海外市場資源。",
+          "category": "經濟與產業",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年臺北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "130552",
+              "title": "臺北市批發市場質譜化學快檢不合格統計資料",
+              "publisher": "臺北市市場處",
+              "publishedDate": "2020-10-05",
+              "updatedDate": "2026-10-27",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/130552",
+              "downloadUrl": "https://data.taipei/api/dataset/ad63197e-217c-472b-a63f-94b0d29d0e7a/resource/617777b1-5082-4efb-b372-1a57951bd6aa/download",
+              "description": "臺北市批發市場質譜化學快檢不合格資料統計",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：市場）",
+              "matchedKeywords": [
+                "市場"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "121596",
+              "title": "臺北市超級市場",
+              "publisher": "臺北市市場處",
+              "publishedDate": "2020-05-04",
+              "updatedDate": "2026-11-26",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/121596",
+              "downloadUrl": "https://data.taipei/api/dataset/3186cd22-9783-4ddc-bf79-66e3c65e5324/resource/732295f8-1bf9-4d2b-8514-de19b1bb8d99/download",
+              "description": "市集販賣內容簡介、座標(84)",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：市場）",
+              "matchedKeywords": [
+                "市場"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "121537",
+              "title": "臺北市青年創業融資貸款",
+              "publisher": "臺北市政府青年局",
+              "publishedDate": "2015-08-20",
+              "updatedDate": "2026-11-20",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/121537",
+              "downloadUrl": "https://data.taipei/api/dataset/8d7527ee-1998-4101-9f96-6fe60137c266/resource/6e66d5ea-250e-4078-ac99-6247973a0ddd/download",
+              "description": "臺北市青年創業融資貸款。",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：創業）",
+              "matchedKeywords": [
+                "創業"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taipei-2026-pol-7",
+          "title": "可韌性｜降溫城市2.0與防災鑑識",
+          "content": "降溫城市2.0，科學治熱；升級行動防災APP；建置數位鑑識第二實驗室。",
+          "category": "治安",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年臺北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "140032",
+              "title": "臺北市水患自主防災韌性社區一覽",
+              "publisher": "臺北市政府工務局水利工程處",
+              "publishedDate": "2021-06-10",
+              "updatedDate": "2026-11-11",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/140032",
+              "downloadUrl": "https://data.taipei/api/dataset/1c5c526a-878a-4805-8b15-41abeeeb0082/resource/9099673f-1d90-4036-a4c0-dd8ff137bbfb/download",
+              "description": "本府工務局水利處自 108 年度起針對本市易積淹水地區推動水患自主防災社區。",
+              "matchMethod": "領域與關鍵字自動比對（領域：治安；比對關鍵字：防災）",
+              "matchedKeywords": [
+                "防災"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "132570",
+              "title": "臺北市防災教育宣導工作",
+              "publisher": "臺北市政府消防局",
+              "publishedDate": "2020-11-09",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/132570",
+              "downloadUrl": "https://data.taipei/api/dataset/1a193473-bb85-4f84-8593-f4c3b718673b/resource/eea5916f-a81d-4602-bcad-047c75ffa0f2/download",
+              "description": "防災教育宣導、消防風水師里鄰家戶防災訪視宣導情形",
+              "matchMethod": "領域與關鍵字自動比對（領域：治安；比對關鍵字：防災）",
+              "matchedKeywords": [
+                "防災"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "145823",
+              "title": "臺北市防災公園",
+              "publisher": "臺北市政府工務局公園路燈工程管理處",
+              "publishedDate": "2016-11-03",
+              "updatedDate": "2026-10-13",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/145823",
+              "downloadUrl": "https://parks.gov.taipei/parks/json/",
+              "description": "臺北市公園裡各項設施說明。",
+              "matchMethod": "領域與關鍵字自動比對（領域：治安；比對關鍵字：防災）",
+              "matchedKeywords": [
+                "防災"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taipei-2026-pol-8",
+          "title": "可均衡｜東西南北新生活圈",
+          "content": "北區科技廊帶、西區首都門戶、東區活力核心、南區新生活圈；啟動台北南區新生計畫，從水源新天地出發，串聯水岸、運動、文化、商業、大學與生活。",
+          "category": "都市發展",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年臺北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": []
+        },
+        {
+          "id": "taipei-2026-pol-9",
+          "title": "可悠活｜捷運步行圈與新水岸",
+          "content": "建構捷運站周邊300公尺舒適步行圈；增設微型廣場、樹蔭、座椅、飲水及候車空間；設置行人友善區、路口降速及行人庇護島；河岸更親水、山林更好走；打造臺北新水岸人本通行環境。",
+          "category": "交通",
+          "proposedAt": "2026-11",
+          "sourceLabel": "中選會 115 年臺北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "130096",
+              "title": "臺北捷運興建中路網各線工程進度累計百分比",
+              "publisher": "臺北市政府捷運工程局",
+              "publishedDate": "2020-09-14",
+              "updatedDate": "2026-11-24",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/130096",
+              "downloadUrl": "https://data.taipei/api/dataset/cf845b34-7c78-48dc-a5e8-456c33ae82be/resource/3535f460-c939-42b0-8a9d-1e732114a3a5/download",
+              "description": "本局截至2026年10月底計算興建中捷運路網各線工程進度並依預定進度執行完成各月執行項目",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：捷運）",
+              "matchedKeywords": [
+                "捷運"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "156982",
+              "title": "臺北市敬老愛心卡補助搭乘公車捷運路線表",
+              "publisher": "臺北市政府社會局",
+              "publishedDate": "2022-08-08",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/156982",
+              "downloadUrl": "https://data.taipei/api/dataset/074036e5-7098-4cb0-bdcf-820fbb5b4395/resource/d94e3229-2190-4ae3-bcff-68340d29e960/download",
+              "description": "提供臺北市敬老愛心卡補助搭乘公車捷運路線表",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：捷運）",
+              "matchedKeywords": [
+                "捷運"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "132590",
+              "title": "臺北市都會區捷運路線工程計畫與主要設備",
+              "publisher": "臺北市政府主計處",
+              "publishedDate": "2020-11-04",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/132590",
+              "downloadUrl": "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=11400&kind=21&type=0&funid=a05019701&cycle=4&outmode=12&compmode=0&outkind=3&deflst=2&nzo=1",
+              "description": "臺北市都會區捷運路線工程計畫與主要設備時間數列統計資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：捷運）",
+              "matchedKeywords": [
+                "捷運"
+              ],
+              "tier": "official"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "label": "中央選舉委員會 115 年選舉計票資訊（臺北市）",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/63000000000000000.html",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "05cc7b904c7a30cc7c88d5b10898c98e",
+      "typeId": "ELC",
+      "subjectId": "C1",
+      "legislatorTypeId": "00",
+      "electionName": "111年直轄市長選舉",
+      "electionYear": 2022,
+      "voteDate": "2022-11-26",
+      "office": "臺北市市長",
+      "constituency": "臺北市",
+      "isElected": true,
+      "votes": 575590,
+      "votePercent": 42.29,
+      "turnoutPercent": 67.7,
+      "validVotes": 1360951,
+      "invalidVotes": 11228,
+      "totalVotesCast": 1372179,
+      "electorate": 2026769,
+      "candidates": [
+        {
+          "candNo": 6,
+          "candId": 120938,
+          "name": "蔣萬安",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 575590,
+          "votePercent": 42.29,
+          "isElected": true,
+          "birthYear": "1978",
+          "education": "博士"
+        },
+        {
+          "candNo": 12,
+          "candId": 120944,
+          "name": "陳時中",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 434558,
+          "votePercent": 31.93,
+          "isElected": false,
+          "birthYear": "1952",
+          "education": "大學"
+        },
+        {
+          "candNo": 8,
+          "candId": 120940,
+          "name": "黃珊珊",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 342141,
+          "votePercent": 25.14,
+          "isElected": false,
+          "birthYear": "1969",
+          "education": "大學"
+        },
+        {
+          "candNo": 5,
+          "candId": 120937,
+          "name": "童文薰",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 2425,
+          "votePercent": 0.18,
+          "isElected": false,
+          "birthYear": "1965",
+          "education": "其他"
+        },
+        {
+          "candNo": 1,
+          "candId": 120933,
+          "name": "張家豪",
+          "partyName": "台灣動物保護黨",
+          "partyCode": 306,
+          "partyColor": "#467E75",
+          "votes": 2367,
+          "votePercent": 0.17,
+          "isElected": false,
+          "birthYear": "1985",
+          "education": "大學"
+        },
+        {
+          "candNo": 7,
+          "candId": 120939,
+          "name": "蘇煥智",
+          "partyName": "台灣維新",
+          "partyCode": 356,
+          "partyColor": "#877DBA",
+          "votes": 1851,
+          "votePercent": 0.14,
+          "isElected": false,
+          "birthYear": "1956",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 120934,
+          "name": "王文娟",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 451,
+          "votePercent": 0.03,
+          "isElected": false,
+          "birthYear": "1963",
+          "education": "大學"
+        },
+        {
+          "candNo": 3,
+          "candId": 120935,
+          "name": "鄭匡宇",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 386,
+          "votePercent": 0.03,
+          "isElected": false,
+          "birthYear": "1976",
+          "education": "博士"
+        },
+        {
+          "candNo": 9,
+          "candId": 120941,
+          "name": "施奉先",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 383,
+          "votePercent": 0.03,
+          "isElected": false,
+          "birthYear": "1958",
+          "education": "大學"
+        },
+        {
+          "candNo": 10,
+          "candId": 120942,
+          "name": "唐新民",
+          "partyName": "共和黨",
+          "partyCode": 203,
+          "partyColor": "#6B7280",
+          "votes": 316,
+          "votePercent": 0.02,
+          "isElected": false,
+          "birthYear": "1950",
+          "education": "博士"
+        },
+        {
+          "candNo": 4,
+          "candId": 120936,
+          "name": "黃聖峰",
+          "partyName": "台澎黨",
+          "partyCode": 355,
+          "partyColor": "#E3AD77",
+          "votes": 256,
+          "votePercent": 0.02,
+          "isElected": false,
+          "birthYear": "1979",
+          "education": "碩士"
+        },
+        {
+          "candNo": 11,
+          "candId": 120943,
+          "name": "謝立康",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 227,
+          "votePercent": 0.02,
+          "isElected": false,
+          "birthYear": "1970",
+          "education": "高中(職)"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/taipei-2022-platform.jpg",
+      "bulletinLabel": "中選會 111 年臺北市市長選舉公報",
+      "policies": [
+        {
+          "id": "taipei-2022-pol-1",
+          "title": "交通不塞車",
+          "content": "加強北北基桃交通合作平台的策略深度，以科技創新管理解決交通壅塞與行動不便族群出行需求，打造以公共運輸為核心的智慧交通城市。",
+          "category": "交通",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "156673",
+              "title": "臺北市交通事件裁決所駕牌照吊扣銷件數統計表",
+              "publisher": "臺北市交通事件裁決所",
+              "publishedDate": "2022-07-26",
+              "updatedDate": "2026-11-09",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/156673",
+              "downloadUrl": "https://data.taipei/api/dataset/ee582f24-d3c1-422e-badd-d948cf6bf9a1/resource/5e209562-544d-4b66-8bc2-c8b99be5a1e2/download",
+              "description": "駕牌照吊扣銷件數統計表（依駕牌照吊扣銷分列）",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通）",
+              "matchedKeywords": [
+                "交通"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "155949",
+              "title": "臺北市交通事件裁決所本年度交通違規入案件數統計表",
+              "publisher": "臺北市交通事件裁決所",
+              "publishedDate": "2022-06-27",
+              "updatedDate": "2026-11-03",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/155949",
+              "downloadUrl": "https://data.taipei/api/dataset/600001c4-f4f8-49e7-85a3-d3a73a3ba9ef/resource/71d63d39-50e2-4ee9-a52a-74edb2dcfe84/download",
+              "description": "入案件數統計表(依月份分列)",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通）",
+              "matchedKeywords": [
+                "交通"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "135546",
+              "title": "臺北市交通事故統計",
+              "publisher": "臺北市政府交通局",
+              "publishedDate": "2020-12-28",
+              "updatedDate": "2026-10-05",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/135546",
+              "downloadUrl": "https://data.taipei/api/dataset/446eca64-c4f9-4a31-bf0b-db2765c7bb01/resource/44bcdf5d-ffcf-466b-b65d-7e7bdfe1bf1c/download",
+              "description": "臺北市交通事故統計資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通）",
+              "matchedKeywords": [
+                "交通"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taipei-2022-pol-2",
+          "title": "城市新創力",
+          "content": "從資金、市場、人才三大面向出發，讓台北保持充沛新創動能：成立城市級投資公司、讓市民一起當新創公司股東，盤點市府資源擘劃沙盒專區，快速驗證新創商業模式。提供見習津貼讓北市青年到合格新創企業實習，推動「2025世界人才首都計畫」吸引海外創業家無痛移居台北。",
+          "category": "經濟與產業",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "130552",
+              "title": "臺北市批發市場質譜化學快檢不合格統計資料",
+              "publisher": "臺北市市場處",
+              "publishedDate": "2020-10-05",
+              "updatedDate": "2026-10-27",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/130552",
+              "downloadUrl": "https://data.taipei/api/dataset/ad63197e-217c-472b-a63f-94b0d29d0e7a/resource/617777b1-5082-4efb-b372-1a57951bd6aa/download",
+              "description": "臺北市批發市場質譜化學快檢不合格資料統計",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：市場）",
+              "matchedKeywords": [
+                "市場"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "121596",
+              "title": "臺北市超級市場",
+              "publisher": "臺北市市場處",
+              "publishedDate": "2020-05-04",
+              "updatedDate": "2026-11-26",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/121596",
+              "downloadUrl": "https://data.taipei/api/dataset/3186cd22-9783-4ddc-bf79-66e3c65e5324/resource/732295f8-1bf9-4d2b-8514-de19b1bb8d99/download",
+              "description": "市集販賣內容簡介、座標(84)",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：市場）",
+              "matchedKeywords": [
+                "市場"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "121537",
+              "title": "臺北市青年創業融資貸款",
+              "publisher": "臺北市政府青年局",
+              "publishedDate": "2015-08-20",
+              "updatedDate": "2026-11-20",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/121537",
+              "downloadUrl": "https://data.taipei/api/dataset/8d7527ee-1998-4101-9f96-6fe60137c266/resource/6e66d5ea-250e-4078-ac99-6247973a0ddd/download",
+              "description": "臺北市青年創業融資貸款。",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：創業）",
+              "matchedKeywords": [
+                "創業"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taipei-2022-pol-3",
+          "title": "女性大舞台",
+          "content": "女性閣員比例提高至三分之一，推動具實質功能的友善家庭企業認證，打造更友善家庭的就業環境，擴大親子館功能，加強弱勢婦女支持系統。",
+          "category": "社會福利",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "134702",
+              "title": "臺北市經濟弱勢原住民家庭建購或修繕住宅補助統計",
+              "publisher": "臺北市政府原住民族事務委員會",
+              "publishedDate": "2020-12-11",
+              "updatedDate": "2026-11-06",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/134702",
+              "downloadUrl": "https://data.taipei/api/dataset/46f7b6fc-c4f7-431d-afb4-be9b58af2d1c/resource/749850e4-8983-4620-a173-193f0d7dd475/download",
+              "description": "針對臺北市經濟弱勢原住民家庭建購或修繕住宅補助統計",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：弱勢）",
+              "matchedKeywords": [
+                "弱勢"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "121368",
+              "title": "社會福利統計_臺北市弱勢兒童及少年醫療補助",
+              "publisher": "臺北市政府社會局",
+              "publishedDate": "2020-05-04",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/121368",
+              "downloadUrl": "https://data.taipei/api/dataset/3fd97cfd-7410-4d32-a870-38ec50e0a2f0/resource/85094d5b-2d37-4084-a73b-6766e7a3f8b0/download",
+              "description": "社會福利統計_臺北市弱勢兒童及少年醫療補助資料呈現於【社會局局網> 兒童與少年服務 > 統計資料】",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：弱勢）",
+              "matchedKeywords": [
+                "弱勢"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "121492",
+              "title": "臺北市弱勢家庭兒童托育補助",
+              "publisher": "臺北市政府社會局",
+              "publishedDate": "2020-05-04",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/121492",
+              "downloadUrl": "https://data.taipei/api/dataset/aa011cd4-17ff-42d4-a5f6-16230d7f6ade/resource/f5ef7dad-7195-4fc7-93a5-fcae5059a547/download",
+              "description": "弱勢家庭兒童托育補助統計資料呈現於【社會局局網 > 嬰幼兒照顧服務 > 育兒及托育相關補助】",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：弱勢）",
+              "matchedKeywords": [
+                "弱勢"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taipei-2022-pol-4",
+          "title": "商圈拼活化",
+          "content": "落實商圈定位與分級制度，結合資源推動改善計畫，透過「點、線、面」串連商圈資源帶動觀光消費，推動市府認證品牌守護台北觀光品質，季季有主題、月月有活動、週週都精彩，以特色主題活動再造台北商圈百年風華。",
+          "category": "經濟與產業",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "145813",
+              "title": "臺北市主要觀光景點遊客數統計",
+              "publisher": "臺北市政府觀光傳播局",
+              "publishedDate": "2021-01-20",
+              "updatedDate": "2026-11-04",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/145813",
+              "downloadUrl": "https://data.taipei/api/dataset/dab1287c-c3af-4a92-9477-7745bf24af5d/resource/0002fd67-35ac-43c2-8917-97e91951fbb9/download",
+              "description": "2015年迄今每年主要觀光景點總遊客人次統計",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：觀光）",
+              "matchedKeywords": [
+                "觀光"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "134496",
+              "title": "臺北市觀光活動補助情形一覽表",
+              "publisher": "臺北市政府觀光傳播局",
+              "publishedDate": "2020-10-13",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/134496",
+              "downloadUrl": "https://data.taipei/api/dataset/933873af-9273-451d-84cc-8659eaa3b693/resource/91d31b66-d424-4c9c-8f79-feb9b7e71c62/download",
+              "description": "臺北市政府觀光傳播局為扶植民間辦理觀光活動，並推廣極具地方特色或民俗節慶活動，爰編列觀光活動補助經費，並於每季公告補助及核銷情形。",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：觀光）",
+              "matchedKeywords": [
+                "觀光"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "145783",
+              "title": "臺北市觀光遊憩按月別",
+              "publisher": "臺北市政府主計處",
+              "publishedDate": "2021-09-17",
+              "updatedDate": "2026-10-30",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/145783",
+              "downloadUrl": "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=8701&kind=21&type=0&funid=a04001201&cycle=1&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1",
+              "description": "臺北市觀光遊憩按月別時間數列統計資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：觀光）",
+              "matchedKeywords": [
+                "觀光"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taipei-2022-pol-5",
+          "title": "青年舞空間",
+          "content": "打造適合青少年練舞的據點，鼓勵民間進駐以課程擴展使用年齡層。市府也將帶頭加速釋出閒置公有空間、提供青少年課餘活動進修，並祭出補助鼓勵民間共同投入；以台北通app打造預約平台，便利查詢、即時預約、輕鬆使用。",
+          "category": "文化",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "121586",
+              "title": "臺北市政府文化局藝文補助案",
+              "publisher": "臺北市政府文化局",
+              "publishedDate": "2020-05-04",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/121586",
+              "downloadUrl": "https://data.taipei/api/dataset/3734ac48-c652-4ef8-b630-fb12ef63e56a/resource/5c9badd1-33f0-408d-a5c7-d317ccd8ed97/download",
+              "description": "收錄臺北市政府文化局藝文補助案相關資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化、藝文）",
+              "matchedKeywords": [
+                "文化",
+                "藝文"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "130824",
+              "title": "臺北市文化局文化藝術財團法人一覽表",
+              "publisher": "臺北市政府文化局",
+              "publishedDate": "2020-10-06",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/130824",
+              "downloadUrl": "https://data.taipei/api/dataset/067fec43-cbc6-4fe4-b0b1-699596ef3d48/resource/406c1528-19b4-43c3-a2a9-38f7397c939c/download",
+              "description": "臺北市文化局文化藝術財團法人之名稱、地址等資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化、藝術）",
+              "matchedKeywords": [
+                "文化",
+                "藝術"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "134700",
+              "title": "臺北市補助原住民民俗文化及社會教育活動",
+              "publisher": "臺北市政府原住民族事務委員會",
+              "publishedDate": "2020-12-11",
+              "updatedDate": "2026-11-06",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/134700",
+              "downloadUrl": "https://data.taipei/api/dataset/88e93699-7e06-4b10-a2c4-6746eb6d951e/resource/2bf1e03a-f41c-4591-a510-f6b336668323/download",
+              "description": "臺北市各年度補助原住民民俗文化及社會教育活動件數及核准金額",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化）",
+              "matchedKeywords": [
+                "文化"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taipei-2022-pol-6",
+          "title": "毛孩最友善",
+          "content": "內湖流浪動物之家儘速動工，全面啟動校園生命教育課程、公私協力建立不當飼養案件調查、送醫救治機制。推廣動物保險、補助動物預防針，設置社區狗公園、增設捷運寵物車廂與寵物公車。",
+          "category": "環境",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "135259",
+              "title": "臺北市委託民間設置TAS浪愛滿屋推廣動物認養計畫",
+              "publisher": "臺北市動物保護處",
+              "publishedDate": "2018-09-19",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/135259",
+              "downloadUrl": "https://data.taipei/api/dataset/d47a2569-178a-4992-8d70-5feb0197797f/resource/9c1a7bc7-20f8-43ab-b547-106565854cfc/download",
+              "description": "臺北市動物保護處與商家團體合作送養動物之家犬貓",
+              "matchMethod": "領域與關鍵字自動比對（領域：環境；比對關鍵字：動物）",
+              "matchedKeywords": [
+                "動物"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "121717",
+              "title": "臺北市特定寵物業分區名冊",
+              "publisher": "臺北市動物保護處",
+              "publishedDate": "2020-05-04",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/121717",
+              "downloadUrl": "https://data.taipei/api/dataset/b9bc6499-e5de-4f10-a340-b7788c66bc1f/resource/609df33e-d8f1-4c8a-ac47-12cc5767ff03/download",
+              "description": "提供臺北市特定寵物業分區名冊",
+              "matchMethod": "領域與關鍵字自動比對（領域：環境；比對關鍵字：動物、寵物）",
+              "matchedKeywords": [
+                "動物",
+                "寵物"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "145731",
+              "title": "臺北市特定寵物業評鑑成果",
+              "publisher": "臺北市動物保護處",
+              "publishedDate": "2020-12-14",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/145731",
+              "downloadUrl": "https://data.taipei/api/dataset/c32bc515-c984-4929-881f-31528e24fb13/resource/ba160db9-1b96-4a77-91ac-badc2b4f49cd/download",
+              "description": "臺北市寵物業者評鑑結果及業者相關資訊",
+              "matchMethod": "領域與關鍵字自動比對（領域：環境；比對關鍵字：動物、寵物）",
+              "matchedKeywords": [
+                "動物",
+                "寵物"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taipei-2022-pol-7",
+          "title": "重振藝文風",
+          "content": "擴大舉辦藝文活動。透過社區大學與長照場域推動終身藝術教育，鬆綁藝文團體租借場地法規，參考韓國「劇場一條街」打造更多展演空間，積極推動台北文學館的設立。",
+          "category": "文化",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "121586",
+              "title": "臺北市政府文化局藝文補助案",
+              "publisher": "臺北市政府文化局",
+              "publishedDate": "2020-05-04",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/121586",
+              "downloadUrl": "https://data.taipei/api/dataset/3734ac48-c652-4ef8-b630-fb12ef63e56a/resource/5c9badd1-33f0-408d-a5c7-d317ccd8ed97/download",
+              "description": "收錄臺北市政府文化局藝文補助案相關資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：藝文）",
+              "matchedKeywords": [
+                "藝文"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "130824",
+              "title": "臺北市文化局文化藝術財團法人一覽表",
+              "publisher": "臺北市政府文化局",
+              "publishedDate": "2020-10-06",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/130824",
+              "downloadUrl": "https://data.taipei/api/dataset/067fec43-cbc6-4fe4-b0b1-699596ef3d48/resource/406c1528-19b4-43c3-a2a9-38f7397c939c/download",
+              "description": "臺北市文化局文化藝術財團法人之名稱、地址等資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：藝術）",
+              "matchedKeywords": [
+                "藝術"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "121272",
+              "title": "臺北市藝文館所",
+              "publisher": "臺北市政府文化局",
+              "publishedDate": "2012-01-04",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/121272",
+              "downloadUrl": "https://data.taipei/api/dataset/f058688f-1fd0-40d4-85e6-18267484cd18/resource/e290a9e2-1c97-4bfc-b720-b640153a3c1d/download",
+              "description": "文化局藝文館所基本資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：藝文）",
+              "matchedKeywords": [
+                "藝文"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taipei-2022-pol-8",
+          "title": "運動換好康",
+          "content": "透過公私協力將台北打造成市民運動場，市民享有三個月內免費12次的運動體驗；還可以透過APP累積健康紅利點數，一邊運動一邊集點，兌換交通票券、藝文展演門票等各項生活消費折扣。此外，也將建置體育運動資料中心，發展競技運動、爭取舉辦國際賽事。",
+          "category": "其他",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": []
+        },
+        {
+          "id": "taipei-2022-pol-9",
+          "title": "安心孕生養",
+          "content": "減低生養小孩經濟負擔，推出孕婦一年12次產檢愛心專車、新生兒生育獎勵加碼、提高補助托育、私幼學費費用，並提供兩成社會住宅給肯生第二胎的家庭優先入住，減輕年輕爸媽經濟負擔。",
+          "category": "社會福利",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "134657",
+              "title": "臺北市原住民學前教育及兒童托育補助情形",
+              "publisher": "臺北市政府原住民族事務委員會",
+              "publishedDate": "2020-12-11",
+              "updatedDate": "2026-11-06",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/134657",
+              "downloadUrl": "https://data.taipei/api/dataset/78304046-566e-41ad-baf1-0590d7412fbf/resource/71561c09-39af-4f94-8fab-e77d127e1e17/download",
+              "description": "依據每學期受理情形統計數據",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：托育、補助）",
+              "matchedKeywords": [
+                "托育",
+                "補助"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "130969",
+              "title": "臺北市生育健康篩檢補助及健康服務概況",
+              "publisher": "臺北市政府主計處",
+              "publishedDate": "2020-10-13",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/130969",
+              "downloadUrl": "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=10400&kind=21&type=0&funid=a05041801&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1",
+              "description": "臺北市生育健康篩檢補助及健康服務概況時間數列統計資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：生育、補助）",
+              "matchedKeywords": [
+                "生育",
+                "補助"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "132213",
+              "title": "臺北市孕婦乙型鏈球菌篩檢補助特約院所名單",
+              "publisher": "臺北市政府衛生局",
+              "publishedDate": "2020-11-02",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/132213",
+              "downloadUrl": "https://data.taipei/api/dataset/fc571e16-1109-41c8-a610-a95f8c658f03/resource/eecc3064-e59e-433f-b8a6-82f51bab730f/download",
+              "description": "臺北市孕婦乙型鏈球菌篩檢補助特約院所名單。",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：孕婦、補助）",
+              "matchedKeywords": [
+                "孕婦",
+                "補助"
+              ],
+              "tier": "official"
+            }
+          ]
+        },
+        {
+          "id": "taipei-2022-pol-10",
+          "title": "拼公辦都更",
+          "content": "下修參與公辦都更意願書門檻，讓政府提早介入來獲得民眾信任。針對有公安疑慮及特殊歷史的整宅，以專案方式檢討基準容積率，增加民眾參與誘因，增加預算與服務人力辦理擴大服務量能。",
+          "category": "都市發展",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": []
+        },
+        {
+          "id": "taipei-2022-pol-11",
+          "title": "青銀來換居",
+          "content": "主動出擊調查長輩居住狀況、盤點社會住宅與老舊房舍分布狀況，讓長者搬至社宅、原本住宅以包租代管租予年輕人，市府再提供修繕補助。長者獲得安居、空屋成為青年新選擇，打造全齡化的都市再生、推動危樓都更正循環。",
+          "category": "都市發展",
+          "proposedAt": "2022-11",
+          "sourceLabel": "中選會 111 年臺北市市長選舉公報",
+          "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "tier": "official_bulletin",
+          "governanceLinks": [
+            {
+              "datasetId": "155779",
+              "title": "臺北市政府社會住宅包租代管媒合統計資料",
+              "publisher": "臺北市政府都市發展局",
+              "publishedDate": "2022-06-17",
+              "updatedDate": "2026-10-13",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/155779",
+              "downloadUrl": "https://data.taipei/api/dataset/1a6432e4-4377-4033-ab00-96228c3d8b40/resource/3882a390-c748-4f16-b2da-b605aeeb24bb/download",
+              "description": "本府歷年社會住宅包租代管媒合統計資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：社會住宅、包租代管、住宅）",
+              "matchedKeywords": [
+                "社會住宅",
+                "包租代管",
+                "住宅"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "121521",
+              "title": "臺北市政府公教人員住宅貸款貸放戶歷年賸餘戶數統計表",
+              "publisher": "臺北市政府人事處",
+              "publishedDate": "2019-07-17",
+              "updatedDate": "2026-11-17",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/121521",
+              "downloadUrl": "https://data.taipei/api/dataset/5cadf79d-b762-4d71-9296-81a2b3027055/resource/86746efa-bcff-4a33-babe-8276ecaf0272/download",
+              "description": "自97年起歷年臺北市政府公教人員住宅貸款貸放戶賸餘戶數",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：住宅）",
+              "matchedKeywords": [
+                "住宅"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "134702",
+              "title": "臺北市經濟弱勢原住民家庭建購或修繕住宅補助統計",
+              "publisher": "臺北市政府原住民族事務委員會",
+              "publishedDate": "2020-12-11",
+              "updatedDate": "2026-11-06",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/134702",
+              "downloadUrl": "https://data.taipei/api/dataset/46f7b6fc-c4f7-431d-afb4-be9b58af2d1c/resource/749850e4-8983-4620-a173-193f0d7dd475/download",
+              "description": "針對臺北市經濟弱勢原住民家庭建購或修繕住宅補助統計",
+              "matchMethod": "領域與關鍵字自動比對（領域：都市發展；比對關鍵字：住宅）",
+              "matchedKeywords": [
+                "住宅"
+              ],
+              "tier": "official"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年直轄市長選舉（臺北市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/05cc7b904c7a30cc7c88d5b10898c98e/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "be404784efb488c1004009663c892e18",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第10屆立法委員選舉 - 區域",
+      "electionYear": 2020,
+      "voteDate": "2020-01-11",
+      "office": "區域立法委員",
+      "constituency": "臺北市第03選舉區",
+      "isElected": true,
+      "votes": 112784,
+      "votePercent": 51.44,
+      "turnoutPercent": 76.48,
+      "validVotes": 219262,
+      "invalidVotes": 1681,
+      "totalVotesCast": 220943,
+      "electorate": 288875,
+      "candidates": [
+        {
+          "candNo": 4,
+          "candId": 7304,
+          "name": "蔣萬安",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 112784,
+          "votePercent": 51.44,
+          "isElected": true,
+          "birthYear": "1978",
+          "education": "博士"
+        },
+        {
+          "candNo": 2,
+          "candId": 7288,
+          "name": "吳怡農",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 99539,
+          "votePercent": 45.4,
+          "isElected": false,
+          "birthYear": "1980",
+          "education": "大學"
+        },
+        {
+          "candNo": 1,
+          "candId": 7280,
+          "name": "何景榮",
+          "partyName": "台灣民眾黨",
+          "partyCode": 350,
+          "partyColor": "#80CED4",
+          "votes": 5730,
+          "votePercent": 2.61,
+          "isElected": false,
+          "birthYear": "1977",
+          "education": "博士"
+        },
+        {
+          "candNo": 3,
+          "candId": 7296,
+          "name": "田方宇",
+          "partyName": "安定力量",
+          "partyCode": 346,
+          "partyColor": "#AB87D3",
+          "votes": 1209,
+          "votePercent": 0.55,
+          "isElected": false,
+          "birthYear": "1964",
+          "education": "大學"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第10屆立法委員選舉 - 區域（臺北市第03選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/be404784efb488c1004009663c892e18/A/63_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "d6a7beec795ae3988e9f8d5d6615d931",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第09屆立法委員選舉 - 區域",
+      "electionYear": 2016,
+      "voteDate": "2016-01-16",
+      "office": "區域立法委員",
+      "constituency": "臺北市第03選舉區",
+      "isElected": true,
+      "votes": 89673,
+      "votePercent": 46.68,
+      "turnoutPercent": 67.56,
+      "validVotes": 192089,
+      "invalidVotes": 3788,
+      "totalVotesCast": 195877,
+      "electorate": 289911,
+      "candidates": [
+        {
+          "candNo": 10,
+          "candId": 6917,
+          "name": "蔣萬安",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 89673,
+          "votePercent": 46.68,
+          "isElected": true,
+          "birthYear": "1978",
+          "education": "博士"
+        },
+        {
+          "candNo": 2,
+          "candId": 6868,
+          "name": "潘建志",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 73797,
+          "votePercent": 38.41,
+          "isElected": false,
+          "birthYear": "1966",
+          "education": "大學"
+        },
+        {
+          "candNo": 7,
+          "candId": 6906,
+          "name": "李晏榕",
+          "partyName": "綠黨社會民主黨聯盟",
+          "partyCode": 281,
+          "partyColor": "#CDCDCD",
+          "votes": 23706,
+          "votePercent": 12.34,
+          "isElected": false,
+          "birthYear": "1980",
+          "education": "碩士"
+        },
+        {
+          "candNo": 6,
+          "candId": 6899,
+          "name": "陳科引",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 1448,
+          "votePercent": 0.75,
+          "isElected": false,
+          "birthYear": "1986",
+          "education": "其他"
+        },
+        {
+          "candNo": 3,
+          "candId": 6876,
+          "name": "林新凱",
+          "partyName": "台灣獨立黨",
+          "partyCode": 273,
+          "partyColor": "#00823A",
+          "votes": 794,
+          "votePercent": 0.41,
+          "isElected": false,
+          "birthYear": "1983",
+          "education": "大學"
+        },
+        {
+          "candNo": 8,
+          "candId": 6911,
+          "name": "李成嶽",
+          "partyName": "軍公教聯盟黨",
+          "partyCode": 258,
+          "partyColor": "#CDCDCD",
+          "votes": 721,
+          "votePercent": 0.37,
+          "isElected": false,
+          "birthYear": "1951",
+          "education": "大學"
+        },
+        {
+          "candNo": 9,
+          "candId": 6915,
+          "name": "黃麗香",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 607,
+          "votePercent": 0.31,
+          "isElected": false,
+          "birthYear": "1960",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 6860,
+          "name": "高士恩",
+          "partyName": "大愛憲改聯盟",
+          "partyCode": 134,
+          "partyColor": "#CDCDCD",
+          "votes": 541,
+          "votePercent": 0.28,
+          "isElected": false,
+          "birthYear": "1981",
+          "education": "大學"
+        },
+        {
+          "candNo": 5,
+          "candId": 6892,
+          "name": "邱正浩",
+          "partyName": "和平鴿聯盟黨",
+          "partyCode": 266,
+          "partyColor": "#CDCDCD",
+          "votes": 450,
+          "votePercent": 0.23,
+          "isElected": false,
+          "birthYear": "1989",
+          "education": "高中(職)"
+        },
+        {
+          "candNo": 4,
+          "candId": 6884,
+          "name": "趙燕傑",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 352,
+          "votePercent": 0.18,
+          "isElected": false,
+          "birthYear": "1960",
+          "education": "其他"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第09屆立法委員選舉 - 區域（臺北市第03選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d6a7beec795ae3988e9f8d5d6615d931/A/63_000_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "臺北市市長",
+      "organization": "臺北市政府",
+      "periodText": "2026-12-25 ～ 2030-12-25（法定任期）",
+      "startDate": "2026-12-25",
+      "endDate": "2030-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會 115 年選舉計票資訊（臺北市）",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/63000000000000000.html",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "臺北市市長",
+      "organization": "臺北市政府",
+      "periodText": "2022-12-25 ～ 2026-12-25（法定任期）",
+      "startDate": "2022-12-25",
+      "endDate": "2026-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 111年直轄市長選舉（臺北市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/05cc7b904c7a30cc7c88d5b10898c98e/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "2020-02-01 ～ 2022-11-10",
+      "startDate": "2020-02-01",
+      "endDate": "2022-11-10",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q15920021) 公職紀錄",
+        "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=39007",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "臺北市第03選舉區",
+      "periodText": "2020年當選（詳見選舉紀錄）",
+      "startDate": "2020-01-11",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第10屆立法委員選舉 - 區域（臺北市第03選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/be404784efb488c1004009663c892e18/A/63_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法委員",
+      "organization": "中華民國",
+      "periodText": "2016-02-01 ～ 2020-01-31",
+      "startDate": "2016-02-01",
+      "endDate": "2020-01-31",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q15920021) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q15920021",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "區域立法委員",
+      "organization": "臺北市第03選舉區",
+      "periodText": "2016年當選（詳見選舉紀錄）",
+      "startDate": "2016-01-16",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第09屆立法委員選舉 - 區域（臺北市第03選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d6a7beec795ae3988e9f8d5d6615d931/A/63_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "立法院厚生會會長",
+      "organization": "選舉公報刊載經歷",
+      "periodText": "任職期間：公報未載明",
+      "tier": "official_bulletin",
+      "source": {
+        "label": "中選會 111 年臺北市選舉公報",
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+        "tier": "official_bulletin"
+      }
+    },
+    {
+      "role": "國民黨立院黨團書記長",
+      "organization": "選舉公報刊載經歷",
+      "periodText": "任職期間：公報未載明",
+      "tier": "official_bulletin",
+      "source": {
+        "label": "中選會 111 年臺北市選舉公報",
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+        "tier": "official_bulletin"
+      }
+    },
+    {
+      "role": "萬澤外國法事務律師事務所主持律師",
+      "organization": "選舉公報刊載經歷",
+      "periodText": "任職期間：公報未載明",
+      "tier": "official_bulletin",
+      "source": {
+        "label": "中選會 111 年臺北市選舉公報",
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+        "tier": "official_bulletin"
+      }
+    },
+    {
+      "role": "美國 WSGR 律師事務所執業律師",
+      "organization": "選舉公報刊載經歷",
+      "periodText": "任職期間：公報未載明",
+      "tier": "official_bulletin",
+      "source": {
+        "label": "中選會 111 年臺北市選舉公報",
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+        "tier": "official_bulletin"
+      }
+    },
+    {
+      "role": "公督盟評鑑九次優秀立委",
+      "organization": "選舉公報刊載經歷",
+      "periodText": "任職期間：公報未載明",
+      "tier": "official_bulletin",
+      "source": {
+        "label": "中選會 111 年臺北市選舉公報",
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+        "tier": "official_bulletin"
+      }
+    }
+  ],
+  "officialDocuments": [
+    {
+      "datasetId": "134816",
+      "title": "臺北市政府年度施政計畫",
+      "publisher": "臺北市政府研究發展考核委員會",
+      "publishedDate": "2020-12-14",
+      "updatedDate": "2026-11-26",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/134816",
+      "downloadUrl": "https://data.taipei/api/dataset/da295d04-5b84-4f32-b793-6bb29178653b/resource/1d7fb8de-676f-49f0-acb2-3de8d204fb2b/download",
+      "description": "本府各機關就年度內應辦理之事項所編訂之施政計畫"
+    },
+    {
+      "datasetId": "146743",
+      "title": "臺北市政府警察局施政計畫",
+      "publisher": "臺北市政府警察局",
+      "publishedDate": "2021-01-05",
+      "updatedDate": "2026-11-04",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/146743",
+      "downloadUrl": "https://data.taipei/api/dataset/3b2a2bc4-b88e-4f83-b0aa-ff3a420c193f/resource/361e2fec-3280-4ece-9693-f03e1237b73c/download",
+      "description": "警察局施政計畫"
+    },
+    {
+      "datasetId": "132908",
+      "title": "臺北市總預算歲出政事別預算比較總表（資本門）",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-10-13",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132908",
+      "downloadUrl": "https://data.taipei/api/dataset/2d93e360-ebd8-4974-97ae-d5c277276734/resource/e85ae726-3d8e-41d2-b116-6a8728ec134d/download",
+      "description": "總預算歲出政事別預算比較總表（資本門）"
+    },
+    {
+      "datasetId": "132909",
+      "title": "臺北市總預算歲出政事別預算比較總表（經常門）",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-10-13",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132909",
+      "downloadUrl": "https://data.taipei/api/dataset/c9ab1063-20d7-418b-9b4b-3aa5a60e0395/resource/b2e5fc4c-f8bd-4ef0-9e82-c94b3ad06ce0/download",
+      "description": "總預算歲出政事別預算比較總表（經常門）"
+    },
+    {
+      "datasetId": "121470",
+      "title": "社會福利統計_臺北市政府社會局施政計畫",
+      "publisher": "臺北市政府社會局",
+      "publishedDate": "2020-05-04",
+      "updatedDate": "2026-10-13",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/121470",
+      "downloadUrl": "https://data.taipei/api/dataset/19adc309-3655-4d87-af96-b18093a27891/resource/7b3459e8-41ef-4e16-95fa-75349b19ae9d/download",
+      "description": "社會福利統計_施政計畫資料呈現於【社會局局網> 定期報告 > 施政計畫】"
+    },
+    {
+      "datasetId": "132906",
+      "title": "臺北市總預算歲出機關別預算比較總表（經常門）",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-10-13",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132906",
+      "downloadUrl": "https://data.taipei/api/dataset/4f7c9a76-ce18-4e44-a797-99cbcd408c12/resource/abc22f05-4eeb-4f4f-959b-9d40e7d02b4d/download",
+      "description": "總預算歲出機關別預算比較總表（經常門）"
+    },
+    {
+      "datasetId": "132913",
+      "title": "臺北市總預算歲出政事別預算總表",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-10-13",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132913",
+      "downloadUrl": "https://data.taipei/api/dataset/43560c2f-c9d9-4c41-8489-aa31d236ce8a/resource/905845c5-6ca2-40d4-9299-52fa61d0f0c7/download",
+      "description": "總預算歲出政事別預算總表"
+    },
+    {
+      "datasetId": "132920",
+      "title": "臺北市總預算歲入歲出簡明比較分析表",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-10-13",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132920",
+      "downloadUrl": "https://data.taipei/api/dataset/69d3f67e-9628-4090-a723-3fadcdf40c32/resource/e9bf7595-46b9-4395-97ec-14b57965a538/download",
+      "description": "總預算歲入歲出簡明比較分析表（單位：新臺幣千元）"
+    },
+    {
+      "datasetId": "132905",
+      "title": "臺北市總預算歲出機關別預算比較總表（資本門）",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-10-13",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132905",
+      "downloadUrl": "https://data.taipei/api/dataset/220ff3ca-b4ad-49a9-b065-c7db91eee990/resource/2fc3c5a6-ab34-4cbc-b813-ec1eac68a3a7/download",
+      "description": "總預算歲出機關別預算比較總表（資本門）"
+    },
+    {
+      "datasetId": "132919",
+      "title": "臺北市總預算歲入歲出性質及餘絀簡明比較分析表",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-10-13",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132919",
+      "downloadUrl": "https://data.taipei/api/dataset/adf85bb3-3a20-4a13-afaa-5b37f3b2a5bc/resource/c7fde04e-7a8c-4e52-a22b-dd314abbeba3/download",
+      "description": "總預算歲入歲出性質及餘絀簡明比較分析表（單位：新臺幣千元）"
+    }
+  ],
+  "sources": [
+    {
+      "label": "中央選舉委員會 115 年選舉計票資訊（臺北市）",
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/63000000000000000.html",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 115 年臺北市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "政府資料開放平台 — 臺北市政府開放資料集",
+      "url": "https://data.gov.tw/datasets/search?p=1&size=10&s=_score_desc&rft=%E8%87%BA%E5%8C%97%E5%B8%82",
+      "tier": "official"
+    },
+    {
+      "label": "Wikidata (Q15920021) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q15920021",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

@@ -1,0 +1,147 @@
+{
+  "slug": "yilan",
+  "citySlug": "yilan",
+  "cityName": "宜蘭縣",
+  "cityType": "縣市",
+  "prvCode": "10",
+  "cityCode": "002",
+  "name": "林國漳",
+  "title": "宜蘭縣縣長",
+  "partyName": "民主進步黨",
+  "partyColor": "#53A66F",
+  "termStart": "2026-12-25",
+  "termEnd": "2030-12-25",
+  "termNote": null,
+  "latestElectionYear": 2026,
+  "latestVotes": 131828,
+  "latestVotePercent": 53.74,
+  "latestTurnoutPercent": 65.67,
+  "electionYears": [
+    2026
+  ],
+  "photoUrl": null,
+  "photoAttributionUrl": null,
+  "birthYear": null,
+  "education": null,
+  "policyCount": 0,
+  "careerCount": 1,
+  "governanceLinkCount": 0,
+  "officialDocCount": 0,
+  "wikidataId": null,
+  "socialLinks": [
+    {
+      "platform": "official_site",
+      "label": "宜蘭縣政府官網",
+      "url": "https://www.e-land.gov.tw/",
+      "tier": "official",
+      "sourceUrl": "https://www.e-land.gov.tw/"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "2026-10002",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "115年縣市長選舉",
+      "electionYear": 2026,
+      "voteDate": "2026-11-28",
+      "office": "宜蘭縣縣長",
+      "constituency": "宜蘭縣",
+      "isElected": true,
+      "votes": 131828,
+      "votePercent": 53.74,
+      "turnoutPercent": 65.67,
+      "validVotes": 245288,
+      "invalidVotes": 4474,
+      "totalVotesCast": 249762,
+      "electorate": 380310,
+      "candidates": [
+        {
+          "candNo": 1,
+          "name": "林國漳",
+          "partyName": "民主進步黨",
+          "partyColor": "#53A66F",
+          "votes": 131828,
+          "votePercent": 53.74,
+          "isElected": true
+        },
+        {
+          "candNo": 3,
+          "name": "吳宗憲",
+          "partyName": "中國國民黨",
+          "partyColor": "#6B6BE4",
+          "votes": 108735,
+          "votePercent": 44.33,
+          "isElected": false
+        },
+        {
+          "candNo": 5,
+          "name": "楊鉯婷",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyColor": "#9D9D9D",
+          "votes": 2278,
+          "votePercent": 0.93,
+          "isElected": false
+        },
+        {
+          "candNo": 2,
+          "name": "陳宏毅",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyColor": "#9D9D9D",
+          "votes": 1570,
+          "votePercent": 0.64,
+          "isElected": false
+        },
+        {
+          "candNo": 4,
+          "name": "劉燦輝",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyColor": "#9D9D9D",
+          "votes": 877,
+          "votePercent": 0.36,
+          "isElected": false
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "bulletinCropImage": "bulletins/2026-yilan-platform.jpg",
+      "bulletinLabel": "中選會 115 年宜蘭縣縣長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會 115 年選舉計票資訊（宜蘭縣）",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10002000000000000.html",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "宜蘭縣縣長",
+      "organization": "宜蘭縣政府",
+      "periodText": "2026-12-25 ～ 2030-12-25（法定任期）",
+      "startDate": "2026-12-25",
+      "endDate": "2030-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會 115 年選舉計票資訊（宜蘭縣）",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10002000000000000.html",
+        "tier": "official"
+      }
+    }
+  ],
+  "officialDocuments": [],
+  "sources": [
+    {
+      "label": "中央選舉委員會 115 年選舉計票資訊（宜蘭縣）",
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10002000000000000.html",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 115 年宜蘭縣縣長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}

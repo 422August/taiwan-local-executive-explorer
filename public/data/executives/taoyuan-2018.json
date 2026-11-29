@@ -1,0 +1,719 @@
+{
+  "slug": "taoyuan-2018",
+  "citySlug": "taoyuan",
+  "cityName": "桃園市",
+  "cityType": "直轄市",
+  "prvCode": "68",
+  "cityCode": "000",
+  "name": "鄭文燦",
+  "title": "桃園市市長",
+  "partyName": "民主進步黨",
+  "partyColor": "#76BC89",
+  "termStart": "2018-12-25",
+  "termEnd": "2022-12-25",
+  "termNote": null,
+  "latestElectionYear": 2018,
+  "latestVotes": 552330,
+  "latestVotePercent": 53.46,
+  "latestTurnoutPercent": 60.63,
+  "electionYears": [
+    2018,
+    2014,
+    2012,
+    2009,
+    1998
+  ],
+  "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cheng%20Wen-tsan%20at%20DPP%20press%20conference%202009-07.jpg?width=480",
+  "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:Cheng%20Wen-tsan%20at%20DPP%20press%20conference%202009-07.jpg",
+  "birthYear": "1967",
+  "education": "碩士",
+  "policyCount": 0,
+  "careerCount": 5,
+  "governanceLinkCount": 0,
+  "officialDocCount": 10,
+  "wikidataId": "Q8349465",
+  "socialLinks": [
+    {
+      "platform": "official_site",
+      "label": "官方網站",
+      "url": "https://portaly.cc/wentsancheng",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q8349465"
+    },
+    {
+      "platform": "facebook",
+      "label": "Facebook 粉絲專頁",
+      "url": "https://www.facebook.com/chengwentsan",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q8349465"
+    },
+    {
+      "platform": "instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/wentsancheng/",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q8349465"
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/channel/UCfC5QmaT8lu0smghr4wzX4g",
+      "tier": "third_party",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q8349465"
+    }
+  ],
+  "elections": [
+    {
+      "themeId": "a0222f6529a3ff2192a1a04f209eaac3",
+      "typeId": "ELC",
+      "subjectId": "C1",
+      "legislatorTypeId": "00",
+      "electionName": "107年直轄市長選舉",
+      "electionYear": 2018,
+      "voteDate": "2018-11-24",
+      "office": "桃園市市長",
+      "constituency": "桃園市",
+      "isElected": true,
+      "votes": 552330,
+      "votePercent": 53.46,
+      "turnoutPercent": 60.63,
+      "validVotes": 1033149,
+      "invalidVotes": 17378,
+      "totalVotesCast": 1050527,
+      "electorate": 1732591,
+      "candidates": [
+        {
+          "candNo": 5,
+          "candId": 102,
+          "name": "鄭文燦",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 552330,
+          "votePercent": 53.46,
+          "isElected": true,
+          "birthYear": "1967",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 99,
+          "name": "陳學聖",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 407234,
+          "votePercent": 39.41,
+          "isElected": false,
+          "birthYear": "1957",
+          "education": "碩士"
+        },
+        {
+          "candNo": 3,
+          "candId": 100,
+          "name": "楊麗環",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 51518,
+          "votePercent": 4.98,
+          "isElected": false,
+          "birthYear": "1957",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 98,
+          "name": "朱梅雪",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 18200,
+          "votePercent": 1.76,
+          "isElected": false,
+          "birthYear": "1964",
+          "education": "碩士"
+        },
+        {
+          "candNo": 4,
+          "candId": 101,
+          "name": "吳富彤",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 3867,
+          "votePercent": 0.37,
+          "isElected": false,
+          "birthYear": "1959",
+          "education": "高中(職)"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 107 年桃園市市長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年直轄市長選舉（桃園市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/a0222f6529a3ff2192a1a04f209eaac3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "45ca615ee3ff7b12238c79783524bd8f",
+      "typeId": "ELC",
+      "subjectId": "C1",
+      "legislatorTypeId": "00",
+      "electionName": "103年直轄市長選舉",
+      "electionYear": 2014,
+      "voteDate": "2014-11-29",
+      "office": "桃園市市長",
+      "constituency": "桃園市",
+      "isElected": true,
+      "votes": 492414,
+      "votePercent": 51.0,
+      "turnoutPercent": 62.73,
+      "validVotes": 965490,
+      "invalidVotes": 18609,
+      "totalVotesCast": 984099,
+      "electorate": 1568713,
+      "candidates": [
+        {
+          "candNo": 1,
+          "candId": 68,
+          "name": "鄭文燦",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 492414,
+          "votePercent": 51.0,
+          "isElected": true,
+          "birthYear": "1967",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 69,
+          "name": "吳志揚",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 463133,
+          "votePercent": 47.96,
+          "isElected": false,
+          "birthYear": "1969",
+          "education": "碩士"
+        },
+        {
+          "candNo": 3,
+          "candId": 70,
+          "name": "許睿智",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
+          "partyColor": "#9D9D9D",
+          "votes": 9943,
+          "votePercent": 1.02,
+          "isElected": false,
+          "birthYear": "1938",
+          "education": "高中(職)"
+        }
+      ],
+      "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/03%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bulletinCropImage": null,
+      "bulletinLabel": "中選會 103 年桃園市市長選舉公報",
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年直轄市長選舉（桃園市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/45ca615ee3ff7b12238c79783524bd8f/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "081e3c257ceca0979fd3f92797ce4b8a",
+      "typeId": "ELC",
+      "subjectId": "L0",
+      "legislatorTypeId": "L1",
+      "electionName": "第08屆立法委員選舉 - 區域",
+      "electionYear": 2012,
+      "voteDate": "2012-01-14",
+      "office": "區域立法委員",
+      "constituency": "桃園縣第01選舉區",
+      "isElected": false,
+      "votes": 82820,
+      "votePercent": 44.65,
+      "turnoutPercent": 74.58,
+      "validVotes": 185468,
+      "invalidVotes": 2999,
+      "totalVotesCast": 188467,
+      "electorate": 252699,
+      "candidates": [
+        {
+          "candNo": 2,
+          "candId": 6631,
+          "name": "陳根德",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 102648,
+          "votePercent": 55.34,
+          "isElected": true,
+          "birthYear": "1956",
+          "education": "碩士"
+        },
+        {
+          "candNo": 1,
+          "candId": 6625,
+          "name": "鄭文燦",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 82820,
+          "votePercent": 44.65,
+          "isElected": false,
+          "birthYear": "1967",
+          "education": "碩士"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 第08屆立法委員選舉 - 區域（桃園縣第01選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/A/06_002_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "ca9356e2d1cdde43ef4f7115f4898bf5",
+      "typeId": "ELC",
+      "subjectId": "C2",
+      "legislatorTypeId": "00",
+      "electionName": "98年縣市長選舉",
+      "electionYear": 2009,
+      "voteDate": "2009-12-05",
+      "office": "桃園縣縣長",
+      "constituency": "桃園縣",
+      "isElected": false,
+      "votes": 346678,
+      "votePercent": 45.69,
+      "turnoutPercent": 53.73,
+      "validVotes": 758722,
+      "invalidVotes": 13458,
+      "totalVotesCast": 772180,
+      "electorate": 1437190,
+      "candidates": [
+        {
+          "candNo": 3,
+          "candId": 193331,
+          "name": "吳志揚",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 396237,
+          "votePercent": 52.22,
+          "isElected": true,
+          "birthYear": "1969",
+          "education": "碩士"
+        },
+        {
+          "candNo": 2,
+          "candId": 193330,
+          "name": "鄭文燦",
+          "partyName": "民主進步黨",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
+          "votes": 346678,
+          "votePercent": 45.69,
+          "isElected": false,
+          "birthYear": "1967",
+          "education": "大學"
+        },
+        {
+          "candNo": 1,
+          "candId": 193329,
+          "name": "吳富彤",
+          "partyName": "客家黨",
+          "partyCode": 121,
+          "partyColor": "#CDCDCD",
+          "votes": 15807,
+          "votePercent": 2.08,
+          "isElected": false,
+          "birthYear": "1959",
+          "education": "高中(職)"
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 98年縣市長選舉（桃園縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/ca9356e2d1cdde43ef4f7115f4898bf5/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "themeId": "3912e98c630d7b5d4fcaec36aac02178",
+      "typeId": "ELC",
+      "subjectId": "T2",
+      "legislatorTypeId": "T1",
+      "electionName": "87年縣市議員選舉 - 區域",
+      "electionYear": 1998,
+      "voteDate": "1998-01-24",
+      "office": "縣市議員",
+      "constituency": "桃園縣第03選舉區",
+      "isElected": true,
+      "votes": 9163,
+      "votePercent": 17.37,
+      "turnoutPercent": 55.5,
+      "validVotes": 52761,
+      "invalidVotes": 1466,
+      "totalVotesCast": 54227,
+      "electorate": 97703,
+      "candidates": [
+        {
+          "candNo": 6,
+          "candId": 207608,
+          "name": "鄭文燦",
+          "partyName": "民主進步黨",
+          "partyCode": 2,
+          "partyColor": "#CDCDCD",
+          "votes": 9163,
+          "votePercent": 17.37,
+          "isElected": true,
+          "birthYear": "1967",
+          "education": null
+        },
+        {
+          "candNo": 9,
+          "candId": 207611,
+          "name": "劉茂群",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 9082,
+          "votePercent": 17.21,
+          "isElected": true,
+          "birthYear": "1956",
+          "education": null
+        },
+        {
+          "candNo": 4,
+          "candId": 207606,
+          "name": "呂邱葉",
+          "partyName": "民主進步黨",
+          "partyCode": 2,
+          "partyColor": "#CDCDCD",
+          "votes": 7033,
+          "votePercent": 13.33,
+          "isElected": true,
+          "birthYear": "1938",
+          "education": null
+        },
+        {
+          "candNo": 7,
+          "candId": 207609,
+          "name": "黃光月",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 5528,
+          "votePercent": 10.48,
+          "isElected": true,
+          "birthYear": "1956",
+          "education": null
+        },
+        {
+          "candNo": 2,
+          "candId": 207604,
+          "name": "鄭銀福",
+          "partyName": "新黨",
+          "partyCode": 5,
+          "partyColor": "#6B7280",
+          "votes": 4826,
+          "votePercent": 9.15,
+          "isElected": true,
+          "birthYear": "1957",
+          "education": null
+        },
+        {
+          "candNo": 10,
+          "candId": 207612,
+          "name": "陳文慧",
+          "partyName": "新黨",
+          "partyCode": 5,
+          "partyColor": "#6B7280",
+          "votes": 4781,
+          "votePercent": 9.06,
+          "isElected": false,
+          "birthYear": "1954",
+          "education": null
+        },
+        {
+          "candNo": 3,
+          "candId": 207605,
+          "name": "何政雄",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 4615,
+          "votePercent": 8.75,
+          "isElected": false,
+          "birthYear": "1942",
+          "education": null
+        },
+        {
+          "candNo": 8,
+          "candId": 207610,
+          "name": "邱顯寶",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 99,
+          "partyColor": "#9D9D9D",
+          "votes": 3159,
+          "votePercent": 5.99,
+          "isElected": false,
+          "birthYear": "1960",
+          "education": null
+        },
+        {
+          "candNo": 5,
+          "candId": 207607,
+          "name": "吳盛助",
+          "partyName": "中國國民黨",
+          "partyCode": 1,
+          "partyColor": "#6B6BE4",
+          "votes": 2973,
+          "votePercent": 5.63,
+          "isElected": false,
+          "birthYear": "1939",
+          "education": null
+        },
+        {
+          "candNo": 1,
+          "candId": 207603,
+          "name": "劉彥宏",
+          "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 99,
+          "partyColor": "#9D9D9D",
+          "votes": 1601,
+          "votePercent": 3.03,
+          "isElected": false,
+          "birthYear": "1964",
+          "education": null
+        }
+      ],
+      "bulletinUrl": null,
+      "bulletinCropImage": null,
+      "bulletinLabel": null,
+      "policies": [],
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 87年縣市議員選舉 - 區域（桃園縣第03選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/3912e98c630d7b5d4fcaec36aac02178/A/10_003_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "recalls": [],
+  "career": [
+    {
+      "role": "行政院副院長",
+      "organization": "中華民國",
+      "periodText": "2023-01-31 ～ 至今／未載明",
+      "startDate": "2023-01-31",
+      "endDate": null,
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8349465) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8349465",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "桃園市市長",
+      "organization": "桃園市政府",
+      "periodText": "2018-12-25 ～ 2022-12-25（法定任期）",
+      "startDate": "2018-12-25",
+      "endDate": "2022-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 107年直轄市長選舉（桃園市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/a0222f6529a3ff2192a1a04f209eaac3/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "桃園市市長",
+      "organization": "桃園市政府",
+      "periodText": "2014-12-25 ～ 2018-12-25（法定任期）",
+      "startDate": "2014-12-25",
+      "endDate": "2018-12-25",
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 103年直轄市長選舉（桃園市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/45ca615ee3ff7b12238c79783524bd8f/C/00_000_00_000_0000.json",
+        "tier": "official"
+      }
+    },
+    {
+      "role": "桃園縣議員",
+      "organization": "桃園市",
+      "periodText": "1998-03-01 ～ 2002-02-28",
+      "startDate": "1998-03-01",
+      "endDate": "2002-02-28",
+      "tier": "third_party",
+      "source": {
+        "label": "Wikidata (Q8349465) 公職紀錄",
+        "url": "https://www.wikidata.org/wiki/Q8349465",
+        "tier": "third_party"
+      }
+    },
+    {
+      "role": "縣市議員",
+      "organization": "桃園縣第03選舉區",
+      "periodText": "1998年當選（詳見選舉紀錄）",
+      "startDate": "1998-01-24",
+      "endDate": null,
+      "tier": "official",
+      "source": {
+        "label": "中央選舉委員會選舉資料庫 — 87年縣市議員選舉 - 區域（桃園縣第03選舉區）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/3912e98c630d7b5d4fcaec36aac02178/A/10_003_00_000_0000.json",
+        "tier": "official"
+      }
+    }
+  ],
+  "officialDocuments": [
+    {
+      "datasetId": "46434",
+      "title": "桃園市總預算歲出機關別預算總表",
+      "publisher": "桃園市政府主計處",
+      "publishedDate": "2017-02-20",
+      "updatedDate": "2026-11-22",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/46434",
+      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/fd478059-c0e5-4122-90f5-59c3f2f9ac21/resource/da7538ad-6d98-488d-af53-7fbd9d57a90d/download",
+      "description": "提供桃園市總預算歲出機關別預算總表"
+    },
+    {
+      "datasetId": "46344",
+      "title": "桃園市總預算歲入歲出簡明比較分析表",
+      "publisher": "桃園市政府主計處",
+      "publishedDate": "2017-06-03",
+      "updatedDate": "2026-11-22",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/46344",
+      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/bbda1679-fc97-44bb-81f8-5528dd2244c1/resource/c9fcd487-91ec-4fab-9192-396ef627df33/download",
+      "description": "提供桃園市總預算歲入歲出簡明比較分析表"
+    },
+    {
+      "datasetId": "46224",
+      "title": "桃園市總預算歲出機關別預算比較總表",
+      "publisher": "桃園市政府主計處",
+      "publishedDate": "2017-02-20",
+      "updatedDate": "2026-11-21",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/46224",
+      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/0b00a7df-bdef-4fa3-97bc-db650901fcc5/resource/c591b2c2-c625-4775-bdb0-f332191bada8/download",
+      "description": "提供桃園市總預算歲出機關別預算比較總表"
+    },
+    {
+      "datasetId": "45959",
+      "title": "桃園市總預算歲入歲出性質及餘絀簡明比較分析表",
+      "publisher": "桃園市政府主計處",
+      "publishedDate": "2017-06-03",
+      "updatedDate": "2026-11-21",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/45959",
+      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/6669bdfc-f6e2-49bf-ac8a-66f651b80751/resource/78403f58-f0b6-44e3-9d91-a70ae6baaf8a/download",
+      "description": "提供桃園市總預算歲入歲出性質及餘絀簡明比較分析表"
+    },
+    {
+      "datasetId": "167730",
+      "title": "桃園市自願檢視報告施政計畫",
+      "publisher": "桃園市政府智慧城鄉發展委員會",
+      "publishedDate": "2024-02-16",
+      "updatedDate": "2026-11-21",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/167730",
+      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/2e85fa40-b157-4205-831f-e827b79c1e7e/resource/97958ea7-7637-44ad-a99d-e4d6f827210f/download",
+      "description": "桃園市自願檢視報告施政計畫列表，共337項"
+    },
+    {
+      "datasetId": "167731",
+      "title": "桃園市政府施政計畫",
+      "publisher": "桃園市政府智慧城鄉發展委員會",
+      "publishedDate": "2024-02-16",
+      "updatedDate": "2026-11-21",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/167731",
+      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/2f90004f-27f9-4596-a517-c9d4cef1183e/resource/d6a80ca2-ab43-45f9-83af-f0bbb13e238c/download",
+      "description": "提供桃園市政府施政計畫下載"
+    },
+    {
+      "datasetId": "43457",
+      "title": "桃園市總預算歲出政事別預算總表",
+      "publisher": "桃園市政府主計處",
+      "publishedDate": "2017-02-20",
+      "updatedDate": "2026-11-21",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/43457",
+      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/9450a871-05d5-48ad-b941-c722ca2521ff/resource/eb863d48-7f5d-4a22-a543-79e2040533c9/download",
+      "description": "提供桃園市總預算歲出政事別預算總表"
+    },
+    {
+      "datasetId": "43451",
+      "title": "桃園市總預算歲出政事別預算比較總表",
+      "publisher": "桃園市政府主計處",
+      "publishedDate": "2017-02-20",
+      "updatedDate": "2026-11-21",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/43451",
+      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/01065a15-38f3-47aa-91a9-f1971ce5d5fc/resource/00066909-1f6c-4696-a16d-7e7d693e4556/download",
+      "description": "提供桃園市總預算歲出政事別預算比較總表"
+    },
+    {
+      "datasetId": "43456",
+      "title": "桃園市總決算歲出機關別",
+      "publisher": "桃園市政府主計處",
+      "publishedDate": "2017-02-20",
+      "updatedDate": "2026-11-27",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/43456",
+      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/80220d81-086b-4a1b-b06b-074fd5665a00/resource/78cb6553-e65c-4fe7-9466-073152d40145/download",
+      "description": "提供桃園市總決算歲出機關別"
+    },
+    {
+      "datasetId": "46302",
+      "title": "桃園市總預算收支簡明比較分析表",
+      "publisher": "桃園市政府主計處",
+      "publishedDate": "2017-06-03",
+      "updatedDate": "2026-11-21",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/46302",
+      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/60750909-df80-454a-929d-8c11816792a0/resource/0555f50a-0e17-44b7-a0fe-a7774c73421d/download",
+      "description": "總預算收支簡明比較分析表-桃園市"
+    }
+  ],
+  "sources": [
+    {
+      "label": "中央選舉委員會選舉資料庫 — 107年直轄市長選舉（桃園市）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/a0222f6529a3ff2192a1a04f209eaac3/C/00_000_00_000_0000.json",
+      "tier": "official"
+    },
+    {
+      "label": "中選會 107 年桃園市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "tier": "official_bulletin"
+    },
+    {
+      "label": "政府資料開放平台 — 桃園市政府開放資料集",
+      "url": "https://data.gov.tw/datasets/search?p=1&size=10&s=_score_desc&rft=%E6%A1%83%E5%9C%92%E5%B8%82",
+      "tier": "official"
+    },
+    {
+      "label": "Wikidata (Q8349465) 與 Wikimedia Commons",
+      "url": "https://www.wikidata.org/wiki/Q8349465",
+      "tier": "third_party"
+    }
+  ],
+  "updatedAt": "2026-11-29T13:22:40Z"
+}
