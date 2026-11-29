@@ -9,8 +9,6 @@ import {
   type ExecutiveProfile,
 } from '../types/executive'
 
-const CYCLES = ['2026', '2022', '2018', '2014'] as const
-
 export function ComparePage() {
   const [byYear, setByYear] = useState<ElectionsByYear>({})
   const [year, setYear] = useState<string>('2026')
@@ -18,9 +16,13 @@ export function ComparePage() {
   const [profiles, setProfiles] = useState<ExecutiveProfile[]>([])
   const [loading, setLoading] = useState(true)
 
+  const availableYears = Object.keys(byYear).sort((a, b) => Number(b) - Number(a))
+
   useEffect(() => {
     getElectionsByYear().then((data) => {
       setByYear(data)
+      const yrs = Object.keys(data).sort((a, b) => Number(b) - Number(a))
+      if (yrs.length > 0) setYear(yrs[0])
       setLoading(false)
     })
   }, [])
@@ -96,7 +98,7 @@ export function ComparePage() {
           </div>
 
           <div className="inline-flex rounded-xl bg-[#F5F3EE] p-1 border border-[#E0DBD1] self-start">
-            {CYCLES.map((y) => (
+            {availableYears.map((y) => (
               <button
                 key={y}
                 type="button"

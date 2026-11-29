@@ -8,8 +8,6 @@ import { ExecutiveCard } from '../components/ExecutiveCard'
 type SortKey = 'default' | 'votes_desc' | 'percent_desc' | 'turnout_desc'
 type ViewMode = 'cards' | 'table'
 
-const FOUR_YEAR_CYCLES = ['2026', '2022', '2018', '2014'] as const
-
 export function HomePage() {
   const navigate = useNavigate()
   const [byYear, setByYear] = useState<ElectionsByYear>({})
@@ -23,12 +21,19 @@ export function HomePage() {
   const [sortBy, setSortBy] = useState<SortKey>('default')
   const [viewMode, setViewMode] = useState<ViewMode>('cards')
 
+  const availableYears = useMemo(
+    () => Object.keys(byYear).sort((a, b) => Number(b) - Number(a)),
+    [byYear],
+  )
+
   const loadData = async () => {
     setLoading(true)
     setError(null)
     try {
       const cycles = await getElectionsByYear()
       setByYear(cycles)
+      const yrs = Object.keys(cycles).sort((a, b) => Number(b) - Number(a))
+      if (yrs.length > 0) setYearFilter(yrs[0])
     } catch (e) {
       setError(e instanceof Error ? e.message : '資料載入失敗')
     } finally {
@@ -133,9 +138,9 @@ export function HomePage() {
             </h1>
           </div>
 
-          {/* 4-Year Cycle Segmented Pill Switcher */}
+          {/* Dynamic 4-Year Cycle Segmented Pill Switcher */}
           <div className="inline-flex rounded-xl bg-[#F5F3EE] p-1 border border-[#E0DBD1] self-start">
-            {FOUR_YEAR_CYCLES.map((yr) => {
+            {availableYears.map((yr) => {
               const active = yr === yearFilter
               return (
                 <button

@@ -61,34 +61,29 @@ CITY_CONFIG = [
 CITY_BY_NAME = {c["cityName"]: c for c in CITY_CONFIG}
 CITY_BY_SLUG = {c["slug"]: c for c in CITY_CONFIG}
 
-# 4-year local election themes on db.cec.gov.tw (2022, 2018, 2014)
-CEC_LOCAL_CYCLES = {
-    2022: {
-        "termStart": "2022-12-25",
-        "termEnd": "2026-12-25",
-        "themes": [
-            ("C1", "05cc7b904c7a30cc7c88d5b10898c98e", "111年直轄市長選舉", "2022-11-26"),
-            ("C2", "63615098f5afa8ec53159c4a86fc01d3", "111年縣市長選舉", "2022-11-26"),
-            ("C2", "1275d73551f2c0caf202e803b1766057", "111年嘉義市長重行選舉", "2022-12-18"),
-        ],
-    },
-    2018: {
-        "termStart": "2018-12-25",
-        "termEnd": "2022-12-25",
-        "themes": [
-            ("C1", "a0222f6529a3ff2192a1a04f209eaac3", "107年直轄市長選舉", "2018-11-24"),
-            ("C2", "f75e94cad2958f8764f9d090e72b5567", "107年縣市長選舉", "2018-11-24"),
-        ],
-    },
-    2014: {
-        "termStart": "2014-12-25",
-        "termEnd": "2018-12-25",
-        "themes": [
-            ("C1", "45ca615ee3ff7b12238c79783524bd8f", "103年直轄市長選舉", "2014-11-29"),
-            ("C2", "4d5371ae79267a6fd9bb78199c636cfb", "103年縣市長選舉", "2014-11-29"),
-        ],
-    },
-}
+def discover_cec_local_cycles() -> dict[int, dict[str, Any]]:
+    """Dynamically discover all >=2014 local executive election cycles from db.cec.gov.tw."""
+    cycles: dict[int, dict[str, Any]] = {}
+    for subj in ("C1", "C2"):
+        try:
+            data = fetch_json(f"https://db.cec.gov.tw/static/elections/list/ELC_{subj}.json")
+        except Exception:
+            continue
+        for area_block in data:
+            for item in area_block.get("theme_items", []):
+                vote_date = item.get("vote_date", "")
+                if len(vote_date) < 4 or not vote_date[:4].isdigit():
+                    continue
+                yr = int(vote_date[:4])
+                if yr < 2014:
+                    continue
+                c = cycles.setdefault(yr, {
+                    "termStart": f"{yr}-12-25",
+                    "termEnd": f"{yr+4}-12-25",
+                    "themes": [],
+                })
+                c["themes"].append((subj, item["theme_id"], item["theme_name"], vote_date))
+    return cycles
 
 PARTY_NAME_COLORS = {
     "中國國民黨": "#6B6BE4",
@@ -180,8 +175,7 @@ def fetch_recall_records() -> list[dict[str, Any]]:
 
 
 def crawl_bulletin_urls() -> dict[tuple[int, str], str]:
-    """Map (electionYear, citySlug) to official CEC bulletin PDF URL across 2026, 2022, 2018, 2014."""
-    year_roc = {2026: "115年", 2022: "111年", 2018: "107年", 2014: "103年"}
+    """Dynamically discover and map (electionYear, citySlug) to official CEC bulletin PDFs for all >=103年 cycles."""
     mapping: dict[tuple[int, str], str] = {}
 
     def scan_dir(dir_path: str, year: int, depth: int = 0) -> None:
@@ -193,7 +187,6 @@ def crawl_bulletin_urls() -> dict[tuple[int, str], str]:
         except Exception:
             return
 
-        # PDF files
         for m in re.finditer(r'href="(01[^"]+\.pdf)"', html_text):
             raw_path = urllib.parse.unquote(m.group(1))
             if "罷免" in raw_path or "有聲" in raw_path:
@@ -201,24 +194,33 @@ def crawl_bulletin_urls() -> dict[tuple[int, str], str]:
             fname = normalize_tai(raw_path.split("/")[-1])
             for c in CITY_CONFIG:
                 cname = c["cityName"]
-                # Match "臺北市市長.pdf", "01臺北市市長.pdf", "嘉義市市長重行選舉.pdf"
                 if cname in fname or cname in normalize_tai(raw_path):
-                    # Prefer 重行選舉 for 2022 Chiayi City if present
                     key = (year, c["slug"])
                     if key not in mapping or "重行" in fname:
                         mapping[key] = encode_url(f"https://bulletin.cec.gov.tw/{raw_path}")
                     break
 
-        # Subdirectories (e.g. 111年/01紙本公報 or 107年/07新竹縣)
         if depth < 1:
             for m in re.finditer(r'href="\?dir=([^"]+)"', html_text):
                 sub = urllib.parse.unquote(m.group(1))
                 if sub.startswith(dir_path + "/") and "有聲" not in sub and "議員" not in sub:
                     scan_dir(sub, year, depth + 1)
 
-    for year, roc in year_roc.items():
-        scan_dir(f"01選舉公報/03直轄市長/{roc}", year, 0)
-        scan_dir(f"01選舉公報/04縣市長/{roc}", year, 0)
+    for base_dir in ("01選舉公報/03直轄市長", "01選舉公報/04縣市長"):
+        try:
+            html_text = fetch_bytes(
+                f"https://bulletin.cec.gov.tw/?dir={urllib.parse.quote(base_dir)}",
+                timeout=15,
+            ).decode("utf-8", errors="replace")
+            for m in re.finditer(r'href="\?dir=([^"]+)"', html_text):
+                sub = urllib.parse.unquote(m.group(1))
+                ym = re.search(r"/(\d{3})年$", sub)
+                if ym:
+                    roc_yr = int(ym.group(1))
+                    if roc_yr >= 103:
+                        scan_dir(sub, roc_yr + 1911, 0)
+        except Exception:
+            pass
     return mapping
 
 
@@ -326,9 +328,8 @@ def fetch_2026_cycle() -> dict[str, dict[str, Any]]:
     return out
 
 
-def fetch_cec_cycle(year: int, party_colors: dict[int, str]) -> dict[str, dict[str, Any]]:
-    """Fetch 2022, 2018, or 2014 cycle winners from db.cec.gov.tw."""
-    meta = CEC_LOCAL_CYCLES[year]
+def fetch_cec_cycle(year: int, meta: dict[str, Any], party_colors: dict[int, str]) -> dict[str, dict[str, Any]]:
+    """Fetch a local election cycle's winners from db.cec.gov.tw."""
     out: dict[str, dict[str, Any]] = {}
     for subj, tid, tname, vote_date in meta["themes"]:
         t_url = f"https://db.cec.gov.tw/static/elections/data/tickets/ELC/{subj}/00/{tid}/C/00_000_00_000_0000.json"
@@ -934,27 +935,37 @@ def main() -> None:
     if VERIFIED_BULLETINS_PATH.exists():
         verified_bulletins = json.loads(VERIFIED_BULLETINS_PATH.read_text(encoding="utf-8"))
 
-    print("1/6 Fetching CEC 2026, 2022, 2018, 2014 election data & party colors...")
+    print("1/6 Discovering CEC local election cycles (>=2014)...")
     party_colors = fetch_party_colors()
     recalls_all = fetch_recall_records()
-    cycles: dict[int, dict[str, dict[str, Any]]] = {
-        2026: fetch_2026_cycle(),
-        2022: fetch_cec_cycle(2022, party_colors),
-        2018: fetch_cec_cycle(2018, party_colors),
-        2014: fetch_cec_cycle(2014, party_colors),
-    }
+    discovered_meta = discover_cec_local_cycles()
+    cycles: dict[int, dict[str, dict[str, Any]]] = {}
+    for yr, meta in sorted(discovered_meta.items(), reverse=True):
+        c_data = fetch_cec_cycle(yr, meta, party_colors)
+        if len(c_data) == 22:
+            cycles[yr] = c_data
+
+    # Fallback to 2026 live portal only if 2026 isn't archived in db.cec.gov.tw yet
+    if 2026 not in cycles:
+        try:
+            cycles[2026] = fetch_2026_cycle()
+        except Exception as e:
+            print(f"  [warn] 2026 live portal unavailable: {e}")
+
+    sorted_years = sorted(cycles.keys(), reverse=True)
+    latest_cycle_year = sorted_years[0]
 
     print("2/6 Crawling CEC official election bulletin PDFs across 2014–2026...")
     bulletin_urls = crawl_bulletin_urls()
     print(f"  Found {len(bulletin_urls)} official bulletin PDF links across 4 cycles.")
 
-    # Deduplicate unique winners across all 4 cycles by (citySlug, victorName)
+    # Deduplicate unique winners across all discovered cycles by (citySlug, victorName)
     person_records: dict[tuple[str, str], dict[str, Any]] = {}
-    for yr in (2026, 2022, 2018, 2014):
+    for yr in sorted_years:
         for slug, entry in cycles[yr].items():
             key = (slug, entry["victorName"])
             if key not in person_records:
-                profile_slug = slug if yr == 2026 else f"{slug}-{yr}"
+                profile_slug = slug if yr == latest_cycle_year else f"{slug}-{yr}"
                 person_records[key] = {
                     "profileSlug": profile_slug,
                     "citySlug": slug,
@@ -1225,7 +1236,7 @@ def main() -> None:
 
     print("6/6 Writing elections-by-year.json, executives-index.json, and meta.json...")
     elections_by_year: dict[str, list[dict[str, Any]]] = {}
-    for yr in (2026, 2022, 2018, 2014):
+    for yr in sorted_years:
         yr_list = []
         for cfg in CITY_CONFIG:
             slug = cfg["slug"]
@@ -1259,14 +1270,14 @@ def main() -> None:
         elections_by_year[str(yr)] = yr_list
 
     (DATA_DIR / "elections-by-year.json").write_text(json.dumps(elections_by_year, ensure_ascii=False, indent=2), encoding="utf-8")
-    index_2026 = [profile_by_key[(c["slug"], cycles[2026][c["slug"]]["victorName"])] for c in CITY_CONFIG]
-    index_summaries = [{k: v for k, v in p.items() if k not in ("wikidataId", "socialLinks", "elections", "recalls", "career", "officialDocuments", "sources", "updatedAt")} for p in index_2026]
+    index_latest = [profile_by_key[(c["slug"], cycles[latest_cycle_year][c["slug"]]["victorName"])] for c in CITY_CONFIG]
+    index_summaries = [{k: v for k, v in p.items() if k not in ("wikidataId", "socialLinks", "elections", "recalls", "career", "officialDocuments", "sources", "updatedAt")} for p in index_latest]
     (DATA_DIR / "executives-index.json").write_text(json.dumps(index_summaries, ensure_ascii=False, indent=2), encoding="utf-8")
 
     meta = {
         "generatedAt": now_iso,
         "totalExecutives": len(person_records),
-        "availableYears": [2026, 2022, 2018, 2014],
+        "availableYears": sorted_years,
         "verifiedLiveEndpointC1": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/05cc7b904c7a30cc7c88d5b10898c98e/C/00_000_00_000_0000.json",
         "verifiedLiveEndpointC2": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/63615098f5afa8ec53159c4a86fc01d3/C/00_000_00_000_0000.json",
         "sources": [
