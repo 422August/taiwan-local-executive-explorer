@@ -51,7 +51,7 @@
   ],
   "elections": [
     {
-      "themeId": "2026-10016",
+      "themeId": "a6c6cd25c412b6f615fd67cf86a33ca1",
       "typeId": "ELC",
       "subjectId": "C2",
       "legislatorTypeId": "00",
@@ -71,57 +71,81 @@
       "candidates": [
         {
           "candNo": 5,
+          "candId": 209997,
           "name": "陳振中",
           "partyName": "中國國民黨",
+          "partyCode": 1,
           "partyColor": "#6B6BE4",
           "votes": 21832,
           "votePercent": 42.24,
-          "isElected": true
+          "isElected": true,
+          "birthYear": "1963",
+          "education": "大學"
         },
         {
           "candNo": 4,
+          "candId": 209996,
           "name": "吳淑瑾",
           "partyName": "民主進步黨",
-          "partyColor": "#53A66F",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
           "votes": 16198,
           "votePercent": 31.34,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1957",
+          "education": "高中(職)"
         },
         {
           "candNo": 3,
+          "candId": 209995,
           "name": "葉竹林",
           "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
           "partyColor": "#9D9D9D",
           "votes": 10313,
           "votePercent": 19.95,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1962",
+          "education": "碩士"
         },
         {
           "candNo": 1,
+          "candId": 209993,
           "name": "許智富",
           "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
           "partyColor": "#9D9D9D",
           "votes": 2106,
           "votePercent": 4.07,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1979",
+          "education": "碩士"
         },
         {
           "candNo": 2,
+          "candId": 209994,
           "name": "周倪安",
           "partyName": "台聯黨",
-          "partyColor": "#6B7280",
+          "partyCode": 95,
+          "partyColor": "#D2AF79",
           "votes": 790,
           "votePercent": 1.53,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1972",
+          "education": "碩士"
         },
         {
           "candNo": 6,
+          "candId": 209998,
           "name": "陳盡川",
           "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
           "partyColor": "#9D9D9D",
           "votes": 449,
           "votePercent": 0.87,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1961",
+          "education": "高中(職)"
         }
       ],
       "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
@@ -129,8 +153,8 @@
       "bulletinLabel": "中選會 115 年澎湖縣縣長選舉公報",
       "policies": [],
       "source": {
-        "label": "中央選舉委員會 115 年選舉計票資訊（澎湖縣）",
-        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10016000000000000.html",
+        "label": "中央選舉委員會選舉資料庫 — 115年縣市長選舉（澎湖縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/a6c6cd25c412b6f615fd67cf86a33ca1/C/00_000_00_000_0000.json",
         "tier": "official"
       }
     },
@@ -477,8 +501,8 @@
       "endDate": "2030-12-25",
       "tier": "official",
       "source": {
-        "label": "中央選舉委員會 115 年選舉計票資訊（澎湖縣）",
-        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10016000000000000.html",
+        "label": "中央選舉委員會選舉資料庫 — 115年縣市長選舉（澎湖縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/a6c6cd25c412b6f615fd67cf86a33ca1/C/00_000_00_000_0000.json",
         "tier": "official"
       }
     },
@@ -577,8 +601,8 @@
   "officialDocuments": [],
   "sources": [
     {
-      "label": "中央選舉委員會 115 年選舉計票資訊（澎湖縣）",
-      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10016000000000000.html",
+      "label": "中央選舉委員會選舉資料庫 — 115年縣市長選舉（澎湖縣）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/a6c6cd25c412b6f615fd67cf86a33ca1/C/00_000_00_000_0000.json",
       "tier": "official"
     },
     {
@@ -592,5 +616,5 @@
       "tier": "third_party"
     }
   ],
-  "updatedAt": "2026-11-29T13:22:40Z"
+  "updatedAt": "2026-11-30T11:22:16Z"
 }

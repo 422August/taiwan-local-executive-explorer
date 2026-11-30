@@ -55,7 +55,7 @@
   ],
   "elections": [
     {
-      "themeId": "2026-68000",
+      "themeId": "30c6d409ffd4adbb8c006ce93b1527a1",
       "typeId": "ELC",
       "subjectId": "C1",
       "legislatorTypeId": "00",
@@ -75,21 +75,29 @@
       "candidates": [
         {
           "candNo": 2,
+          "candId": 209951,
           "name": "張善政",
           "partyName": "中國國民黨",
+          "partyCode": 1,
           "partyColor": "#6B6BE4",
           "votes": 647498,
           "votePercent": 55.68,
-          "isElected": true
+          "isElected": true,
+          "birthYear": "1954",
+          "education": "博士"
         },
         {
           "candNo": 1,
+          "candId": 209950,
           "name": "黃世杰",
           "partyName": "民主進步黨",
-          "partyColor": "#53A66F",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
           "votes": 515453,
           "votePercent": 44.32,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1979",
+          "education": "碩士"
         }
       ],
       "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
@@ -321,15 +329,15 @@
               "tier": "official"
             },
             {
-              "datasetId": "128336",
-              "title": "桃園市身心障礙者醫療輔具評估機構一覽表",
+              "datasetId": "26030",
+              "title": "桃園市長者裝置活動假牙合約醫療院所",
               "publisher": "桃園市政府衛生局",
-              "publishedDate": "2020-07-14",
-              "updatedDate": "2026-11-22",
+              "publishedDate": "2015-12-25",
+              "updatedDate": "2026-11-29",
               "format": "CSV",
-              "datasetUrl": "https://data.gov.tw/dataset/128336",
-              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/ad674512-04d1-4efc-aaa1-982bdd86abea/resource/c0e3e19a-22b2-43ef-b28a-c4c0b9d0f919/download",
-              "description": "身心障礙者醫療輔具評估機構一覽表-桃園市",
+              "datasetUrl": "https://data.gov.tw/dataset/26030",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/c0c21e97-fc4a-4b65-aa31-0550b4a007b6/resource/cdc2874c-a814-4173-bc38-0151197321e9/download",
+              "description": "一、目的：\n為保障老人口腔健康，減輕老人經濟負擔，補助老人裝置假牙，以維護老人生活品質與尊嚴。\n\n二、內容：\n1.補助對象：　 \n(1)本市年滿65歲以上長者。　 \n(2)須設籍本市1年以上，且實施期間仍設籍於本市。　 \n(3)每人終身僅可申請補助一次。　 \n\n2.補助態樣及基準：　 \n(1)部分活動假牙：補助新臺幣1萬7000元。\n(2)半口活動假牙：補助新臺幣2萬2000元。\n(3)全口活動假牙：補助新臺幣4萬4000元。\n(4)假牙維修：補助新臺幣2000元。\n3.申請",
               "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：醫療）",
               "matchedKeywords": [
                 "醫療"
@@ -471,8 +479,8 @@
         }
       ],
       "source": {
-        "label": "中央選舉委員會 115 年選舉計票資訊（桃園市）",
-        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/68000000000000000.html",
+        "label": "中央選舉委員會選舉資料庫 — 115年直轄市長選舉（桃園市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/30c6d409ffd4adbb8c006ce93b1527a1/C/00_000_00_000_0000.json",
         "tier": "official"
       }
     },
@@ -790,15 +798,15 @@
               "tier": "official"
             },
             {
-              "datasetId": "128336",
-              "title": "桃園市身心障礙者醫療輔具評估機構一覽表",
+              "datasetId": "26030",
+              "title": "桃園市長者裝置活動假牙合約醫療院所",
               "publisher": "桃園市政府衛生局",
-              "publishedDate": "2020-07-14",
-              "updatedDate": "2026-11-22",
+              "publishedDate": "2015-12-25",
+              "updatedDate": "2026-11-29",
               "format": "CSV",
-              "datasetUrl": "https://data.gov.tw/dataset/128336",
-              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/ad674512-04d1-4efc-aaa1-982bdd86abea/resource/c0e3e19a-22b2-43ef-b28a-c4c0b9d0f919/download",
-              "description": "身心障礙者醫療輔具評估機構一覽表-桃園市",
+              "datasetUrl": "https://data.gov.tw/dataset/26030",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/c0c21e97-fc4a-4b65-aa31-0550b4a007b6/resource/cdc2874c-a814-4173-bc38-0151197321e9/download",
+              "description": "一、目的：\n為保障老人口腔健康，減輕老人經濟負擔，補助老人裝置假牙，以維護老人生活品質與尊嚴。\n\n二、內容：\n1.補助對象：　 \n(1)本市年滿65歲以上長者。　 \n(2)須設籍本市1年以上，且實施期間仍設籍於本市。　 \n(3)每人終身僅可申請補助一次。　 \n\n2.補助態樣及基準：　 \n(1)部分活動假牙：補助新臺幣1萬7000元。\n(2)半口活動假牙：補助新臺幣2萬2000元。\n(3)全口活動假牙：補助新臺幣4萬4000元。\n(4)假牙維修：補助新臺幣2000元。\n3.申請",
               "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：醫療）",
               "matchedKeywords": [
                 "醫療"
@@ -941,6 +949,40 @@
           "tier": "official_bulletin",
           "governanceLinks": [
             {
+              "datasetId": "46456",
+              "title": "桃園市客家文化館收費標準表(特展室)",
+              "publisher": "桃園市政府客家事務局",
+              "publishedDate": "2017-06-13",
+              "updatedDate": "2026-11-29",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/46456",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/52b1dee2-ead2-43d5-a244-c513cf139ed9/resource/ee940cb8-d494-4569-bbfa-b54d69a43e46/download",
+              "description": "提供桃園市客家文化館收費標準表(特展室)",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化、客家）",
+              "matchedKeywords": [
+                "文化",
+                "客家"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "46454",
+              "title": "桃園市客家文化館收費標準表(周邊廣場)",
+              "publisher": "桃園市政府客家事務局",
+              "publishedDate": "2017-06-13",
+              "updatedDate": "2026-11-29",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/46454",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/4d11d060-1bc1-4b6f-ae34-f2a1423720a9/resource/17c4f346-71cc-4e18-9928-145bae7cd821/download",
+              "description": "提供桃園市客家文化館收費標準表(周邊廣場)",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化、客家）",
+              "matchedKeywords": [
+                "文化",
+                "客家"
+              ],
+              "tier": "official"
+            },
+            {
               "datasetId": "155461",
               "title": "桃園市客家文化館A6藏書列表(含CDDVD)",
               "publisher": "桃園市政府客家事務局",
@@ -950,40 +992,6 @@
               "datasetUrl": "https://data.gov.tw/dataset/155461",
               "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/5fa1a7be-da07-4b5f-95de-d803facd7fb3/resource/a12d0d02-4f65-4237-b89e-e59b732fd717/download",
               "description": "桃園市客家文化館A6館內典藏：圖書、套書、期刊、影音等多媒體相關資料。",
-              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化、客家）",
-              "matchedKeywords": [
-                "文化",
-                "客家"
-              ],
-              "tier": "official"
-            },
-            {
-              "datasetId": "156779",
-              "title": "110年客家文化館進館人次-性別",
-              "publisher": "桃園市政府客家事務局",
-              "publishedDate": "2022-07-27",
-              "updatedDate": "2026-11-22",
-              "format": "CSV",
-              "datasetUrl": "https://data.gov.tw/dataset/156779",
-              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/d325077e-d365-4c09-892e-f5d60fb96394/resource/13e29038-a188-4c3d-8035-c5f45d965120/download",
-              "description": "提供110年客家文化館進館人次-性別",
-              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化、客家）",
-              "matchedKeywords": [
-                "文化",
-                "客家"
-              ],
-              "tier": "official"
-            },
-            {
-              "datasetId": "46452",
-              "title": "桃園市客家文化館收費標準表(演藝廳及視聽簡報室)",
-              "publisher": "桃園市政府客家事務局",
-              "publishedDate": "2017-06-13",
-              "updatedDate": "2026-11-16",
-              "format": "CSV",
-              "datasetUrl": "https://data.gov.tw/dataset/46452",
-              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/0388854a-c4b8-4373-9c14-ea2f950dbd60/resource/10cfb325-3c20-4515-8182-ee763faaf5ed/download",
-              "description": "提供桃園市客家文化館收費標準表(演藝廳及視聽簡報室)",
               "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化、客家）",
               "matchedKeywords": [
                 "文化",
@@ -1125,6 +1133,22 @@
           "tier": "official_bulletin",
           "governanceLinks": [
             {
+              "datasetId": "26054",
+              "title": "桃園市嫌疑犯人數按教育程度別每年統計(108至114年)",
+              "publisher": "桃園市政府警察局",
+              "publishedDate": "2015-10-01",
+              "updatedDate": "2026-11-29",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/26054",
+              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/d1940968-55c4-43bf-9c5e-2a72ad9f5a5c/resource/4ad73932-a4f8-4afa-a94e-d124094ebe46/download",
+              "description": "桃園市警政統計資料，統計民國108至114年嫌疑犯所犯案類及教育程度人數",
+              "matchMethod": "領域與關鍵字自動比對（領域：教育；比對關鍵字：教育）",
+              "matchedKeywords": [
+                "教育"
+              ],
+              "tier": "official"
+            },
+            {
               "datasetId": "152569",
               "title": "桃園市勞動力參與率按教育程度分每年統計",
               "publisher": "桃園市政府主計處",
@@ -1150,22 +1174,6 @@
               "datasetUrl": "https://data.gov.tw/dataset/152659",
               "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/cf2d9cca-4840-47e4-bd36-22340ad182e4/resource/97c756f9-4fbc-43f9-aec2-f085e34e9fee/download",
               "description": "提供桃園市身心障礙學生教育補助人數",
-              "matchMethod": "領域與關鍵字自動比對（領域：教育；比對關鍵字：教育）",
-              "matchedKeywords": [
-                "教育"
-              ],
-              "tier": "official"
-            },
-            {
-              "datasetId": "74828",
-              "title": "桃園市政府所屬機關公務人員歷年人數統計（按教育程度區分）",
-              "publisher": "桃園市政府人事處",
-              "publishedDate": "2017-11-13",
-              "updatedDate": "2026-11-21",
-              "format": "CSV",
-              "datasetUrl": "https://data.gov.tw/dataset/74828",
-              "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/15235599-3935-4abe-ae56-1b7147cb4517/resource/e6073b75-1a4a-4ab1-82ad-6a57840ccca5/download",
-              "description": "公務統計報表-桃園市政府所屬機關公務人員人數-按教育程度分",
               "matchMethod": "領域與關鍵字自動比對（領域：教育；比對關鍵字：教育）",
               "matchedKeywords": [
                 "教育"
@@ -1480,8 +1488,8 @@
       "endDate": "2030-12-25",
       "tier": "official",
       "source": {
-        "label": "中央選舉委員會 115 年選舉計票資訊（桃園市）",
-        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/68000000000000000.html",
+        "label": "中央選舉委員會選舉資料庫 — 115年直轄市長選舉（桃園市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/30c6d409ffd4adbb8c006ce93b1527a1/C/00_000_00_000_0000.json",
         "tier": "official"
       }
     },
@@ -1683,6 +1691,17 @@
       "description": "提供桃園市總預算歲出政事別預算比較總表"
     },
     {
+      "datasetId": "165921",
+      "title": "桃園市歲出用途別-經常門",
+      "publisher": "桃園市政府主計處",
+      "publishedDate": "2023-09-28",
+      "updatedDate": "2026-11-29",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/165921",
+      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/bbbcfa3e-dfa2-4dc7-ac8d-7577545e9ad9/resource/a4b7e812-01bc-4fcb-86e3-d7b3f98f43b0/download",
+      "description": "提供桃園市歲出用途別-經常門"
+    },
+    {
       "datasetId": "43456",
       "title": "桃園市總決算歲出機關別",
       "publisher": "桃園市政府主計處",
@@ -1692,23 +1711,12 @@
       "datasetUrl": "https://data.gov.tw/dataset/43456",
       "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/80220d81-086b-4a1b-b06b-074fd5665a00/resource/78cb6553-e65c-4fe7-9466-073152d40145/download",
       "description": "提供桃園市總決算歲出機關別"
-    },
-    {
-      "datasetId": "46302",
-      "title": "桃園市總預算收支簡明比較分析表",
-      "publisher": "桃園市政府主計處",
-      "publishedDate": "2017-06-03",
-      "updatedDate": "2026-11-21",
-      "format": "CSV",
-      "datasetUrl": "https://data.gov.tw/dataset/46302",
-      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/60750909-df80-454a-929d-8c11816792a0/resource/0555f50a-0e17-44b7-a0fe-a7774c73421d/download",
-      "description": "總預算收支簡明比較分析表-桃園市"
     }
   ],
   "sources": [
     {
-      "label": "中央選舉委員會 115 年選舉計票資訊（桃園市）",
-      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/68000000000000000.html",
+      "label": "中央選舉委員會選舉資料庫 — 115年直轄市長選舉（桃園市）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/30c6d409ffd4adbb8c006ce93b1527a1/C/00_000_00_000_0000.json",
       "tier": "official"
     },
     {
@@ -1727,5 +1735,5 @@
       "tier": "third_party"
     }
   ],
-  "updatedAt": "2026-11-29T13:22:40Z"
+  "updatedAt": "2026-11-30T11:22:16Z"
 }

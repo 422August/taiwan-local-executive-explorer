@@ -1177,17 +1177,6 @@
       "description": "總決算歲入歲出決算審定數簡明比較表"
     },
     {
-      "datasetId": "27839",
-      "title": "歲入歲出性質及餘絀簡明比較分析表",
-      "publisher": "彰化縣政府主計處",
-      "publishedDate": "2016-02-22",
-      "updatedDate": "2026-04-15",
-      "format": "CSV",
-      "datasetUrl": "https://data.gov.tw/dataset/27839",
-      "downloadUrl": "https://email.chcg.gov.tw/dr/ipgkaxi96uqlqqzw8ho4xtsuqo1qt4/1b3db068f376a538809e8e955789ae6e",
-      "description": "歲入歲出性質及餘絀簡明比較分析表。"
-    },
-    {
       "datasetId": "27843",
       "title": "歲出政事別預算總表",
       "publisher": "彰化縣政府主計處",
@@ -1197,6 +1186,17 @@
       "datasetUrl": "https://data.gov.tw/dataset/27843",
       "downloadUrl": "https://email.chcg.gov.tw/dr/ipgkaxi96uqlqqzw8ho4xtsuqo1qt4/8a387563701c3411050aa07d7efe9e6e",
       "description": "歲出政事別預算總表。"
+    },
+    {
+      "datasetId": "27839",
+      "title": "歲入歲出性質及餘絀簡明比較分析表",
+      "publisher": "彰化縣政府主計處",
+      "publishedDate": "2016-02-22",
+      "updatedDate": "2026-04-15",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/27839",
+      "downloadUrl": "https://email.chcg.gov.tw/dr/ipgkaxi96uqlqqzw8ho4xtsuqo1qt4/1b3db068f376a538809e8e955789ae6e",
+      "description": "歲入歲出性質及餘絀簡明比較分析表。"
     },
     {
       "datasetId": "27845",
@@ -1243,5 +1243,5 @@
       "tier": "third_party"
     }
   ],
-  "updatedAt": "2026-11-29T13:22:40Z"
+  "updatedAt": "2026-11-30T11:22:16Z"
 }

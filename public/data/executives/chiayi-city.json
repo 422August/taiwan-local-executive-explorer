@@ -8,7 +8,7 @@
   "name": "王美惠",
   "title": "嘉義市市長",
   "partyName": "民主進步黨",
-  "partyColor": "#53A66F",
+  "partyColor": "#76BC89",
   "termStart": "2026-12-25",
   "termEnd": "2030-12-25",
   "termNote": null,
@@ -59,7 +59,7 @@
   ],
   "elections": [
     {
-      "themeId": "2026-10020",
+      "themeId": "a6c6cd25c412b6f615fd67cf86a33ca1",
       "typeId": "ELC",
       "subjectId": "C2",
       "legislatorTypeId": "00",
@@ -79,48 +79,68 @@
       "candidates": [
         {
           "candNo": 4,
+          "candId": 210008,
           "name": "王美惠",
           "partyName": "民主進步黨",
-          "partyColor": "#53A66F",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
           "votes": 69815,
           "votePercent": 53.28,
-          "isElected": true
+          "isElected": true,
+          "birthYear": "1965",
+          "education": "碩士"
         },
         {
           "candNo": 3,
+          "candId": 210007,
           "name": "張啓楷",
           "partyName": "台灣民眾黨",
-          "partyColor": "#28C8C8",
+          "partyCode": 350,
+          "partyColor": "#80CED4",
           "votes": 55364,
           "votePercent": 42.25,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1962",
+          "education": "碩士"
         },
         {
           "candNo": 5,
+          "candId": 210009,
           "name": "黃宏成台灣阿成世界偉人財神總統",
           "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
           "partyColor": "#9D9D9D",
           "votes": 3175,
           "votePercent": 2.42,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1968",
+          "education": "大學"
         },
         {
           "candNo": 2,
+          "candId": 210006,
           "name": "陳愷璜",
           "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
           "partyColor": "#9D9D9D",
           "votes": 2240,
           "votePercent": 1.71,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1960",
+          "education": "碩士"
         },
         {
           "candNo": 1,
+          "candId": 210005,
           "name": "王義成",
           "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
           "partyColor": "#9D9D9D",
           "votes": 440,
           "votePercent": 0.34,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1960",
+          "education": "其他"
         }
       ],
       "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E5%98%89%E7%BE%A9%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
@@ -128,8 +148,8 @@
       "bulletinLabel": "中選會 115 年嘉義市市長選舉公報",
       "policies": [],
       "source": {
-        "label": "中央選舉委員會 115 年選舉計票資訊（嘉義市）",
-        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10020000000000000.html",
+        "label": "中央選舉委員會選舉資料庫 — 115年縣市長選舉（嘉義市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/a6c6cd25c412b6f615fd67cf86a33ca1/C/00_000_00_000_0000.json",
         "tier": "official"
       }
     },
@@ -1481,8 +1501,8 @@
       "endDate": "2030-12-25",
       "tier": "official",
       "source": {
-        "label": "中央選舉委員會 115 年選舉計票資訊（嘉義市）",
-        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10020000000000000.html",
+        "label": "中央選舉委員會選舉資料庫 — 115年縣市長選舉（嘉義市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/a6c6cd25c412b6f615fd67cf86a33ca1/C/00_000_00_000_0000.json",
         "tier": "official"
       }
     },
@@ -1656,8 +1676,8 @@
   ],
   "sources": [
     {
-      "label": "中央選舉委員會 115 年選舉計票資訊（嘉義市）",
-      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10020000000000000.html",
+      "label": "中央選舉委員會選舉資料庫 — 115年縣市長選舉（嘉義市）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/a6c6cd25c412b6f615fd67cf86a33ca1/C/00_000_00_000_0000.json",
       "tier": "official"
     },
     {
@@ -1676,5 +1696,5 @@
       "tier": "third_party"
     }
   ],
-  "updatedAt": "2026-11-29T13:22:40Z"
+  "updatedAt": "2026-11-30T11:22:16Z"
 }

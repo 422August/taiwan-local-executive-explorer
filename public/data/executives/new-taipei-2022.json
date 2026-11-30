@@ -676,6 +676,17 @@
       "description": "1.101年度新北市總預算歲出政事別預算比較總表 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->101年度\"(http://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d7bc58f03a37bfb787205e21e4d69679)或電洽主計處查詢。"
     },
     {
+      "datasetId": "146911",
+      "title": "100年度新北市總預算歲出政事別預算比較總表",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2021-12-08",
+      "updatedDate": "2026-09-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/146911",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/5dc201e8-8242-46f9-b17d-0ebfff52f255/csv/file",
+      "description": "1.100年度新北市總預算歲出政事別預算比較總表(經資門併計) 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->100年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d7bc58f03a37bfb787205e21e4d69679)或電洽主計處查詢。"
+    },
+    {
       "datasetId": "132653",
       "title": "101年度新北市總預算歲入歲出簡明比較分析表",
       "publisher": "新北市政府主計處",
@@ -696,17 +707,6 @@
       "datasetUrl": "https://data.gov.tw/dataset/146909",
       "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/24b66f1c-39b4-4ea2-95ef-822c7794cf4b/csv/file",
       "description": "1.100年度新北市總預算歲出機關別預算比較總表(經資門併計) 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->100年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d7bc58f03a37bfb787205e21e4d69679)或電洽主計處查詢。"
-    },
-    {
-      "datasetId": "146911",
-      "title": "100年度新北市總預算歲出政事別預算比較總表",
-      "publisher": "新北市政府主計處",
-      "publishedDate": "2021-12-08",
-      "updatedDate": "2026-09-14",
-      "format": "CSV",
-      "datasetUrl": "https://data.gov.tw/dataset/146911",
-      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/5dc201e8-8242-46f9-b17d-0ebfff52f255/csv/file",
-      "description": "1.100年度新北市總預算歲出政事別預算比較總表(經資門併計) 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->100年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d7bc58f03a37bfb787205e21e4d69679)或電洽主計處查詢。"
     }
   ],
   "sources": [
@@ -731,5 +731,5 @@
       "tier": "third_party"
     }
   ],
-  "updatedAt": "2026-11-29T13:22:40Z"
+  "updatedAt": "2026-11-30T11:22:16Z"
 }

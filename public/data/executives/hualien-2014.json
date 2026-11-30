@@ -935,17 +935,6 @@
       "description": "花蓮縣主計處"
     },
     {
-      "datasetId": "148049",
-      "title": "花蓮縣總預算歲入來源別預算總表",
-      "publisher": "花蓮縣政府",
-      "publishedDate": "2022-02-07",
-      "updatedDate": "2022-02-07",
-      "format": "CSV",
-      "datasetUrl": "https://data.gov.tw/dataset/148049",
-      "downloadUrl": "https://ws.hl.gov.tw/001/Upload/518/relfile/23071/92599/fb9f89e5-930a-400c-a787-2606fba419b3.csv",
-      "description": "花蓮縣主計處"
-    },
-    {
       "datasetId": "148058",
       "title": "花蓮縣總決算歲入歲出簡明比較分析表",
       "publisher": "花蓮縣政府",
@@ -954,6 +943,17 @@
       "format": "CSV",
       "datasetUrl": "https://data.gov.tw/dataset/148058",
       "downloadUrl": "https://ws.hl.gov.tw/001/Upload/518/relfile/23071/92599/36eabb74-da36-4c17-a823-e18406136052.csv",
+      "description": "花蓮縣主計處"
+    },
+    {
+      "datasetId": "148049",
+      "title": "花蓮縣總預算歲入來源別預算總表",
+      "publisher": "花蓮縣政府",
+      "publishedDate": "2022-02-07",
+      "updatedDate": "2022-02-07",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/148049",
+      "downloadUrl": "https://ws.hl.gov.tw/001/Upload/518/relfile/23071/92599/fb9f89e5-930a-400c-a787-2606fba419b3.csv",
       "description": "花蓮縣主計處"
     },
     {
@@ -990,5 +990,5 @@
       "tier": "third_party"
     }
   ],
-  "updatedAt": "2026-11-29T13:22:40Z"
+  "updatedAt": "2026-11-30T11:22:16Z"
 }

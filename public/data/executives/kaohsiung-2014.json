@@ -440,17 +440,6 @@
       "description": "高雄市總預算歲出政事別預算總表，單位：新臺幣千元"
     },
     {
-      "datasetId": "101177",
-      "title": "高雄市總預算歲入歲出簡明比較分析表",
-      "publisher": "高雄市政府主計處",
-      "publishedDate": "2019-04-11",
-      "updatedDate": "2026-06-03",
-      "format": "JSON",
-      "datasetUrl": "https://data.gov.tw/dataset/101177",
-      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/bd07ec4c-ade1-4100-b894-01b1294e778e",
-      "description": "高雄市總預算歲入歲出簡明比較分析表，單位：新臺幣千元"
-    },
-    {
       "datasetId": "101174",
       "title": "高雄市總預算歲出機關別預算比較總表",
       "publisher": "高雄市政府主計處",
@@ -460,6 +449,17 @@
       "datasetUrl": "https://data.gov.tw/dataset/101174",
       "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/6712fdb8-c0ff-4f0c-901f-03023c17e15d",
       "description": "高雄市總預算歲出機關別預算比較總表，單位：新臺幣千元"
+    },
+    {
+      "datasetId": "101177",
+      "title": "高雄市總預算歲入歲出簡明比較分析表",
+      "publisher": "高雄市政府主計處",
+      "publishedDate": "2019-04-11",
+      "updatedDate": "2026-06-03",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/101177",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/bd07ec4c-ade1-4100-b894-01b1294e778e",
+      "description": "高雄市總預算歲入歲出簡明比較分析表，單位：新臺幣千元"
     },
     {
       "datasetId": "78312",
@@ -473,17 +473,6 @@
       "description": "提供高雄市政府重要施政計畫實施性別影響評估案件一覽表"
     },
     {
-      "datasetId": "138049",
-      "title": "違章建築處理大隊施政計畫",
-      "publisher": "高雄市政府工務局",
-      "publishedDate": "2021-03-09",
-      "updatedDate": "2025-06-30",
-      "format": "JSON",
-      "datasetUrl": "https://data.gov.tw/dataset/138049",
-      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/722f89b8-0611-4b1f-b0dc-069f4dc2d243",
-      "description": "違章建築處理大隊施政計畫資料"
-    },
-    {
       "datasetId": "47082",
       "title": "高雄市政府所屬各機關106年度施政計畫列管案件總表",
       "publisher": "高雄市政府研究發展考核委員會",
@@ -493,6 +482,17 @@
       "datasetUrl": "https://data.gov.tw/dataset/47082",
       "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/b3e8bb28-a06c-4488-8930-913e8337b4f4",
       "description": "提供高雄市政府所屬各機關106年度施政計畫列管案件總表"
+    },
+    {
+      "datasetId": "138049",
+      "title": "違章建築處理大隊施政計畫",
+      "publisher": "高雄市政府工務局",
+      "publishedDate": "2021-03-09",
+      "updatedDate": "2025-06-30",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/138049",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/722f89b8-0611-4b1f-b0dc-069f4dc2d243",
+      "description": "違章建築處理大隊施政計畫資料"
     },
     {
       "datasetId": "87716",
@@ -528,5 +528,5 @@
       "tier": "third_party"
     }
   ],
-  "updatedAt": "2026-11-29T13:22:40Z"
+  "updatedAt": "2026-11-30T11:22:16Z"
 }

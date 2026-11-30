@@ -671,6 +671,17 @@
       "description": "提供桃園市總預算歲出政事別預算比較總表"
     },
     {
+      "datasetId": "165921",
+      "title": "桃園市歲出用途別-經常門",
+      "publisher": "桃園市政府主計處",
+      "publishedDate": "2023-09-28",
+      "updatedDate": "2026-11-29",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/165921",
+      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/bbbcfa3e-dfa2-4dc7-ac8d-7577545e9ad9/resource/a4b7e812-01bc-4fcb-86e3-d7b3f98f43b0/download",
+      "description": "提供桃園市歲出用途別-經常門"
+    },
+    {
       "datasetId": "43456",
       "title": "桃園市總決算歲出機關別",
       "publisher": "桃園市政府主計處",
@@ -680,17 +691,6 @@
       "datasetUrl": "https://data.gov.tw/dataset/43456",
       "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/80220d81-086b-4a1b-b06b-074fd5665a00/resource/78cb6553-e65c-4fe7-9466-073152d40145/download",
       "description": "提供桃園市總決算歲出機關別"
-    },
-    {
-      "datasetId": "46302",
-      "title": "桃園市總預算收支簡明比較分析表",
-      "publisher": "桃園市政府主計處",
-      "publishedDate": "2017-06-03",
-      "updatedDate": "2026-11-21",
-      "format": "CSV",
-      "datasetUrl": "https://data.gov.tw/dataset/46302",
-      "downloadUrl": "https://opendata.tycg.gov.tw/api/dataset/60750909-df80-454a-929d-8c11816792a0/resource/0555f50a-0e17-44b7-a0fe-a7774c73421d/download",
-      "description": "總預算收支簡明比較分析表-桃園市"
     }
   ],
   "sources": [
@@ -715,5 +715,5 @@
       "tier": "third_party"
     }
   ],
-  "updatedAt": "2026-11-29T13:22:40Z"
+  "updatedAt": "2026-11-30T11:22:16Z"
 }

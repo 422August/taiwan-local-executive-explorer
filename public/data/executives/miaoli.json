@@ -56,7 +56,7 @@
   ],
   "elections": [
     {
-      "themeId": "2026-10005",
+      "themeId": "a6c6cd25c412b6f615fd67cf86a33ca1",
       "typeId": "ELC",
       "subjectId": "C2",
       "legislatorTypeId": "00",
@@ -76,21 +76,29 @@
       "candidates": [
         {
           "candNo": 2,
+          "candId": 209970,
           "name": "鍾東錦",
           "partyName": "中國國民黨",
+          "partyCode": 1,
           "partyColor": "#6B6BE4",
           "votes": 176917,
           "votePercent": 62.21,
-          "isElected": true
+          "isElected": true,
+          "birthYear": "1963",
+          "education": "大學"
         },
         {
           "candNo": 1,
+          "candId": 209969,
           "name": "陳品安",
           "partyName": "民主進步黨",
-          "partyColor": "#53A66F",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
           "votes": 107461,
           "votePercent": 37.79,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1984",
+          "education": "碩士"
         }
       ],
       "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E8%8B%97%E6%A0%97%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
@@ -98,8 +106,8 @@
       "bulletinLabel": "中選會 115 年苗栗縣縣長選舉公報",
       "policies": [],
       "source": {
-        "label": "中央選舉委員會 115 年選舉計票資訊（苗栗縣）",
-        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10005000000000000.html",
+        "label": "中央選舉委員會選舉資料庫 — 115年縣市長選舉（苗栗縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/a6c6cd25c412b6f615fd67cf86a33ca1/C/00_000_00_000_0000.json",
         "tier": "official"
       }
     },
@@ -633,8 +641,8 @@
       "endDate": "2030-12-25",
       "tier": "official",
       "source": {
-        "label": "中央選舉委員會 115 年選舉計票資訊（苗栗縣）",
-        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10005000000000000.html",
+        "label": "中央選舉委員會選舉資料庫 — 115年縣市長選舉（苗栗縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/a6c6cd25c412b6f615fd67cf86a33ca1/C/00_000_00_000_0000.json",
         "tier": "official"
       }
     },
@@ -818,8 +826,8 @@
   ],
   "sources": [
     {
-      "label": "中央選舉委員會 115 年選舉計票資訊（苗栗縣）",
-      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10005000000000000.html",
+      "label": "中央選舉委員會選舉資料庫 — 115年縣市長選舉（苗栗縣）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/a6c6cd25c412b6f615fd67cf86a33ca1/C/00_000_00_000_0000.json",
       "tier": "official"
     },
     {
@@ -838,5 +846,5 @@
       "tier": "third_party"
     }
   ],
-  "updatedAt": "2026-11-29T13:22:40Z"
+  "updatedAt": "2026-11-30T11:22:16Z"
 }

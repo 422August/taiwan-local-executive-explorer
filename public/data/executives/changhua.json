@@ -8,7 +8,7 @@
   "name": "陳素月",
   "title": "彰化縣縣長",
   "partyName": "民主進步黨",
-  "partyColor": "#53A66F",
+  "partyColor": "#76BC89",
   "termStart": "2026-12-25",
   "termEnd": "2030-12-25",
   "termNote": null,
@@ -61,7 +61,7 @@
   ],
   "elections": [
     {
-      "themeId": "2026-10007",
+      "themeId": "a6c6cd25c412b6f615fd67cf86a33ca1",
       "typeId": "ELC",
       "subjectId": "C2",
       "legislatorTypeId": "00",
@@ -81,39 +81,55 @@
       "candidates": [
         {
           "candNo": 1,
+          "candId": 209971,
           "name": "陳素月",
           "partyName": "民主進步黨",
-          "partyColor": "#53A66F",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
           "votes": 300929,
           "votePercent": 46.24,
-          "isElected": true
+          "isElected": true,
+          "birthYear": "1966",
+          "education": "碩士"
         },
         {
           "candNo": 2,
+          "candId": 209972,
           "name": "魏平政",
           "partyName": "中國國民黨",
+          "partyCode": 1,
           "partyColor": "#6B6BE4",
           "votes": 265486,
           "votePercent": 40.79,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1969",
+          "education": "碩士"
         },
         {
           "candNo": 3,
+          "candId": 209973,
           "name": "邱建富",
           "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
           "partyColor": "#9D9D9D",
           "votes": 75633,
           "votePercent": 11.62,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1960",
+          "education": "博士"
         },
         {
           "candNo": 4,
+          "candId": 209974,
           "name": "陳重嘉",
           "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
           "partyColor": "#9D9D9D",
           "votes": 8785,
           "votePercent": 1.35,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1981",
+          "education": "碩士"
         }
       ],
       "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
@@ -121,8 +137,8 @@
       "bulletinLabel": "中選會 115 年彰化縣縣長選舉公報",
       "policies": [],
       "source": {
-        "label": "中央選舉委員會 115 年選舉計票資訊（彰化縣）",
-        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10007000000000000.html",
+        "label": "中央選舉委員會選舉資料庫 — 115年縣市長選舉（彰化縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/a6c6cd25c412b6f615fd67cf86a33ca1/C/00_000_00_000_0000.json",
         "tier": "official"
       }
     },
@@ -1131,8 +1147,8 @@
       "endDate": "2030-12-25",
       "tier": "official",
       "source": {
-        "label": "中央選舉委員會 115 年選舉計票資訊（彰化縣）",
-        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10007000000000000.html",
+        "label": "中央選舉委員會選舉資料庫 — 115年縣市長選舉（彰化縣）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/a6c6cd25c412b6f615fd67cf86a33ca1/C/00_000_00_000_0000.json",
         "tier": "official"
       }
     },
@@ -1293,17 +1309,6 @@
       "description": "總決算歲入歲出決算審定數簡明比較表"
     },
     {
-      "datasetId": "27839",
-      "title": "歲入歲出性質及餘絀簡明比較分析表",
-      "publisher": "彰化縣政府主計處",
-      "publishedDate": "2016-02-22",
-      "updatedDate": "2026-04-15",
-      "format": "CSV",
-      "datasetUrl": "https://data.gov.tw/dataset/27839",
-      "downloadUrl": "https://email.chcg.gov.tw/dr/ipgkaxi96uqlqqzw8ho4xtsuqo1qt4/1b3db068f376a538809e8e955789ae6e",
-      "description": "歲入歲出性質及餘絀簡明比較分析表。"
-    },
-    {
       "datasetId": "27843",
       "title": "歲出政事別預算總表",
       "publisher": "彰化縣政府主計處",
@@ -1313,6 +1318,17 @@
       "datasetUrl": "https://data.gov.tw/dataset/27843",
       "downloadUrl": "https://email.chcg.gov.tw/dr/ipgkaxi96uqlqqzw8ho4xtsuqo1qt4/8a387563701c3411050aa07d7efe9e6e",
       "description": "歲出政事別預算總表。"
+    },
+    {
+      "datasetId": "27839",
+      "title": "歲入歲出性質及餘絀簡明比較分析表",
+      "publisher": "彰化縣政府主計處",
+      "publishedDate": "2016-02-22",
+      "updatedDate": "2026-04-15",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/27839",
+      "downloadUrl": "https://email.chcg.gov.tw/dr/ipgkaxi96uqlqqzw8ho4xtsuqo1qt4/1b3db068f376a538809e8e955789ae6e",
+      "description": "歲入歲出性質及餘絀簡明比較分析表。"
     },
     {
       "datasetId": "27845",
@@ -1339,8 +1355,8 @@
   ],
   "sources": [
     {
-      "label": "中央選舉委員會 115 年選舉計票資訊（彰化縣）",
-      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10007000000000000.html",
+      "label": "中央選舉委員會選舉資料庫 — 115年縣市長選舉（彰化縣）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/a6c6cd25c412b6f615fd67cf86a33ca1/C/00_000_00_000_0000.json",
       "tier": "official"
     },
     {
@@ -1359,5 +1375,5 @@
       "tier": "third_party"
     }
   ],
-  "updatedAt": "2026-11-29T13:22:40Z"
+  "updatedAt": "2026-11-30T11:22:16Z"
 }

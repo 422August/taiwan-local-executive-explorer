@@ -8,7 +8,7 @@
   "name": "陳亭妃",
   "title": "臺南市市長",
   "partyName": "民主進步黨",
-  "partyColor": "#53A66F",
+  "partyColor": "#76BC89",
   "termStart": "2026-12-25",
   "termEnd": "2030-12-25",
   "termNote": null,
@@ -68,7 +68,7 @@
   ],
   "elections": [
     {
-      "themeId": "2026-67000",
+      "themeId": "30c6d409ffd4adbb8c006ce93b1527a1",
       "typeId": "ELC",
       "subjectId": "C1",
       "legislatorTypeId": "00",
@@ -88,39 +88,55 @@
       "candidates": [
         {
           "candNo": 3,
+          "candId": 209948,
           "name": "陳亭妃",
           "partyName": "民主進步黨",
-          "partyColor": "#53A66F",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
           "votes": 521419,
           "votePercent": 52.49,
-          "isElected": true
+          "isElected": true,
+          "birthYear": "1974",
+          "education": "博士"
         },
         {
           "candNo": 2,
+          "candId": 209947,
           "name": "謝龍介",
           "partyName": "中國國民黨",
+          "partyCode": 1,
           "partyColor": "#6B6BE4",
           "votes": 444098,
           "votePercent": 44.7,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1961",
+          "education": "碩士"
         },
         {
           "candNo": 4,
+          "candId": 209949,
           "name": "葉人文",
           "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
           "partyColor": "#9D9D9D",
           "votes": 22664,
           "votePercent": 2.28,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1988",
+          "education": "大學"
         },
         {
           "candNo": 1,
+          "candId": 209946,
           "name": "蕭燐洪",
           "partyName": "臺灣SoR無法黨",
+          "partyCode": 366,
           "partyColor": "#6B7280",
           "votes": 5260,
           "votePercent": 0.53,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1943",
+          "education": "高中(職)以下"
         }
       ],
       "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
@@ -265,22 +281,6 @@
               "tier": "official"
             },
             {
-              "datasetId": "102769",
-              "title": "臺南市道路交通事故當事者區分統計",
-              "publisher": "臺南市政府警察局",
-              "publishedDate": "2019-05-28",
-              "updatedDate": "2026-08-31",
-              "format": "JSON",
-              "datasetUrl": "https://data.gov.tw/dataset/102769",
-              "downloadUrl": "https://soa.tainan.gov.tw/Api/Service/Get/39561b11-7eb0-4bf4-86be-0b5d3b8b2bd0",
-              "description": "統計臺南市道路交通事故當事者區分",
-              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通）",
-              "matchedKeywords": [
-                "交通"
-              ],
-              "tier": "official"
-            },
-            {
               "datasetId": "98278",
               "title": "臺南市道路交通事故原因傷亡統計",
               "publisher": "臺南市政府警察局",
@@ -295,13 +295,29 @@
                 "交通"
               ],
               "tier": "official"
+            },
+            {
+              "datasetId": "102769",
+              "title": "臺南市道路交通事故當事者區分統計",
+              "publisher": "臺南市政府警察局",
+              "publishedDate": "2019-05-28",
+              "updatedDate": "2026-08-31",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/102769",
+              "downloadUrl": "https://soa.tainan.gov.tw/Api/Service/Get/39561b11-7eb0-4bf4-86be-0b5d3b8b2bd0",
+              "description": "統計臺南市道路交通事故當事者區分",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通）",
+              "matchedKeywords": [
+                "交通"
+              ],
+              "tier": "official"
             }
           ]
         }
       ],
       "source": {
-        "label": "中央選舉委員會 115 年選舉計票資訊（臺南市）",
-        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/67000000000000000.html",
+        "label": "中央選舉委員會選舉資料庫 — 115年直轄市長選舉（臺南市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/30c6d409ffd4adbb8c006ce93b1527a1/C/00_000_00_000_0000.json",
         "tier": "official"
       }
     },
@@ -1453,8 +1469,8 @@
       "endDate": "2030-12-25",
       "tier": "official",
       "source": {
-        "label": "中央選舉委員會 115 年選舉計票資訊（臺南市）",
-        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/67000000000000000.html",
+        "label": "中央選舉委員會選舉資料庫 — 115年直轄市長選舉（臺南市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/30c6d409ffd4adbb8c006ce93b1527a1/C/00_000_00_000_0000.json",
         "tier": "official"
       }
     },
@@ -1691,8 +1707,8 @@
   ],
   "sources": [
     {
-      "label": "中央選舉委員會 115 年選舉計票資訊（臺南市）",
-      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/67000000000000000.html",
+      "label": "中央選舉委員會選舉資料庫 — 115年直轄市長選舉（臺南市）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/30c6d409ffd4adbb8c006ce93b1527a1/C/00_000_00_000_0000.json",
       "tier": "official"
     },
     {
@@ -1711,5 +1727,5 @@
       "tier": "third_party"
     }
   ],
-  "updatedAt": "2026-11-29T13:22:40Z"
+  "updatedAt": "2026-11-30T11:22:16Z"
 }

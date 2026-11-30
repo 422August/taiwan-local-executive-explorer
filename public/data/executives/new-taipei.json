@@ -22,7 +22,7 @@
   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%9D%8E%E5%9B%9B%E5%B7%9D%E5%89%AF%E5%B8%82%E9%95%B7.png?width=480",
   "photoAttributionUrl": "https://commons.wikimedia.org/wiki/File:%E6%9D%8E%E5%9B%9B%E5%B7%9D%E5%89%AF%E5%B8%82%E9%95%B7.png",
   "birthYear": "1958",
-  "education": null,
+  "education": "碩士",
   "policyCount": 9,
   "careerCount": 3,
   "governanceLinkCount": 12,
@@ -46,7 +46,7 @@
   ],
   "elections": [
     {
-      "themeId": "2026-65000",
+      "themeId": "30c6d409ffd4adbb8c006ce93b1527a1",
       "typeId": "ELC",
       "subjectId": "C1",
       "legislatorTypeId": "00",
@@ -66,30 +66,42 @@
       "candidates": [
         {
           "candNo": 3,
+          "candId": 209942,
           "name": "李四川",
           "partyName": "中國國民黨",
+          "partyCode": 1,
           "partyColor": "#6B6BE4",
           "votes": 1120555,
           "votePercent": 51.21,
-          "isElected": true
+          "isElected": true,
+          "birthYear": "1958",
+          "education": "碩士"
         },
         {
           "candNo": 1,
+          "candId": 209940,
           "name": "蘇巧慧",
           "partyName": "民主進步黨",
-          "partyColor": "#53A66F",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
           "votes": 1055630,
           "votePercent": 48.25,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1976",
+          "education": "碩士"
         },
         {
           "candNo": 2,
+          "candId": 209941,
           "name": "蘇輝湟",
           "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
           "partyColor": "#9D9D9D",
           "votes": 11833,
           "votePercent": 0.54,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1976",
+          "education": "大學"
         }
       ],
       "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%96%B0%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
@@ -394,8 +406,8 @@
         }
       ],
       "source": {
-        "label": "中央選舉委員會 115 年選舉計票資訊（新北市）",
-        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/65000000000000000.html",
+        "label": "中央選舉委員會選舉資料庫 — 115年直轄市長選舉（新北市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/30c6d409ffd4adbb8c006ce93b1527a1/C/00_000_00_000_0000.json",
         "tier": "official"
       }
     }
@@ -410,8 +422,8 @@
       "endDate": "2030-12-25",
       "tier": "official",
       "source": {
-        "label": "中央選舉委員會 115 年選舉計票資訊（新北市）",
-        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/65000000000000000.html",
+        "label": "中央選舉委員會選舉資料庫 — 115年直轄市長選舉（新北市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/30c6d409ffd4adbb8c006ce93b1527a1/C/00_000_00_000_0000.json",
         "tier": "official"
       }
     },
@@ -521,6 +533,17 @@
       "description": "1.101年度新北市總預算歲出政事別預算比較總表 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->101年度\"(http://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d7bc58f03a37bfb787205e21e4d69679)或電洽主計處查詢。"
     },
     {
+      "datasetId": "146911",
+      "title": "100年度新北市總預算歲出政事別預算比較總表",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2021-12-08",
+      "updatedDate": "2026-09-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/146911",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/5dc201e8-8242-46f9-b17d-0ebfff52f255/csv/file",
+      "description": "1.100年度新北市總預算歲出政事別預算比較總表(經資門併計) 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->100年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d7bc58f03a37bfb787205e21e4d69679)或電洽主計處查詢。"
+    },
+    {
       "datasetId": "132653",
       "title": "101年度新北市總預算歲入歲出簡明比較分析表",
       "publisher": "新北市政府主計處",
@@ -541,23 +564,12 @@
       "datasetUrl": "https://data.gov.tw/dataset/146909",
       "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/24b66f1c-39b4-4ea2-95ef-822c7794cf4b/csv/file",
       "description": "1.100年度新北市總預算歲出機關別預算比較總表(經資門併計) 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->100年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d7bc58f03a37bfb787205e21e4d69679)或電洽主計處查詢。"
-    },
-    {
-      "datasetId": "146911",
-      "title": "100年度新北市總預算歲出政事別預算比較總表",
-      "publisher": "新北市政府主計處",
-      "publishedDate": "2021-12-08",
-      "updatedDate": "2026-09-14",
-      "format": "CSV",
-      "datasetUrl": "https://data.gov.tw/dataset/146911",
-      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/5dc201e8-8242-46f9-b17d-0ebfff52f255/csv/file",
-      "description": "1.100年度新北市總預算歲出政事別預算比較總表(經資門併計) 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->100年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d7bc58f03a37bfb787205e21e4d69679)或電洽主計處查詢。"
     }
   ],
   "sources": [
     {
-      "label": "中央選舉委員會 115 年選舉計票資訊（新北市）",
-      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/65000000000000000.html",
+      "label": "中央選舉委員會選舉資料庫 — 115年直轄市長選舉（新北市）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/30c6d409ffd4adbb8c006ce93b1527a1/C/00_000_00_000_0000.json",
       "tier": "official"
     },
     {
@@ -576,5 +588,5 @@
       "tier": "third_party"
     }
   ],
-  "updatedAt": "2026-11-29T13:22:40Z"
+  "updatedAt": "2026-11-30T11:22:16Z"
 }

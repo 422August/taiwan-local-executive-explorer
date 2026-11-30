@@ -63,7 +63,7 @@
   ],
   "elections": [
     {
-      "themeId": "2026-63000",
+      "themeId": "30c6d409ffd4adbb8c006ce93b1527a1",
       "typeId": "ELC",
       "subjectId": "C1",
       "legislatorTypeId": "00",
@@ -83,57 +83,81 @@
       "candidates": [
         {
           "candNo": 5,
+          "candId": 209933,
           "name": "蔣萬安",
           "partyName": "中國國民黨",
+          "partyCode": 1,
           "partyColor": "#6B6BE4",
           "votes": 781312,
           "votePercent": 53.72,
-          "isElected": true
+          "isElected": true,
+          "birthYear": "1978",
+          "education": "博士"
         },
         {
           "candNo": 3,
+          "candId": 209931,
           "name": "沈伯洋",
           "partyName": "民主進步黨",
-          "partyColor": "#53A66F",
+          "partyCode": 16,
+          "partyColor": "#76BC89",
           "votes": 664586,
           "votePercent": 45.69,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1982",
+          "education": "博士"
         },
         {
           "candNo": 6,
+          "candId": 209934,
           "name": "唐新民",
           "partyName": "三勢團結促進聯盟",
+          "partyCode": 203,
           "partyColor": "#6B7280",
           "votes": 2911,
           "votePercent": 0.2,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1950",
+          "education": "博士"
         },
         {
           "candNo": 1,
+          "candId": 209929,
           "name": "郭璽",
           "partyName": "台灣麻將最大黨",
+          "partyCode": 379,
           "partyColor": "#6B7280",
           "votes": 2547,
           "votePercent": 0.18,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1958",
+          "education": "博士"
         },
         {
           "candNo": 4,
+          "candId": 209932,
           "name": "蕭文乾",
           "partyName": "臺灣SoR無法黨",
+          "partyCode": 366,
           "partyColor": "#6B7280",
           "votes": 2017,
           "votePercent": 0.14,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1974",
+          "education": "碩士"
         },
         {
           "candNo": 2,
+          "candId": 209930,
           "name": "林志成",
           "partyName": "無黨籍及未經政黨推薦",
+          "partyCode": 999,
           "partyColor": "#9D9D9D",
           "votes": 1035,
           "votePercent": 0.07,
-          "isElected": false
+          "isElected": false,
+          "birthYear": "1965",
+          "education": "碩士"
         }
       ],
       "bulletinUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
@@ -515,15 +539,15 @@
               "tier": "official"
             },
             {
-              "datasetId": "145823",
-              "title": "臺北市防災公園",
-              "publisher": "臺北市政府工務局公園路燈工程管理處",
-              "publishedDate": "2016-11-03",
+              "datasetId": "145603",
+              "title": "「臺北防災  立即go」防災手冊",
+              "publisher": "臺北市政府消防局",
+              "publishedDate": "2020-12-14",
               "updatedDate": "2026-10-13",
-              "format": "JSON",
-              "datasetUrl": "https://data.gov.tw/dataset/145823",
-              "downloadUrl": "https://parks.gov.taipei/parks/json/",
-              "description": "臺北市公園裡各項設施說明。",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/145603",
+              "downloadUrl": "https://data.taipei/api/dataset/fc5c9391-873e-4a34-9ba9-7350cabd1442/resource/be663c1f-fc3b-4b52-9941-ee57c8e4da66/download",
+              "description": "有鑑於日本東京發行的「東京防災」手冊，本局意識到要提升民眾對災害風險的認知，首先必需改善與民眾溝通的方式，故本局致力改進生硬無趣的宣導文宣，以消除溝通上的障礙為目標，採取最有效率的溝通方式，進而達成宣導效益。\n全國首創文青風「臺北防災 立即go」漫畫防災手冊，首度與畫家郭正宏先生合作，用一般民眾視角切入，實際到消防分隊模擬各種防災避災動作，以手繪漫畫圖像，視覺化傳達防災資訊，並搭配淺顯易懂的文字，讓民眾能以準確的方式學習防災知能，讓生硬的防救災知識，轉化為輕鬆易學的防災技能。",
               "matchMethod": "領域與關鍵字自動比對（領域：治安；比對關鍵字：防災）",
               "matchedKeywords": [
                 "防災"
@@ -605,8 +629,8 @@
         }
       ],
       "source": {
-        "label": "中央選舉委員會 115 年選舉計票資訊（臺北市）",
-        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/63000000000000000.html",
+        "label": "中央選舉委員會選舉資料庫 — 115年直轄市長選舉（臺北市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/30c6d409ffd4adbb8c006ce93b1527a1/C/00_000_00_000_0000.json",
         "tier": "official"
       }
     },
@@ -1253,15 +1277,15 @@
               "tier": "official"
             },
             {
-              "datasetId": "130969",
-              "title": "臺北市生育健康篩檢補助及健康服務概況",
-              "publisher": "臺北市政府主計處",
-              "publishedDate": "2020-10-13",
+              "datasetId": "121490",
+              "title": "臺北市低收入戶暨中低收入戶生育補助申請",
+              "publisher": "臺北市政府社會局",
+              "publishedDate": "2020-05-04",
               "updatedDate": "2026-10-13",
               "format": "CSV",
-              "datasetUrl": "https://data.gov.tw/dataset/130969",
-              "downloadUrl": "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=10400&kind=21&type=0&funid=a05041801&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1",
-              "description": "臺北市生育健康篩檢補助及健康服務概況時間數列統計資料",
+              "datasetUrl": "https://data.gov.tw/dataset/121490",
+              "downloadUrl": "https://data.taipei/api/dataset/40391121-1f09-4aff-8978-8a38aa65bf86/resource/67c2951e-4187-4e1e-8dce-174b11f6caf5/download",
+              "description": "低收入戶暨中低收入戶生育補助申請資料呈現於【社會局局網> 社會救助 > 健保及醫療補助】",
               "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：生育、補助）",
               "matchedKeywords": [
                 "生育",
@@ -1621,8 +1645,8 @@
       "endDate": "2030-12-25",
       "tier": "official",
       "source": {
-        "label": "中央選舉委員會 115 年選舉計票資訊（臺北市）",
-        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/63000000000000000.html",
+        "label": "中央選舉委員會選舉資料庫 — 115年直轄市長選舉（臺北市）",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/30c6d409ffd4adbb8c006ce93b1527a1/C/00_000_00_000_0000.json",
         "tier": "official"
       }
     },
@@ -1782,17 +1806,6 @@
       "description": "總預算歲出政事別預算比較總表（資本門）"
     },
     {
-      "datasetId": "132909",
-      "title": "臺北市總預算歲出政事別預算比較總表（經常門）",
-      "publisher": "臺北市政府主計處",
-      "publishedDate": "2020-11-13",
-      "updatedDate": "2026-10-13",
-      "format": "XML",
-      "datasetUrl": "https://data.gov.tw/dataset/132909",
-      "downloadUrl": "https://data.taipei/api/dataset/c9ab1063-20d7-418b-9b4b-3aa5a60e0395/resource/b2e5fc4c-f8bd-4ef0-9e82-c94b3ad06ce0/download",
-      "description": "總預算歲出政事別預算比較總表（經常門）"
-    },
-    {
       "datasetId": "121470",
       "title": "社會福利統計_臺北市政府社會局施政計畫",
       "publisher": "臺北市政府社會局",
@@ -1813,6 +1826,17 @@
       "datasetUrl": "https://data.gov.tw/dataset/132906",
       "downloadUrl": "https://data.taipei/api/dataset/4f7c9a76-ce18-4e44-a797-99cbcd408c12/resource/abc22f05-4eeb-4f4f-959b-9d40e7d02b4d/download",
       "description": "總預算歲出機關別預算比較總表（經常門）"
+    },
+    {
+      "datasetId": "132909",
+      "title": "臺北市總預算歲出政事別預算比較總表（經常門）",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-10-13",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132909",
+      "downloadUrl": "https://data.taipei/api/dataset/c9ab1063-20d7-418b-9b4b-3aa5a60e0395/resource/b2e5fc4c-f8bd-4ef0-9e82-c94b3ad06ce0/download",
+      "description": "總預算歲出政事別預算比較總表（經常門）"
     },
     {
       "datasetId": "132913",
@@ -1837,17 +1861,6 @@
       "description": "總預算歲入歲出簡明比較分析表（單位：新臺幣千元）"
     },
     {
-      "datasetId": "132905",
-      "title": "臺北市總預算歲出機關別預算比較總表（資本門）",
-      "publisher": "臺北市政府主計處",
-      "publishedDate": "2020-11-13",
-      "updatedDate": "2026-10-13",
-      "format": "XML",
-      "datasetUrl": "https://data.gov.tw/dataset/132905",
-      "downloadUrl": "https://data.taipei/api/dataset/220ff3ca-b4ad-49a9-b065-c7db91eee990/resource/2fc3c5a6-ab34-4cbc-b813-ec1eac68a3a7/download",
-      "description": "總預算歲出機關別預算比較總表（資本門）"
-    },
-    {
       "datasetId": "132919",
       "title": "臺北市總預算歲入歲出性質及餘絀簡明比較分析表",
       "publisher": "臺北市政府主計處",
@@ -1857,12 +1870,23 @@
       "datasetUrl": "https://data.gov.tw/dataset/132919",
       "downloadUrl": "https://data.taipei/api/dataset/adf85bb3-3a20-4a13-afaa-5b37f3b2a5bc/resource/c7fde04e-7a8c-4e52-a22b-dd314abbeba3/download",
       "description": "總預算歲入歲出性質及餘絀簡明比較分析表（單位：新臺幣千元）"
+    },
+    {
+      "datasetId": "132907",
+      "title": "臺北市總預算歲出機關別預算總表",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-10-13",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132907",
+      "downloadUrl": "https://data.taipei/api/dataset/5d3c107e-4c8e-469c-a094-e4ebb9b0945a/resource/7c57c08a-e949-471f-833b-3e28a78bd238/download",
+      "description": "總預算歲出機關別預算總表"
     }
   ],
   "sources": [
     {
-      "label": "中央選舉委員會 115 年選舉計票資訊（臺北市）",
-      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/63000000000000000.html",
+      "label": "中央選舉委員會選舉資料庫 — 115年直轄市長選舉（臺北市）",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/30c6d409ffd4adbb8c006ce93b1527a1/C/00_000_00_000_0000.json",
       "tier": "official"
     },
     {
@@ -1881,5 +1905,5 @@
       "tier": "third_party"
     }
   ],
-  "updatedAt": "2026-11-29T13:22:40Z"
+  "updatedAt": "2026-11-30T11:22:16Z"
 }

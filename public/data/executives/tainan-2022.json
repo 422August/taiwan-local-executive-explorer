@@ -344,23 +344,6 @@
           "tier": "official_bulletin",
           "governanceLinks": [
             {
-              "datasetId": "102769",
-              "title": "臺南市道路交通事故當事者區分統計",
-              "publisher": "臺南市政府警察局",
-              "publishedDate": "2019-05-28",
-              "updatedDate": "2026-08-31",
-              "format": "JSON",
-              "datasetUrl": "https://data.gov.tw/dataset/102769",
-              "downloadUrl": "https://soa.tainan.gov.tw/Api/Service/Get/39561b11-7eb0-4bf4-86be-0b5d3b8b2bd0",
-              "description": "統計臺南市道路交通事故當事者區分",
-              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通、道路）",
-              "matchedKeywords": [
-                "交通",
-                "道路"
-              ],
-              "tier": "official"
-            },
-            {
               "datasetId": "98278",
               "title": "臺南市道路交通事故原因傷亡統計",
               "publisher": "臺南市政府警察局",
@@ -370,6 +353,23 @@
               "datasetUrl": "https://data.gov.tw/dataset/98278",
               "downloadUrl": "https://soa.tainan.gov.tw/Api/Service/Get/ce09ae7b-25d6-4d85-91ab-0057c68f6e0b",
               "description": "統計臺南市道路交通事故原因傷亡",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通、道路）",
+              "matchedKeywords": [
+                "交通",
+                "道路"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "102769",
+              "title": "臺南市道路交通事故當事者區分統計",
+              "publisher": "臺南市政府警察局",
+              "publishedDate": "2019-05-28",
+              "updatedDate": "2026-08-31",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/102769",
+              "downloadUrl": "https://soa.tainan.gov.tw/Api/Service/Get/39561b11-7eb0-4bf4-86be-0b5d3b8b2bd0",
+              "description": "統計臺南市道路交通事故當事者區分",
               "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通、道路）",
               "matchedKeywords": [
                 "交通",
@@ -1737,5 +1737,5 @@
       "tier": "third_party"
     }
   ],
-  "updatedAt": "2026-11-29T13:22:40Z"
+  "updatedAt": "2026-11-30T11:22:16Z"
 }
