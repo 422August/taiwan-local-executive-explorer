@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { ArrowLeft } from 'lucide-react'
 import { Bar } from 'react-chartjs-2'
 import { getElectionsByYear, getExecutiveProfile } from '../services/dataClient'
 import { updatePageSeo } from '../utils/seo'
@@ -94,12 +95,28 @@ export function ComparePage() {
 
   return (
     <div className="space-y-7">
+      <div>
+        <Link
+          to="/"
+          className="inline-flex items-center gap-1.5 text-sm font-semibold text-stone-600 hover:text-[#111315] no-underline"
+        >
+          <ArrowLeft className="h-4 w-4" /> 返回全台總覽
+        </Link>
+      </div>
+
       <div className="rounded-2xl border border-[#E0DBD1] bg-white p-6 sm:p-8">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <h1 className="font-editorial text-2xl sm:text-3xl font-bold text-[#111315]">
-              {year} 年首長比較
+              {year} 年跨縣市首長比較
             </h1>
+            <p className="mt-1 text-sm text-stone-600">
+              點選下方縣市可並列比較至多 4 位首長（目前已選{' '}
+              <span className="tabular-nums font-semibold text-[#111315]">
+                {selectedSlugs.length}
+              </span>{' '}
+              / 4 位）。
+            </p>
           </div>
 
           <div className="inline-flex rounded-xl bg-[#F5F3EE] p-1 border border-[#E0DBD1] self-start">
@@ -126,12 +143,16 @@ export function ComparePage() {
                 key={item.profileSlug}
                 type="button"
                 onClick={() => toggleSlug(item.profileSlug)}
-                className={`rounded-full px-3 py-1 text-xs font-medium transition-colors cursor-pointer ${
+                className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-medium transition-colors cursor-pointer ${
                   active
                     ? 'bg-[#111315] text-white'
                     : 'bg-[#F5F3EE] text-stone-700 hover:bg-stone-200'
                 }`}
               >
+                <span
+                  className="h-2 w-2 rounded-full shrink-0"
+                  style={{ backgroundColor: item.partyColor || '#6B7280' }}
+                />
                 {item.cityName} · {item.name}
               </button>
             )

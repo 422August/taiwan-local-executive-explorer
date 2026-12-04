@@ -104,6 +104,19 @@ export function HomePage() {
     [currentYearEntries],
   )
 
+  const hasActiveFilters =
+    search.trim() !== '' ||
+    partyFilter !== '全部' ||
+    cityTypeFilter !== '全部' ||
+    sortBy !== 'default'
+
+  const resetFilters = () => {
+    setSearch('')
+    setPartyFilter('全部')
+    setCityTypeFilter('全部')
+    setSortBy('default')
+  }
+
   if (loading) {
     return (
       <div className="space-y-6">
@@ -141,6 +154,9 @@ export function HomePage() {
             <h1 className="font-editorial text-3xl sm:text-4xl font-bold text-[#111315]">
               {yearFilter} 縣市長選舉
             </h1>
+            <p className="mt-1.5 text-sm text-stone-600">
+              彙整全台 22 縣市當選得票、投票率、官方選舉公報政見與歷任經歷。
+            </p>
           </div>
 
           {/* Dynamic 4-Year Cycle Segmented Pill Switcher */}
@@ -284,10 +300,20 @@ export function HomePage() {
           </div>
         </div>
 
-        <div className="flex items-center justify-between lg:justify-end gap-2.5">
-          <span className="text-xs text-stone-500 tabular-nums">
+        <div className="flex flex-wrap items-center justify-between lg:justify-end gap-2.5">
+          <span className="text-xs text-stone-600 tabular-nums">
             {filtered.length} / {currentYearEntries.length} 縣市
           </span>
+
+          {hasActiveFilters && (
+            <button
+              type="button"
+              onClick={resetFilters}
+              className="rounded-xl border border-[#E0DBD1] bg-white px-3 py-2 text-xs font-semibold text-[#1B3B5A] hover:border-[#111315] transition-colors cursor-pointer"
+            >
+              重設篩選
+            </button>
+          )}
 
           <select
             aria-label="排序方式"
@@ -328,8 +354,17 @@ export function HomePage() {
 
       {/* Content: Cards or Data Table */}
       {filtered.length === 0 ? (
-        <div className="rounded-xl border border-[#E0DBD1] bg-white p-10 text-center text-sm text-stone-500">
-          無符合條件的資料
+        <div className="rounded-xl border border-[#E0DBD1] bg-white p-10 text-center space-y-3">
+          <p className="text-sm text-stone-600">無符合條件的縣市長資料</p>
+          {hasActiveFilters && (
+            <button
+              type="button"
+              onClick={resetFilters}
+              className="rounded-lg bg-[#111315] px-4 py-2 text-xs font-semibold text-white hover:bg-[#1B3B5A] transition-colors cursor-pointer"
+            >
+              清除所有篩選
+            </button>
+          )}
         </div>
       ) : viewMode === 'cards' ? (
         <section className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -356,8 +391,15 @@ export function HomePage() {
                 {filtered.map((entry) => (
                   <tr
                     key={`${entry.electionYear}-${entry.citySlug}`}
+                    tabIndex={0}
                     onClick={() => navigate(`/executive/${entry.profileSlug}?year=${entry.electionYear}`)}
-                    className="hover:bg-[#F5F3EE]/60 cursor-pointer transition-colors"
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault()
+                        navigate(`/executive/${entry.profileSlug}?year=${entry.electionYear}`)
+                      }
+                    }}
+                    className="hover:bg-[#F5F3EE]/70 cursor-pointer transition-colors"
                   >
                     <td className="py-3 px-4 font-semibold text-[#111315]">
                       {entry.cityName}
