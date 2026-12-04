@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { ArrowUpRight } from 'lucide-react'
 import type { ElectionCycleEntry } from '../types/executive'
 
 interface ExecutiveCardProps {
@@ -11,63 +12,36 @@ export function ExecutiveCard({ entry }: ExecutiveCardProps) {
   return (
     <Link
       to={`/executive/${entry.profileSlug}?year=${entry.electionYear}`}
-      className="card group flex flex-col justify-between p-5 no-underline text-inherit"
-      style={{
-        background: 'var(--bg)',
-        border: '1px solid var(--line)',
-        borderRadius: 'var(--r-md)',
-      }}
+      className="group flex flex-col justify-between rounded-xl border border-[#E0DBD1] bg-white p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#111315] hover:shadow-md no-underline text-inherit"
     >
       <div>
         <div className="flex items-start gap-4">
-          <div
-            className="h-16 w-16 shrink-0 overflow-hidden"
-            style={{
-              borderRadius: 'var(--r-sm)',
-              border: '1px solid var(--line)',
-              background: 'var(--surface)',
-            }}
-          >
-            {entry.photoUrl ? (
-              <img
-                src={entry.photoUrl}
-                alt={entry.name}
-                loading="lazy"
-                className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
-              />
-            ) : (
-              <div
-                className="flex h-full w-full items-center justify-center font-editorial text-xl"
-                style={{ color: 'var(--muted)' }}
-              >
-                {entry.name.slice(0, 1)}
-              </div>
-            )}
-          </div>
+          {entry.photoUrl ? (
+            <img
+              src={entry.photoUrl}
+              alt={entry.name}
+              loading="lazy"
+              className="h-20 w-20 shrink-0 rounded-xl object-cover object-top border border-[#E0DBD1] bg-stone-100"
+            />
+          ) : (
+            <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-xl border border-[#E0DBD1] bg-stone-100 font-editorial text-2xl font-bold text-stone-500">
+              {entry.name.slice(0, 1)}
+            </div>
+          )}
 
           <div className="min-w-0 flex-1">
             <div className="flex items-center justify-between gap-2">
-              <span className="t-label" style={{ color: 'var(--muted)' }}>
+              <span className="text-xs font-semibold tracking-wider text-stone-500">
                 {entry.cityName} · {entry.cityType === '直轄市' ? '直轄市' : '縣市'}
               </span>
-              <svg
-                className="m-arrow shrink-0"
-                viewBox="0 0 12 12"
-                width="12"
-                height="12"
-                aria-hidden="true"
-                style={{ color: 'var(--muted)' }}
-              >
-                <path className="m-arrow__stem" d="M1 6h8" stroke="currentColor" fill="none" />
-                <path className="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5" stroke="currentColor" fill="none" />
-              </svg>
+              <ArrowUpRight className="h-4 w-4 shrink-0 text-stone-300 transition-colors group-hover:text-[#111315]" />
             </div>
 
-            <h3 className="mt-1 t-card truncate" style={{ color: 'var(--ink)' }}>
+            <h2 className="mt-0.5 font-editorial text-2xl font-bold text-[#111315] truncate group-hover:text-[#1B3B5A]">
               {entry.name}
-            </h3>
+            </h2>
 
-            <div className="mt-1.5 inline-flex items-center gap-1.5 t-label" style={{ color: 'var(--muted)' }}>
+            <div className="mt-1.5 inline-flex items-center gap-1.5 rounded-full bg-stone-100 px-2.5 py-0.5 text-xs font-medium text-stone-700">
               <span
                 className="h-2 w-2 rounded-full shrink-0"
                 style={{ backgroundColor: entry.partyColor || '#6B7280' }}
@@ -77,47 +51,56 @@ export function ExecutiveCard({ entry }: ExecutiveCardProps) {
           </div>
         </div>
 
-        <div className="mt-4 pt-3" style={{ borderTop: '1px solid var(--line)' }}>
+        <div className="mt-5 pt-4 border-t border-stone-100">
           <div className="flex items-baseline justify-between gap-2">
             <div>
-              <div className="t-label" style={{ color: 'var(--muted)' }}>
+              <div className="text-[11px] font-medium text-stone-500">
                 {entry.electionYear} 年當選得票
               </div>
-              <div className="tabular-nums text-base font-medium" style={{ color: 'var(--ink)' }}>
-                {entry.votes.toLocaleString('zh-TW')} 票
+              <div className="tabular-nums text-lg font-bold text-[#111315]">
+                {entry.votes.toLocaleString('zh-TW')}
+                <span className="ml-1 text-xs font-normal text-stone-500">票</span>
               </div>
             </div>
             <div className="text-right">
-              <div className="t-label" style={{ color: 'var(--muted)' }}>
-                得票率
-              </div>
-              <div className="tabular-nums text-xl font-medium" style={{ color: 'var(--accent)' }}>
-                {entry.votePercent.toFixed(2)}%
+              <div className="text-[11px] font-medium text-stone-500">得票率</div>
+              <div className="tabular-nums text-2xl font-bold tracking-tight text-[#111315]">
+                {entry.votePercent.toFixed(2)}
+                <span className="text-sm font-semibold text-stone-500">%</span>
               </div>
             </div>
           </div>
 
-          <div
-            className="mt-2.5 h-1.5 w-full overflow-hidden rounded-full"
-            style={{ background: 'var(--surface)' }}
-          >
+          <div className="mt-2.5 h-1.5 w-full rounded-full bg-stone-100 overflow-hidden">
             <div
               className="h-full rounded-full transition-all duration-300"
               style={{
                 width: `${Math.min(100, entry.votePercent)}%`,
-                backgroundColor: entry.partyColor || 'var(--accent)',
+                backgroundColor: entry.partyColor || '#1B3B5A',
               }}
             />
           </div>
+
+          <div className="mt-3 flex items-center justify-between text-xs text-stone-500 tabular-nums">
+            <span>
+              任期 {entry.termStart.slice(0, 4)}–{entry.termEnd.slice(0, 4)}
+            </span>
+            {entry.turnoutPercent !== null && (
+              <span>投票率 {entry.turnoutPercent.toFixed(1)}%</span>
+            )}
+          </div>
+
+          {entry.termNote && (
+            <p className="mt-2 rounded-md bg-amber-50/80 px-2.5 py-1.5 text-[11px] text-amber-900 border border-amber-200/80 line-clamp-2">
+              {entry.termNote}
+            </p>
+          )}
         </div>
       </div>
 
-      <div
-        className="mt-3 pt-2.5 flex items-center justify-between t-label"
-        style={{ borderTop: '1px solid var(--line)', color: 'var(--muted)' }}
-      >
+      <div className="mt-4 pt-3 border-t border-stone-100 flex items-center justify-between text-xs text-stone-500">
         <span>{entry.electionCount} 屆參選紀錄</span>
-        <span style={{ color: 'var(--ink)' }}>
+        <span className="font-medium text-stone-700">
           {entry.policyCount > 0
             ? `${entry.policyCount} 項政見`
             : entry.hasBulletin

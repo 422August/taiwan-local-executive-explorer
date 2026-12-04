@@ -65,6 +65,10 @@ export function ComparePage() {
     })
   }
 
+  if (loading) {
+    return <div className="h-64 rounded-2xl bg-stone-200/70 animate-pulse" />
+  }
+
   const yrNum = Number(year)
   const raceForYear = (p: ExecutiveProfile) =>
     p.elections.find((r) => r.electionYear === yrNum && (r.subjectId === 'C1' || r.subjectId === 'C2')) ??
@@ -76,233 +80,177 @@ export function ComparePage() {
       {
         label: `${year} 當選得票率 (%)`,
         data: profiles.map((p) => raceForYear(p)?.votePercent ?? 0),
-        backgroundColor: '#dafa9c',
+        backgroundColor: '#1B3B5A',
         borderRadius: 6,
       },
       {
         label: `${year} 選區投票率 (%)`,
         data: profiles.map((p) => raceForYear(p)?.turnoutPercent ?? 0),
-        backgroundColor: '#8f8f8f',
+        backgroundColor: '#D97706',
         borderRadius: 6,
       },
     ],
   }
 
   return (
-    <section className="section" style={{ '--h': 2 } as React.CSSProperties} aria-labelledby="compare-h">
-      <div className="wrap space-y-6">
-        <div
-          className="p-6 sm:p-8"
-          style={{
-            background: 'var(--surface)',
-            border: '1px solid var(--line)',
-            borderRadius: 'var(--r-lg)',
-          }}
-        >
-          <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-            <div>
-              <Link to="/" className="link t-label" style={{ color: 'var(--muted)' }}>
-                ← 返回全台總覽
-              </Link>
-              <h1 id="compare-h" className="mt-2 t-h2" style={{ color: 'var(--ink)' }}>
-                {year} 年跨縣市首長比較
-              </h1>
-            </div>
-
-            <div
-              className="inline-flex rounded-xl p-1 self-start"
-              style={{ background: 'var(--bg)', border: '1px solid var(--line)' }}
-            >
-              {availableYears.map((y) => (
-                <button
-                  key={y}
-                  type="button"
-                  onClick={() => setYear(y)}
-                  className="tabular-nums rounded-lg px-3.5 py-1.5 text-sm font-medium transition-colors cursor-pointer"
-                  style={{
-                    background: year === y ? 'var(--accent)' : 'transparent',
-                    color: year === y ? 'var(--accent-ink)' : 'var(--muted)',
-                  }}
-                >
-                  {y}
-                </button>
-              ))}
-            </div>
+    <div className="space-y-7">
+      <div className="rounded-2xl border border-[#E0DBD1] bg-white p-6 sm:p-8">
+        <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <h1 className="font-editorial text-2xl sm:text-3xl font-bold text-[#111315]">
+              {year} 年首長比較
+            </h1>
           </div>
 
-          <div
-            className="mt-5 pt-5 flex flex-wrap gap-1.5"
-            style={{ borderTop: '1px solid var(--line)' }}
-          >
-            {loading ? (
-              <span className="t-small" style={{ color: 'var(--muted)' }}>
-                載入縣市名單中…
-              </span>
-            ) : (
-              entries.map((item) => {
-                const active = selectedSlugs.includes(item.profileSlug)
-                return (
-                  <button
-                    key={item.profileSlug}
-                    type="button"
-                    onClick={() => toggleSlug(item.profileSlug)}
-                    className="rounded-full px-3 py-1 text-sm font-medium transition-colors cursor-pointer"
-                    style={{
-                      background: active ? 'var(--ink)' : 'var(--bg)',
-                      color: active ? 'var(--bg)' : 'var(--muted)',
-                      border: '1px solid var(--line)',
-                    }}
-                  >
-                    {item.cityName} · {item.name}
-                  </button>
-                )
-              })
-            )}
+          <div className="inline-flex rounded-xl bg-[#F5F3EE] p-1 border border-[#E0DBD1] self-start">
+            {availableYears.map((y) => (
+              <button
+                key={y}
+                type="button"
+                onClick={() => setYear(y)}
+                className={`tabular-nums rounded-lg px-3.5 py-1.5 text-sm font-semibold transition-colors cursor-pointer ${
+                  year === y ? 'bg-[#111315] text-white' : 'text-stone-600 hover:text-[#111315]'
+                }`}
+              >
+                {y}
+              </button>
+            ))}
           </div>
         </div>
 
-        {profiles.length > 0 && (
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
-            <div
-              className="lg:col-span-5 p-6"
-              style={{
-                background: 'var(--surface)',
-                border: '1px solid var(--line)',
-                borderRadius: 'var(--r-lg)',
-              }}
-            >
-              <h2 className="t-card mb-4" style={{ color: 'var(--ink)' }}>
-                {year} 年得票率與投票率比較
-              </h2>
-              <div className="h-64">
-                <Bar
-                  data={chartData}
-                  options={{
-                    responsive: true,
-                    maintainAspectRatio: false,
-                    plugins: {
-                      legend: {
-                        position: 'bottom',
-                        labels: { color: '#ffffff' },
-                      },
-                    },
-                    scales: {
-                      y: {
-                        min: 0,
-                        max: 100,
-                        ticks: { color: '#8f8f8f' },
-                        grid: { color: 'rgba(255,255,255,0.1)' },
-                        border: { display: false },
-                      },
-                      x: {
-                        ticks: { color: '#ffffff' },
-                        grid: { display: false },
-                        border: { display: false },
-                      },
-                    },
-                  }}
-                />
-              </div>
-            </div>
+        <div className="mt-5 pt-5 border-t border-stone-100 flex flex-wrap gap-1.5">
+          {entries.map((item) => {
+            const active = selectedSlugs.includes(item.profileSlug)
+            return (
+              <button
+                key={item.profileSlug}
+                type="button"
+                onClick={() => toggleSlug(item.profileSlug)}
+                className={`rounded-full px-3 py-1 text-xs font-medium transition-colors cursor-pointer ${
+                  active
+                    ? 'bg-[#111315] text-white'
+                    : 'bg-[#F5F3EE] text-stone-700 hover:bg-stone-200'
+                }`}
+              >
+                {item.cityName} · {item.name}
+              </button>
+            )
+          })}
+        </div>
+      </div>
 
-            <div
-              className="lg:col-span-7 overflow-x-auto"
-              style={{
-                background: 'var(--surface)',
-                border: '1px solid var(--line)',
-                borderRadius: 'var(--r-lg)',
-              }}
-            >
-              <table className="w-full text-left text-sm">
-                <thead style={{ borderBottom: '1px solid var(--line)', color: 'var(--muted)' }}>
-                  <tr>
-                    <th className="py-3.5 px-4 font-medium">比較項目</th>
-                    {profiles.map((p) => (
-                      <th key={p.slug} className="py-3.5 px-4">
-                        <Link
-                          to={`/executive/${p.slug}?year=${year}`}
-                          className="link inline-flex items-center gap-2 font-editorial text-base"
-                          style={{ color: 'var(--ink)' }}
-                        >
-                          {p.photoUrl && (
-                            <img
-                              src={p.photoUrl}
-                              alt={p.name}
-                              className="h-7 w-7 rounded-full object-cover object-top"
-                              style={{ border: '1px solid var(--line)' }}
-                            />
-                          )}
-                          <span>
-                            {p.cityName} · {p.name}
-                          </span>
-                        </Link>
-                      </th>
-                    ))}
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr style={{ borderBottom: '1px solid var(--line)' }}>
-                    <td className="py-3 px-4" style={{ color: 'var(--muted)' }}>所屬政黨</td>
-                    {profiles.map((p) => (
-                      <td key={p.slug} className="py-3 px-4">{p.partyName}</td>
-                    ))}
-                  </tr>
-                  <tr style={{ borderBottom: '1px solid var(--line)' }}>
-                    <td className="py-3 px-4" style={{ color: 'var(--muted)' }}>{year} 當選票數</td>
-                    {profiles.map((p) => (
-                      <td key={p.slug} className="py-3 px-4 tabular-nums font-medium">
-                        {(raceForYear(p)?.votes ?? 0).toLocaleString('zh-TW')} 票
-                      </td>
-                    ))}
-                  </tr>
-                  <tr style={{ borderBottom: '1px solid var(--line)' }}>
-                    <td className="py-3 px-4" style={{ color: 'var(--muted)' }}>{year} 得票率 / 投票率</td>
-                    {profiles.map((p) => {
-                      const r = raceForYear(p)
-                      return (
-                        <td key={p.slug} className="py-3 px-4 tabular-nums">
-                          {r ? `${r.votePercent.toFixed(2)}% / ${r.turnoutPercent?.toFixed(2) ?? '—'}%` : '—'}
-                        </td>
-                      )
-                    })}
-                  </tr>
-                  <tr style={{ borderBottom: '1px solid var(--line)' }}>
-                    <td className="py-3 px-4" style={{ color: 'var(--muted)' }}>{year} 政見數</td>
-                    {profiles.map((p) => {
-                      const pols = raceForYear(p)?.policies ?? []
-                      return (
-                        <td key={p.slug} className="py-3 px-4 font-medium">
-                          {pols.length > 0 ? `${pols.length} 項` : '—'}
-                        </td>
-                      )
-                    })}
-                  </tr>
-                  <tr style={{ borderBottom: '1px solid var(--line)' }}>
-                    <td className="py-3 px-4" style={{ color: 'var(--muted)' }}>{year} 涵蓋政見領域</td>
-                    {profiles.map((p) => {
-                      const pols = raceForYear(p)?.policies ?? []
-                      const cats = POLICY_CATEGORIES.filter((c) => pols.some((pol) => pol.category === c))
-                      return (
-                        <td key={p.slug} className="py-3 px-4 text-sm" style={{ color: 'var(--muted)' }}>
-                          {cats.length ? cats.join('、') : '—'}
-                        </td>
-                      )
-                    })}
-                  </tr>
-                  <tr>
-                    <td className="py-3 px-4" style={{ color: 'var(--muted)' }}>政府開放平台資料集</td>
-                    {profiles.map((p) => (
-                      <td key={p.slug} className="py-3 px-4 tabular-nums">
-                        {p.officialDocCount} 筆
-                      </td>
-                    ))}
-                  </tr>
-                </tbody>
-              </table>
+      {profiles.length > 0 && (
+        <>
+          <div className="rounded-xl border border-[#E0DBD1] bg-white p-6">
+            <h2 className="text-sm font-semibold text-[#111315] mb-4">
+              {year} 年得票率與選區投票率比較
+            </h2>
+            <div className="h-64">
+              <Bar
+                data={chartData}
+                options={{
+                  responsive: true,
+                  maintainAspectRatio: false,
+                  plugins: {
+                    legend: { position: 'bottom' },
+                  },
+                  scales: {
+                    y: { min: 0, max: 100, grid: { color: '#ECE7DD' }, border: { display: false } },
+                    x: { grid: { display: false }, border: { display: false } },
+                  },
+                }}
+              />
             </div>
           </div>
-        )}
-      </div>
-    </section>
+
+          <div className="rounded-xl border border-[#E0DBD1] bg-white overflow-x-auto">
+            <table className="w-full text-left text-sm">
+              <thead className="bg-[#F5F3EE] border-b border-[#E0DBD1] text-xs font-semibold text-stone-600">
+                <tr>
+                  <th className="py-3.5 px-4">比較項目</th>
+                  {profiles.map((p) => (
+                    <th key={p.slug} className="py-3.5 px-4">
+                      <Link
+                        to={`/executive/${p.slug}?year=${year}`}
+                        className="inline-flex items-center gap-2 font-editorial text-base font-bold text-[#111315] hover:text-[#1B3B5A] hover:underline"
+                      >
+                        {p.photoUrl && (
+                          <img
+                            src={p.photoUrl}
+                            alt={p.name}
+                            className="h-7 w-7 rounded-full object-cover object-top border border-[#E0DBD1]"
+                          />
+                        )}
+                        <span>
+                          {p.cityName} · {p.name}
+                        </span>
+                      </Link>
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-stone-100">
+                <tr>
+                  <td className="py-3 px-4 text-stone-500">所屬政黨</td>
+                  {profiles.map((p) => (
+                    <td key={p.slug} className="py-3 px-4">{p.partyName}</td>
+                  ))}
+                </tr>
+                <tr>
+                  <td className="py-3 px-4 text-stone-500">{year} 當選票數</td>
+                  {profiles.map((p) => (
+                    <td key={p.slug} className="py-3 px-4 tabular-nums font-bold">
+                      {(raceForYear(p)?.votes ?? 0).toLocaleString('zh-TW')} 票
+                    </td>
+                  ))}
+                </tr>
+                <tr>
+                  <td className="py-3 px-4 text-stone-500">{year} 得票率 / 投票率</td>
+                  {profiles.map((p) => {
+                    const r = raceForYear(p)
+                    return (
+                      <td key={p.slug} className="py-3 px-4 tabular-nums">
+                        {r ? `${r.votePercent.toFixed(2)}% / ${r.turnoutPercent?.toFixed(2) ?? '—'}%` : '—'}
+                      </td>
+                    )
+                  })}
+                </tr>
+                <tr>
+                  <td className="py-3 px-4 text-stone-500">{year} 政見數</td>
+                  {profiles.map((p) => {
+                    const pols = raceForYear(p)?.policies ?? []
+                    return (
+                      <td key={p.slug} className="py-3 px-4 font-medium">
+                        {pols.length > 0 ? `${pols.length} 項` : '—'}
+                      </td>
+                    )
+                  })}
+                </tr>
+                <tr>
+                  <td className="py-3 px-4 text-stone-500">{year} 涵蓋政見領域</td>
+                  {profiles.map((p) => {
+                    const pols = raceForYear(p)?.policies ?? []
+                    const cats = POLICY_CATEGORIES.filter((c) => pols.some((pol) => pol.category === c))
+                    return (
+                      <td key={p.slug} className="py-3 px-4 text-xs text-stone-700">
+                        {cats.length ? cats.join('、') : '—'}
+                      </td>
+                    )
+                  })}
+                </tr>
+                <tr>
+                  <td className="py-3 px-4 text-stone-500">政府開放平台資料集</td>
+                  {profiles.map((p) => (
+                    <td key={p.slug} className="py-3 px-4 tabular-nums">
+                      {p.officialDocCount} 筆
+                    </td>
+                  ))}
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </>
+      )}
+    </div>
   )
 }
