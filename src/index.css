@@ -2,19 +2,123 @@
 
 @layer base {
   body {
-    font-family: "Noto Sans TC", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    background-color: #f5f3ee;
-    color: #111315;
+    font-family: var(--font-text);
+    background-color: var(--bg);
+    color: var(--ink);
     margin: 0;
   }
 
   h1, h2, h3, .font-editorial {
-    font-family: "Noto Serif TC", "Noto Sans TC", serif;
-    letter-spacing: -0.015em;
+    font-family: var(--font-display);
+    font-weight: var(--display-weight, 400);
+    letter-spacing: var(--display-tracking, -0.03em);
   }
 }
 
 .tabular-nums {
-  font-family: "Inter", "Noto Sans TC", sans-serif;
+  font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
+}
+
+/* Explorer App Frame inside #overview */
+#overview .wrap {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.app.ui {
+  display: grid;
+  grid-template-columns: minmax(0, 4.5fr) minmax(0, 7.5fr);
+  margin-top: var(--s-5);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  flex: 1;
+  min-height: 0;
+}
+
+.app > .app__pane {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.app > .app__pane + .app__pane {
+  border-left: 1px solid var(--line);
+}
+
+.app__scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+@media (max-width: 1023px) {
+  .app.ui {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+  .app > .app__pane--list {
+    max-height: 290px;
+  }
+  .app > .app__pane + .app__pane {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+}
+
+@media (max-width: 639px) {
+  .app > .app__pane--list {
+    max-height: 230px;
+  }
+}
+
+/* Pinned chapters custom visual frames */
+#chapters .mo-pc__visual {
+  background: var(--p-surface);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--r-lg);
+  padding: var(--s-6);
+  color: var(--p-ink);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  min-height: 360px;
+}
+
+/* Close wordmark sizing */
+.close__wordmark {
+  font-family: var(--font-display);
+  font-weight: var(--display-weight, 400);
+  letter-spacing: var(--display-tracking-xl, -0.04em);
+  line-height: 0.92;
+  font-size: clamp(44px, 9.5vw, 136px);
+  color: var(--ink);
+  margin-top: var(--s-6);
+  user-select: none;
+}
+
+/* Hero visual panel */
+.hero__panel {
+  width: 100%;
+  height: 100%;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  padding: var(--s-6);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--s-5);
+  overflow: hidden;
+}
+
+/* Diagram panel */
+#sources .panel {
+  --p-h: 360px;
 }
