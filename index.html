@@ -3,11 +3,72 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>台灣地方首長選舉資料｜2014–2026 縣市長得票、選舉公報與政見</title>
     <meta
       name="description"
-      content="台灣地方首長資料探索平台：整合 2014–2026 中選會選舉結果、官方選舉公報政見、政治經歷與政府公開施政資訊。"
+      content="收錄 2014 至 2026 年台灣 22 縣市長選舉得票數、得票率、投票率、官方選舉公報政見與歷年經歷，支援跨縣市比較與篩選。"
     />
-    <title>台灣地方首長資料探索 | Taiwan Local Executive Explorer</title>
+    <meta
+      name="keywords"
+      content="台灣地方首長,縣市長選舉,九合一選舉,選舉公報,候選人政見,得票率,投票率,中選會,六都首長,2026縣市長,2022縣市長"
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#111315" />
+
+    <!-- Icons -->
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:site_name" content="台灣地方首長選舉資料" />
+    <meta property="og:title" content="台灣地方首長選舉資料｜2014–2026 縣市長得票、選舉公報與政見" />
+    <meta
+      property="og:description"
+      content="收錄 2014 至 2026 年台灣 22 縣市長選舉得票數、得票率、投票率、官方選舉公報政見與歷年經歷，支援跨縣市比較與篩選。"
+    />
+    <meta property="og:image" content="./og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="台灣地方首長選舉資料" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="台灣地方首長選舉資料｜2014–2026 縣市長得票、選舉公報與政見" />
+    <meta
+      name="twitter:description"
+      content="收錄 2014 至 2026 年台灣 22 縣市長選舉得票數、得票率、投票率、官方選舉公報政見與歷年經歷。"
+    />
+    <meta name="twitter:image" content="./og-image.png" />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "name": "台灣地方首長選舉與政見資料（2014–2026）",
+        "description": "整理 2014 至 2026 年台灣 22 縣市（六都與十六縣市）地方首長選舉結果、官方選舉公報政見、經歷與政府公開施政資料。",
+        "inLanguage": "zh-Hant-TW",
+        "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+        "spatialCoverage": {
+          "@type": "Place",
+          "name": "臺灣"
+        },
+        "temporalCoverage": "2014/2026",
+        "keywords": [
+          "台灣地方首長",
+          "縣市長選舉",
+          "九合一選舉",
+          "選舉公報",
+          "政見",
+          "中選會"
+        ]
+      }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -17,6 +78,12 @@
   </head>
   <body class="bg-[#F5F3EE] text-[#111315] antialiased selection:bg-[#1B3B5A]/15 selection:text-[#111315]">
     <div id="root"></div>
+    <noscript>
+      <main style="max-width: 720px; margin: 40px auto; padding: 0 16px; font-family: sans-serif;">
+        <h1>台灣地方首長選舉資料（2014–2026）</h1>
+        <p>收錄台灣 22 縣市長選舉得票數、得票率、投票率、官方選舉公報政見與經歷，請開啟 JavaScript 以瀏覽完整互動頁面。</p>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

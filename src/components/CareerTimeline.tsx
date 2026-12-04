@@ -9,7 +9,7 @@ export function CareerTimeline({ items }: CareerTimelineProps) {
   if (!items.length) {
     return (
       <div className="rounded-xl border border-[#E0DBD1] bg-white p-5 text-sm text-stone-500">
-        沒有
+        尚無公開經歷
       </div>
     )
   }

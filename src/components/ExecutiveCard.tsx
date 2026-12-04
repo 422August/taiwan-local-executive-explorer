@@ -105,7 +105,7 @@ export function ExecutiveCard({ entry }: ExecutiveCardProps) {
             ? `${entry.policyCount} 項政見`
             : entry.hasBulletin
               ? '附公報原件'
-              : '無公報資料'}
+              : '—'}
         </span>
       </div>
     </Link>

@@ -7,6 +7,7 @@ import { ElectionChart } from '../components/ElectionChart'
 import { CareerTimeline } from '../components/CareerTimeline'
 import { PolicySection } from '../components/PolicySection'
 import { PolicyGovernanceLinks } from '../components/PolicyGovernanceLinks'
+import { updatePageSeo } from '../utils/seo'
 
 export function ExecutiveDetailPage() {
   const { slug } = useParams<{ slug: string }>()
@@ -25,6 +26,10 @@ export function ExecutiveDetailPage() {
     getExecutiveProfile(slug)
       .then((data) => {
         setProfile(data)
+        updatePageSeo(
+          `${data.name}｜${data.cityName}${data.title.replace(data.cityName, '')}選舉與政見`,
+          `${data.name}（${data.partyName}）歷次選舉得票、官方選舉公報政見與公開經歷。`,
+        )
         if (requestedYear > 0) {
           const matchIdx = data.elections.findIndex(
             (r) =>
@@ -148,11 +153,9 @@ export function ExecutiveDetailPage() {
               </div>
             )}
 
-            <div className="flex flex-wrap items-center gap-2">
-              {profile.socialLinks.length === 0 ? (
-                <span className="text-xs text-stone-400">公開社群連結：沒有</span>
-              ) : (
-                profile.socialLinks.map((s) => (
+            {profile.socialLinks.length > 0 && (
+              <div className="flex flex-wrap items-center gap-2">
+                {profile.socialLinks.map((s) => (
                   <a
                     key={`${s.platform}-${s.url}`}
                     href={s.url}
@@ -162,9 +165,9 @@ export function ExecutiveDetailPage() {
                   >
                     {s.label} <ExternalLink className="h-3 w-3 text-stone-400" />
                   </a>
-                ))
-              )}
-            </div>
+                ))}
+              </div>
+            )}
           </div>
         </div>
       </section>
@@ -172,9 +175,6 @@ export function ExecutiveDetailPage() {
       {/* Sticky Election Switcher */}
       <div className="sticky top-16 z-20 -mx-4 px-4 sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8 bg-[#F5F3EE]/95 backdrop-blur-md border-b border-[#E0DBD1] py-3">
         <div className="flex items-center gap-2 overflow-x-auto pb-1 sm:pb-0">
-          <span className="text-xs font-semibold text-stone-500 shrink-0 mr-1">
-            切換選舉紀錄：
-          </span>
           {profile.elections.map((race, idx) => {
             const active = idx === selectedRaceIdx
             return (
@@ -208,8 +208,7 @@ export function ExecutiveDetailPage() {
                     {selectedRace.electionName}
                   </h2>
                   <p className="text-xs text-stone-500 mt-0.5 tabular-nums">
-                    投票日期：{selectedRace.voteDate} · 選舉區：{selectedRace.constituency} · 參選職務：
-                    {selectedRace.office}
+                    {selectedRace.voteDate} · {selectedRace.constituency} · {selectedRace.office}
                   </p>
                 </div>
                 <span
@@ -368,7 +367,7 @@ export function ExecutiveDetailPage() {
             <section className="space-y-4">
               <div className="border-t-2 border-[#111315] pt-4">
                 <h2 className="font-editorial text-2xl font-bold text-[#111315]">
-                  選舉公報與政策政見
+                  選舉公報與政見
                 </h2>
               </div>
               <PolicySection race={selectedRace} />
@@ -380,7 +379,7 @@ export function ExecutiveDetailPage() {
             <section className="space-y-4">
               <div className="border-t-2 border-[#111315] pt-4">
                 <h2 className="font-editorial text-2xl font-bold text-[#111315]">
-                  政見與公開施政資訊關聯
+                  施政資料關聯
                 </h2>
               </div>
               <PolicyGovernanceLinks
@@ -396,7 +395,7 @@ export function ExecutiveDetailPage() {
         <aside className="lg:col-span-4 lg:sticky lg:top-32 space-y-4">
           <div className="border-t-2 border-[#111315] pt-4">
             <h2 className="font-editorial text-xl font-bold text-[#111315]">
-              政治與公共經歷
+              經歷
             </h2>
           </div>
           <CareerTimeline items={profile.career} />

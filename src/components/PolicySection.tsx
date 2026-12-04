@@ -34,11 +34,8 @@ export function PolicySection({ race }: PolicySectionProps) {
       <div className="rounded-xl border border-[#E0DBD1] bg-white p-5">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <div className="text-xs font-semibold uppercase tracking-wider text-[#1B3B5A]">
-              {race.electionYear} 年選舉公報
-            </div>
-            <h3 className="mt-0.5 font-editorial text-lg sm:text-xl font-bold text-[#111315]">
-              {race.electionYear} 年 {race.electionName}（{race.office}）選舉公報與政見
+            <h3 className="font-editorial text-lg sm:text-xl font-bold text-[#111315]">
+              {race.electionYear} 年選舉公報（{race.office}）
             </h3>
           </div>
 
@@ -82,9 +79,8 @@ export function PolicySection({ race }: PolicySectionProps) {
       </div>
 
       {policies.length === 0 ? (
-        <div className="rounded-xl border border-[#E0DBD1] bg-white p-5 space-y-4">
-          <div className="text-sm font-semibold text-[#111315]">沒有</div>
-          {race.bulletinCropImage && !showBulletinCrop && (
+        race.bulletinCropImage && !showBulletinCrop ? (
+          <div className="rounded-xl border border-[#E0DBD1] bg-white p-5">
             <img
               src={`./${race.bulletinCropImage}`}
               alt={`${race.electionYear} 年${race.constituency}官方選舉公報`}
@@ -92,8 +88,12 @@ export function PolicySection({ race }: PolicySectionProps) {
               className="max-w-full rounded-lg border border-[#E0DBD1] bg-white cursor-zoom-in"
               title="點擊放大檢視"
             />
-          )}
-        </div>
+          </div>
+        ) : !race.bulletinCropImage ? (
+          <div className="rounded-xl border border-[#E0DBD1] bg-white p-5 text-sm text-stone-500">
+            尚無政見資料
+          </div>
+        ) : null
       ) : (
         <>
           <div className="flex flex-wrap gap-1.5">
@@ -131,7 +131,7 @@ export function PolicySection({ race }: PolicySectionProps) {
 
           {filtered.length === 0 ? (
             <div className="rounded-xl border border-[#E0DBD1] bg-white p-5 text-sm text-stone-500">
-              沒有
+              此分類無政見
             </div>
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">

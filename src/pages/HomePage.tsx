@@ -4,6 +4,7 @@ import { Search, LayoutGrid, Table as TableIcon, X } from 'lucide-react'
 import { getElectionsByYear } from '../services/dataClient'
 import type { ElectionsByYear } from '../types/executive'
 import { ExecutiveCard } from '../components/ExecutiveCard'
+import { updatePageSeo } from '../utils/seo'
 
 type SortKey = 'default' | 'votes_desc' | 'percent_desc' | 'turnout_desc'
 type ViewMode = 'cards' | 'table'
@@ -44,6 +45,13 @@ export function HomePage() {
   useEffect(() => {
     void loadData()
   }, [])
+
+  useEffect(() => {
+    updatePageSeo(
+      `${yearFilter} 縣市長選舉｜台灣地方首長選舉資料`,
+      `${yearFilter} 年台灣 22 縣市長選舉得票數、得票率、投票率與官方選舉公報政見紀錄。`,
+    )
+  }, [yearFilter])
 
   const currentYearEntries = useMemo(() => byYear[yearFilter] ?? [], [byYear, yearFilter])
 
@@ -130,11 +138,8 @@ export function HomePage() {
       <section className="rounded-2xl border border-[#E0DBD1] bg-white p-6 sm:p-8">
         <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <div className="text-xs font-semibold uppercase tracking-widest text-[#1B3B5A]">
-              四年一屆地方公職人員選舉
-            </div>
-            <h1 className="mt-1 font-editorial text-3xl sm:text-4xl font-bold text-[#111315]">
-              {yearFilter} 地方首長選舉總覽
+            <h1 className="font-editorial text-3xl sm:text-4xl font-bold text-[#111315]">
+              {yearFilter} 縣市長選舉
             </h1>
           </div>
 
@@ -324,7 +329,7 @@ export function HomePage() {
       {/* Content: Cards or Data Table */}
       {filtered.length === 0 ? (
         <div className="rounded-xl border border-[#E0DBD1] bg-white p-10 text-center text-sm text-stone-500">
-          找不到符合條件的首長資料。
+          無符合條件的資料
         </div>
       ) : viewMode === 'cards' ? (
         <section className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -392,7 +397,7 @@ export function HomePage() {
                       {entry.turnoutPercent !== null ? `${entry.turnoutPercent.toFixed(1)}%` : '—'}
                     </td>
                     <td className="py-3 px-4 text-right text-xs text-stone-600">
-                      {entry.policyCount > 0 ? `${entry.policyCount} 項` : entry.hasBulletin ? '圖檔' : '沒有'}
+                      {entry.policyCount > 0 ? `${entry.policyCount} 項` : entry.hasBulletin ? '圖檔' : '—'}
                     </td>
                   </tr>
                 ))}

@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Bar } from 'react-chartjs-2'
 import { getElectionsByYear, getExecutiveProfile } from '../services/dataClient'
+import { updatePageSeo } from '../utils/seo'
 import {
   POLICY_CATEGORIES,
   type ElectionCycleEntry,
@@ -17,6 +18,13 @@ export function ComparePage() {
   const [loading, setLoading] = useState(true)
 
   const availableYears = Object.keys(byYear).sort((a, b) => Number(b) - Number(a))
+
+  useEffect(() => {
+    updatePageSeo(
+      `${year} 年跨縣市首長比較｜台灣地方首長選舉資料`,
+      `並列比較 ${year} 年台灣各縣市長得票數、得票率、投票率與政見領域。`,
+    )
+  }, [year])
 
   useEffect(() => {
     getElectionsByYear().then((data) => {
@@ -89,11 +97,8 @@ export function ComparePage() {
       <div className="rounded-2xl border border-[#E0DBD1] bg-white p-6 sm:p-8">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <div className="text-xs font-semibold uppercase tracking-widest text-[#1B3B5A]">
-              跨縣市並列比較
-            </div>
-            <h1 className="mt-1 font-editorial text-2xl sm:text-3xl font-bold text-[#111315]">
-              {year} 年地方首長比較
+            <h1 className="font-editorial text-2xl sm:text-3xl font-bold text-[#111315]">
+              {year} 年首長比較
             </h1>
           </div>
 
@@ -216,7 +221,7 @@ export function ComparePage() {
                     const pols = raceForYear(p)?.policies ?? []
                     return (
                       <td key={p.slug} className="py-3 px-4 font-medium">
-                        {pols.length > 0 ? `${pols.length} 項` : '沒有'}
+                        {pols.length > 0 ? `${pols.length} 項` : '—'}
                       </td>
                     )
                   })}
@@ -228,7 +233,7 @@ export function ComparePage() {
                     const cats = POLICY_CATEGORIES.filter((c) => pols.some((pol) => pol.category === c))
                     return (
                       <td key={p.slug} className="py-3 px-4 text-xs text-stone-700">
-                        {cats.length ? cats.join('、') : '沒有'}
+                        {cats.length ? cats.join('、') : '—'}
                       </td>
                     )
                   })}

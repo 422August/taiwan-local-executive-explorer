@@ -20,17 +20,15 @@ export function Layout({ children }: LayoutProps) {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex h-16 items-center justify-between gap-4">
             <Link to="/" className="group flex items-center gap-3 no-underline">
-              <div className="flex h-8 w-8 items-center justify-center rounded-md bg-[#111315] text-white font-editorial text-sm font-black tracking-tighter group-hover:bg-[#1B3B5A] transition-colors">
-                台
-              </div>
-              <div>
-                <div className="font-editorial text-lg sm:text-xl font-bold tracking-tight text-[#111315]">
-                  台灣地方首長資料探索
-                </div>
-                <div className="hidden sm:block text-[11px] tracking-wide text-stone-500">
-                  2014–2026 地方選舉與公開政見檔案
-                </div>
-              </div>
+              <img
+                src="./favicon.svg"
+                alt=""
+                aria-hidden="true"
+                className="h-8 w-8 rounded-md transition-transform group-hover:scale-105"
+              />
+              <span className="font-editorial text-lg sm:text-xl font-bold tracking-tight text-[#111315]">
+                台灣地方首長
+              </span>
             </Link>
 
             <nav className="flex items-center gap-6 h-full">
@@ -64,8 +62,8 @@ export function Layout({ children }: LayoutProps) {
 
       <footer className="border-t-2 border-[#111315] bg-white py-8 text-xs text-stone-600">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
-          <p className="max-w-3xl leading-relaxed">
-            資料來源：中央選舉委員會選舉資料庫、官方選舉公報、政府資料開放平台、Wikidata／Wikimedia Commons。政見與公開施政資料集之關聯僅供主題參考，不代表政見已完成、已履行或具因果關係；資料缺漏處以實際公開情況為準，絕不編造。
+          <p className="leading-relaxed">
+            資料來源：中央選舉委員會、官方選舉公報、政府資料開放平台、Wikidata。
           </p>
           <div className="flex flex-wrap gap-x-5 gap-y-2 shrink-0 font-medium">
             <a

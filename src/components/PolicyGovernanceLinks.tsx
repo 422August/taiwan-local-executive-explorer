@@ -17,11 +17,7 @@ export function PolicyGovernanceLinks({
 
   return (
     <div className="space-y-5">
-      {linkedPolicies.length === 0 ? (
-        <div className="rounded-xl border border-[#E0DBD1] bg-white p-5 text-sm font-medium text-[#111315]">
-          沒有
-        </div>
-      ) : (
+      {linkedPolicies.length > 0 && (
         <div className="space-y-4">
           {linkedPolicies.map((pol) => (
             <div
@@ -96,12 +92,12 @@ export function PolicyGovernanceLinks({
         <div className="flex items-center gap-2 mb-3">
           <FolderOpen className="h-4 w-4 text-[#1B3B5A]" />
           <h4 className="font-editorial text-base font-bold text-[#111315]">
-            {cityName}政府公開施政計畫與總預算資料集
+            {cityName}施政與預算資料集
           </h4>
         </div>
 
         {officialDocuments.length === 0 ? (
-          <p className="text-sm font-medium text-[#111315]">沒有</p>
+          <p className="text-sm text-stone-500">尚無公開資料集</p>
         ) : (
           <div className="divide-y divide-stone-100">
             {officialDocuments.map((doc) => (
