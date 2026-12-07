@@ -1085,17 +1085,6 @@
       "description": "苗栗縣113年度歲出機關別預算表(csv格式)"
     },
     {
-      "datasetId": "172518",
-      "title": "苗栗縣110年度歲出機關別預算表",
-      "publisher": "苗栗縣政府稅務局",
-      "publishedDate": "2021-08-04",
-      "updatedDate": "2025-01-14",
-      "format": "CSV",
-      "datasetUrl": "https://data.gov.tw/dataset/172518",
-      "downloadUrl": "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvb3BlbmRhdGEvMTE5MS9hM2Q3MDg5ZS01ZWFiLTRiYzItODMwYS02MWMzOWI3OTI2NzYuY3N2&n=6IuX5qCX57ijMTEw5bm05bqm5q2y5Ye65qmf6Zec5Yil6aCQ566X6KGoLmNzdg%3d%3d&icon=.csv",
-      "description": "苗栗縣110年度歲出機關別預算表(csv格式)"
-    },
-    {
       "datasetId": "172520",
       "title": "苗栗縣112年度歲出機關別預算表",
       "publisher": "苗栗縣政府稅務局",
@@ -1105,6 +1094,17 @@
       "datasetUrl": "https://data.gov.tw/dataset/172520",
       "downloadUrl": "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvb3BlbmRhdGEvMTM2MS82M2M5NzA3Mi03NDRkLTQzN2YtYWU3Zi01YjcxMjkzOTQxNmIuY3N2&n=6IuX5qCX57ijMTEy5bm05bqm5q2y5Ye65qmf6Zec5Yil6aCQ566X6KGoLmNzdg%3d%3d&icon=.csv",
       "description": "苗栗縣112年度歲出機關別預算表(csv格式)"
+    },
+    {
+      "datasetId": "172518",
+      "title": "苗栗縣110年度歲出機關別預算表",
+      "publisher": "苗栗縣政府稅務局",
+      "publishedDate": "2021-08-04",
+      "updatedDate": "2025-01-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/172518",
+      "downloadUrl": "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvb3BlbmRhdGEvMTE5MS9hM2Q3MDg5ZS01ZWFiLTRiYzItODMwYS02MWMzOWI3OTI2NzYuY3N2&n=6IuX5qCX57ijMTEw5bm05bqm5q2y5Ye65qmf6Zec5Yil6aCQ566X6KGoLmNzdg%3d%3d&icon=.csv",
+      "description": "苗栗縣110年度歲出機關別預算表(csv格式)"
     },
     {
       "datasetId": "172519",
@@ -1118,17 +1118,6 @@
       "description": "苗栗縣111年度歲出機關別預算表(csv格式)"
     },
     {
-      "datasetId": "172522",
-      "title": "苗栗縣114年度歲出機關別預算表",
-      "publisher": "苗栗縣政府稅務局",
-      "publishedDate": "2024-12-04",
-      "updatedDate": "2025-01-14",
-      "format": "CSV",
-      "datasetUrl": "https://data.gov.tw/dataset/172522",
-      "downloadUrl": "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvb3BlbmRhdGEvMTc0NS9lZmE4ZDJiYy1jYWZlLTRlNWYtYTJlZS0wMmM3N2U1ZDJhYjQuY3N2&n=6IuX5qCX57ijMTE05bm05bqm5q2y5Ye65qmf6Zec5Yil6aCQ566X6KGoLmNzdg%3d%3d&icon=.csv",
-      "description": "苗栗縣114年度歲出機關別預算表(csv格式)"
-    },
-    {
       "datasetId": "172516",
       "title": "苗栗縣108年度歲出機關別預算表",
       "publisher": "苗栗縣政府稅務局",
@@ -1138,6 +1127,17 @@
       "datasetUrl": "https://data.gov.tw/dataset/172516",
       "downloadUrl": "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvb3BlbmRhdGEvMTE4OS8zMDhhODEyNi01OTM3LTQ1NjUtODhjYy04ZGQ2NTBiMGI3ZWYuY3N2&n=6IuX5qCX57ijMTA45bm05bqm5q2y5Ye65qmf6Zec5Yil6aCQ566X6KGoLmNzdg%3d%3d&icon=.csv",
       "description": "苗栗縣108年度歲出機關別預算表(csv格式)"
+    },
+    {
+      "datasetId": "172522",
+      "title": "苗栗縣114年度歲出機關別預算表",
+      "publisher": "苗栗縣政府稅務局",
+      "publishedDate": "2024-12-04",
+      "updatedDate": "2025-01-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/172522",
+      "downloadUrl": "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvb3BlbmRhdGEvMTc0NS9lZmE4ZDJiYy1jYWZlLTRlNWYtYTJlZS0wMmM3N2U1ZDJhYjQuY3N2&n=6IuX5qCX57ijMTE05bm05bqm5q2y5Ye65qmf6Zec5Yil6aCQ566X6KGoLmNzdg%3d%3d&icon=.csv",
+      "description": "苗栗縣114年度歲出機關別預算表(csv格式)"
     },
     {
       "datasetId": "172497",
@@ -1184,5 +1184,5 @@
       "tier": "third_party"
     }
   ],
-  "updatedAt": "2026-11-30T11:22:16Z"
+  "updatedAt": "2026-12-07T11:15:49Z"
 }

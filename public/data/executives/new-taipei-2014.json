@@ -932,17 +932,6 @@
   ],
   "officialDocuments": [
     {
-      "datasetId": "179114",
-      "title": "116年度新北市總預算案歲出政事別預算比較總表（經資門併計）",
-      "publisher": "新北市政府主計處",
-      "publishedDate": "2026-11-13",
-      "updatedDate": "2026-11-17",
-      "format": "CSV",
-      "datasetUrl": "https://data.gov.tw/dataset/179114",
-      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/59e26cc4-930b-47e2-a73a-eeb81ec459bc/csv/file",
-      "description": "1.116年度新北市總預算案歲出政事別預算比較總表（經資門併計） 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->116年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d8bf58b2f71362064837b29531822b41)或電洽主計處查詢。"
-    },
-    {
       "datasetId": "179123",
       "title": "116年度新北市總預算案歲入歲出性質及餘絀簡明比較分析表",
       "publisher": "新北市政府主計處",
@@ -963,6 +952,17 @@
       "datasetUrl": "https://data.gov.tw/dataset/179115",
       "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/5376ddfe-b8df-4ed6-8df1-a6e854439077/csv/file",
       "description": "1.116年度新北市總預算案歲出政事別預算總表 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->116年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d8bf58b2f71362064837b29531822b42)或電洽主計處查詢。"
+    },
+    {
+      "datasetId": "179114",
+      "title": "116年度新北市總預算案歲出政事別預算比較總表（經資門併計）",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2026-11-13",
+      "updatedDate": "2026-11-17",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/179114",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/59e26cc4-930b-47e2-a73a-eeb81ec459bc/csv/file",
+      "description": "1.116年度新北市總預算案歲出政事別預算比較總表（經資門併計） 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->116年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d8bf58b2f71362064837b29531822b41)或電洽主計處查詢。"
     },
     {
       "datasetId": "179118",
@@ -1009,17 +1009,6 @@
       "description": "1.101年度新北市總預算歲出政事別預算比較總表 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->101年度\"(http://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d7bc58f03a37bfb787205e21e4d69679)或電洽主計處查詢。"
     },
     {
-      "datasetId": "146911",
-      "title": "100年度新北市總預算歲出政事別預算比較總表",
-      "publisher": "新北市政府主計處",
-      "publishedDate": "2021-12-08",
-      "updatedDate": "2026-09-14",
-      "format": "CSV",
-      "datasetUrl": "https://data.gov.tw/dataset/146911",
-      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/5dc201e8-8242-46f9-b17d-0ebfff52f255/csv/file",
-      "description": "1.100年度新北市總預算歲出政事別預算比較總表(經資門併計) 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->100年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d7bc58f03a37bfb787205e21e4d69679)或電洽主計處查詢。"
-    },
-    {
       "datasetId": "132653",
       "title": "101年度新北市總預算歲入歲出簡明比較分析表",
       "publisher": "新北市政府主計處",
@@ -1040,6 +1029,17 @@
       "datasetUrl": "https://data.gov.tw/dataset/146909",
       "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/24b66f1c-39b4-4ea2-95ef-822c7794cf4b/csv/file",
       "description": "1.100年度新北市總預算歲出機關別預算比較總表(經資門併計) 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->100年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d7bc58f03a37bfb787205e21e4d69679)或電洽主計處查詢。"
+    },
+    {
+      "datasetId": "146911",
+      "title": "100年度新北市總預算歲出政事別預算比較總表",
+      "publisher": "新北市政府主計處",
+      "publishedDate": "2021-12-08",
+      "updatedDate": "2026-09-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/146911",
+      "downloadUrl": "https://data.ntpc.gov.tw/api/datasets/5dc201e8-8242-46f9-b17d-0ebfff52f255/csv/file",
+      "description": "1.100年度新北市總預算歲出政事別預算比較總表(經資門併計) 2.單位：新臺幣千元 3.完整資料詳參\"新北市政府主計處網頁->總預算->100年度\"(https://www.bas.ntpc.gov.tw/home.jsp?id=ae62173b3896f185&act=be4f48068b2b0031&dataserno=d7bc58f03a37bfb787205e21e4d69679)或電洽主計處查詢。"
     }
   ],
   "sources": [
@@ -1064,5 +1064,5 @@
       "tier": "third_party"
     }
   ],
-  "updatedAt": "2026-11-30T11:22:16Z"
+  "updatedAt": "2026-12-07T11:15:49Z"
 }

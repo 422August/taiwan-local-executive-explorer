@@ -88,7 +88,7 @@
       "candidates": [
         {
           "candNo": 1,
-          "candId": 209943,
+          "candId": 229438,
           "name": "何欣純",
           "partyName": "民主進步黨",
           "partyCode": 16,
@@ -101,7 +101,7 @@
         },
         {
           "candNo": 3,
-          "candId": 209945,
+          "candId": 229440,
           "name": "江啟臣",
           "partyName": "中國國民黨",
           "partyCode": 1,
@@ -114,7 +114,7 @@
         },
         {
           "candNo": 2,
-          "candId": 209944,
+          "candId": 229439,
           "name": "洪麗華",
           "partyName": "司法正義黨",
           "partyCode": 240,
@@ -175,15 +175,15 @@
               "tier": "official"
             },
             {
-              "datasetId": "89792",
-              "title": "30210-01-01-2 臺中市客家文化活動補助申請情形",
-              "publisher": "臺中市政府客家事務委員會",
-              "publishedDate": "2018-08-15",
+              "datasetId": "87842",
+              "title": "11032-03-01-2 臺中市政府文化局暨所屬機關藝文經費補助情形",
+              "publisher": "臺中市政府文化局",
+              "publishedDate": "2018-07-18",
               "updatedDate": "2026-11-06",
               "format": "JSON",
-              "datasetUrl": "https://data.gov.tw/dataset/89792",
-              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=7241d339-ce10-40bb-945e-2b9363392d4d",
-              "description": "臺中市政府客家事務委員會辦理文化活動統計資訊，資料時間從2018起，客委會開辦了多項文化活動，包括音樂會、舞蹈表演、藝術展覽等。這些活動不僅讓市民能夠欣賞到豐富多彩的文化內容，也讓年輕人能夠接觸到傳統文化的精髓。",
+              "datasetUrl": "https://data.gov.tw/dataset/87842",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=eea5dbf8-4102-4f43-a641-16b93d0353ba",
+              "description": "本局藝文活動補助相關情形",
               "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：補助）",
               "matchedKeywords": [
                 "補助"
@@ -444,18 +444,18 @@
               "tier": "official"
             },
             {
-              "datasetId": "176986",
-              "title": "變更高速公路王田交流道附近特定區計畫(高速鐵路台中車站地區)主要計畫通盤檢討案",
+              "datasetId": "177016",
+              "title": "變更臺中市都市計畫(配合臺中都會區大眾捷運系統烏日文心北屯線建設計畫-捷運機廠)細部計畫(修正土地使用分區管制及都市設計管制要點第五點)案",
               "publisher": "臺中市政府都市發展局",
               "publishedDate": "2026-03-02",
               "updatedDate": "2026-10-16",
               "format": "CSV",
-              "datasetUrl": "https://data.gov.tw/dataset/176986",
-              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=8d42420e-2e6a-4b0e-9f52-d2019d6ea2ef",
-              "description": "發布實施「變更高速公路王田交流道附近特定區計畫(高速鐵路台中車站地區)主要計畫通盤檢討案」都市計畫書、圖，並自109年1月17日零時起生效。",
-              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：鐵路）",
+              "datasetUrl": "https://data.gov.tw/dataset/177016",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=01f07003-ff0c-43f5-912a-f307cafd4990",
+              "description": "整理發布實施「變更臺中市都市計畫(配合臺中都會區大眾捷運系統烏日文心北屯線建設計畫-捷運機廠)細部計畫(修正土地使用分區管制及都市設計管制要點第五點)案」計劃書，並自110年12月4日零時起生效，請以原公告資訊為準",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：捷運）",
               "matchedKeywords": [
-                "鐵路"
+                "捷運"
               ],
               "tier": "official"
             }
@@ -472,22 +472,6 @@
           "tier": "official_bulletin",
           "governanceLinks": [
             {
-              "datasetId": "89792",
-              "title": "30210-01-01-2 臺中市客家文化活動補助申請情形",
-              "publisher": "臺中市政府客家事務委員會",
-              "publishedDate": "2018-08-15",
-              "updatedDate": "2026-11-06",
-              "format": "JSON",
-              "datasetUrl": "https://data.gov.tw/dataset/89792",
-              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=7241d339-ce10-40bb-945e-2b9363392d4d",
-              "description": "臺中市政府客家事務委員會辦理文化活動統計資訊，資料時間從2018起，客委會開辦了多項文化活動，包括音樂會、舞蹈表演、藝術展覽等。這些活動不僅讓市民能夠欣賞到豐富多彩的文化內容，也讓年輕人能夠接觸到傳統文化的精髓。",
-              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化）",
-              "matchedKeywords": [
-                "文化"
-              ],
-              "tier": "official"
-            },
-            {
               "datasetId": "87842",
               "title": "11032-03-01-2 臺中市政府文化局暨所屬機關藝文經費補助情形",
               "publisher": "臺中市政府文化局",
@@ -497,6 +481,22 @@
               "datasetUrl": "https://data.gov.tw/dataset/87842",
               "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=eea5dbf8-4102-4f43-a641-16b93d0353ba",
               "description": "本局藝文活動補助相關情形",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化）",
+              "matchedKeywords": [
+                "文化"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "89792",
+              "title": "30210-01-01-2 臺中市客家文化活動補助申請情形",
+              "publisher": "臺中市政府客家事務委員會",
+              "publishedDate": "2018-08-15",
+              "updatedDate": "2026-11-06",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/89792",
+              "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=7241d339-ce10-40bb-945e-2b9363392d4d",
+              "description": "臺中市政府客家事務委員會辦理文化活動統計資訊，資料時間從2018起，客委會開辦了多項文化活動，包括音樂會、舞蹈表演、藝術展覽等。這些活動不僅讓市民能夠欣賞到豐富多彩的文化內容，也讓年輕人能夠接觸到傳統文化的精髓。",
               "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化）",
               "matchedKeywords": [
                 "文化"
@@ -2334,6 +2334,17 @@
   ],
   "officialDocuments": [
     {
+      "datasetId": "177979",
+      "title": "臺中市政府客家事務委員會施政計畫",
+      "publisher": "臺中市政府客家事務委員會",
+      "publishedDate": "2026-07-08",
+      "updatedDate": "2026-12-04",
+      "format": "PDF",
+      "datasetUrl": "https://data.gov.tw/dataset/177979",
+      "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=c9dfe23f-dcdb-4542-9db6-297a751a69f0",
+      "description": "臺中市政府客家事務委員會施政計畫是一份涵蓋客家事務相關政策、計畫與實施情況的資料集，旨在促進客家文化的發展與推廣。"
+    },
+    {
       "datasetId": "178037",
       "title": "臺中市政府勞工局年度施政計畫及中程施政計畫",
       "publisher": "臺中市政府勞工局",
@@ -2345,17 +2356,6 @@
       "description": "臺中市政府勞工局年度施政計畫與中程施政計畫，內含各部門年度目標、施政計畫、績效評估等相關資訊，提供市民了解政府工作方向與績效。"
     },
     {
-      "datasetId": "178033",
-      "title": "臺中市政府民政局中程施政計畫(104-107年、108-111年、112- 115 年)",
-      "publisher": "臺中市政府民政局",
-      "publishedDate": "2026-07-10",
-      "updatedDate": "2026-09-14",
-      "format": "PDF",
-      "datasetUrl": "https://data.gov.tw/dataset/178033",
-      "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=be57b2bf-87c0-4bbf-a3ee-1ab6ce691acd",
-      "description": "為落實施政願景，依據長期發展目標所擬定的中期施政藍圖。"
-    },
-    {
       "datasetId": "178093",
       "title": "臺中市政府水利局施政計畫與中程施政計畫",
       "publisher": "臺中市政府水利局",
@@ -2365,6 +2365,17 @@
       "datasetUrl": "https://data.gov.tw/dataset/178093",
       "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=49c29666-1caa-4e70-9115-0b6be65a26ab",
       "description": "臺中市政府水利局108-115年度施政計畫"
+    },
+    {
+      "datasetId": "178033",
+      "title": "臺中市政府民政局中程施政計畫(104-107年、108-111年、112- 115 年)",
+      "publisher": "臺中市政府民政局",
+      "publishedDate": "2026-07-10",
+      "updatedDate": "2026-09-14",
+      "format": "PDF",
+      "datasetUrl": "https://data.gov.tw/dataset/178033",
+      "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=be57b2bf-87c0-4bbf-a3ee-1ab6ce691acd",
+      "description": "為落實施政願景，依據長期發展目標所擬定的中期施政藍圖。"
     },
     {
       "datasetId": "177955",
@@ -2431,17 +2442,6 @@
       "datasetUrl": "https://data.gov.tw/dataset/178022",
       "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=2ede972e-be43-4ed9-b96c-c36bd0ca11af",
       "description": "105至115年度"
-    },
-    {
-      "datasetId": "178158",
-      "title": "臺中市政府警察局中程施政計畫",
-      "publisher": "臺中市政府警察局",
-      "publishedDate": "2026-07-23",
-      "updatedDate": "2026-07-23",
-      "format": "PDF",
-      "datasetUrl": "https://data.gov.tw/dataset/178158",
-      "downloadUrl": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=52ca4892-82f6-411d-b10d-a9c13cc4ee48",
-      "description": "100至111年度"
     }
   ],
   "sources": [
@@ -2466,5 +2466,5 @@
       "tier": "third_party"
     }
   ],
-  "updatedAt": "2026-11-30T11:22:16Z"
+  "updatedAt": "2026-12-07T11:15:49Z"
 }

@@ -384,6 +384,94 @@
   ],
   "officialDocuments": [
     {
+      "datasetId": "132909",
+      "title": "臺北市總預算歲出政事別預算比較總表（經常門）",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-12-01",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132909",
+      "downloadUrl": "https://data.taipei/api/dataset/c9ab1063-20d7-418b-9b4b-3aa5a60e0395/resource/b2e5fc4c-f8bd-4ef0-9e82-c94b3ad06ce0/download",
+      "description": "總預算歲出政事別預算比較總表（經常門）"
+    },
+    {
+      "datasetId": "132906",
+      "title": "臺北市總預算歲出機關別預算比較總表（經常門）",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-12-01",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132906",
+      "downloadUrl": "https://data.taipei/api/dataset/4f7c9a76-ce18-4e44-a797-99cbcd408c12/resource/abc22f05-4eeb-4f4f-959b-9d40e7d02b4d/download",
+      "description": "總預算歲出機關別預算比較總表（經常門）"
+    },
+    {
+      "datasetId": "132908",
+      "title": "臺北市總預算歲出政事別預算比較總表（資本門）",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-12-01",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132908",
+      "downloadUrl": "https://data.taipei/api/dataset/2d93e360-ebd8-4974-97ae-d5c277276734/resource/e85ae726-3d8e-41d2-b116-6a8728ec134d/download",
+      "description": "總預算歲出政事別預算比較總表（資本門）"
+    },
+    {
+      "datasetId": "132913",
+      "title": "臺北市總預算歲出政事別預算總表",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-12-01",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132913",
+      "downloadUrl": "https://data.taipei/api/dataset/43560c2f-c9d9-4c41-8489-aa31d236ce8a/resource/905845c5-6ca2-40d4-9299-52fa61d0f0c7/download",
+      "description": "總預算歲出政事別預算總表"
+    },
+    {
+      "datasetId": "132907",
+      "title": "臺北市總預算歲出機關別預算總表",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-12-01",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132907",
+      "downloadUrl": "https://data.taipei/api/dataset/5d3c107e-4c8e-469c-a094-e4ebb9b0945a/resource/7c57c08a-e949-471f-833b-3e28a78bd238/download",
+      "description": "總預算歲出機關別預算總表"
+    },
+    {
+      "datasetId": "132919",
+      "title": "臺北市總預算歲入歲出性質及餘絀簡明比較分析表",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-12-01",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132919",
+      "downloadUrl": "https://data.taipei/api/dataset/adf85bb3-3a20-4a13-afaa-5b37f3b2a5bc/resource/c7fde04e-7a8c-4e52-a22b-dd314abbeba3/download",
+      "description": "總預算歲入歲出性質及餘絀簡明比較分析表（單位：新臺幣千元）"
+    },
+    {
+      "datasetId": "132920",
+      "title": "臺北市總預算歲入歲出簡明比較分析表",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-12-01",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132920",
+      "downloadUrl": "https://data.taipei/api/dataset/69d3f67e-9628-4090-a723-3fadcdf40c32/resource/e9bf7595-46b9-4395-97ec-14b57965a538/download",
+      "description": "總預算歲入歲出簡明比較分析表（單位：新臺幣千元）"
+    },
+    {
+      "datasetId": "132905",
+      "title": "臺北市總預算歲出機關別預算比較總表（資本門）",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-12-01",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132905",
+      "downloadUrl": "https://data.taipei/api/dataset/220ff3ca-b4ad-49a9-b065-c7db91eee990/resource/2fc3c5a6-ab34-4cbc-b813-ec1eac68a3a7/download",
+      "description": "總預算歲出機關別預算比較總表（資本門）"
+    },
+    {
       "datasetId": "134816",
       "title": "臺北市政府年度施政計畫",
       "publisher": "臺北市政府研究發展考核委員會",
@@ -404,94 +492,6 @@
       "datasetUrl": "https://data.gov.tw/dataset/146743",
       "downloadUrl": "https://data.taipei/api/dataset/3b2a2bc4-b88e-4f83-b0aa-ff3a420c193f/resource/361e2fec-3280-4ece-9693-f03e1237b73c/download",
       "description": "警察局施政計畫"
-    },
-    {
-      "datasetId": "132908",
-      "title": "臺北市總預算歲出政事別預算比較總表（資本門）",
-      "publisher": "臺北市政府主計處",
-      "publishedDate": "2020-11-13",
-      "updatedDate": "2026-10-13",
-      "format": "XML",
-      "datasetUrl": "https://data.gov.tw/dataset/132908",
-      "downloadUrl": "https://data.taipei/api/dataset/2d93e360-ebd8-4974-97ae-d5c277276734/resource/e85ae726-3d8e-41d2-b116-6a8728ec134d/download",
-      "description": "總預算歲出政事別預算比較總表（資本門）"
-    },
-    {
-      "datasetId": "121470",
-      "title": "社會福利統計_臺北市政府社會局施政計畫",
-      "publisher": "臺北市政府社會局",
-      "publishedDate": "2020-05-04",
-      "updatedDate": "2026-10-13",
-      "format": "CSV",
-      "datasetUrl": "https://data.gov.tw/dataset/121470",
-      "downloadUrl": "https://data.taipei/api/dataset/19adc309-3655-4d87-af96-b18093a27891/resource/7b3459e8-41ef-4e16-95fa-75349b19ae9d/download",
-      "description": "社會福利統計_施政計畫資料呈現於【社會局局網> 定期報告 > 施政計畫】"
-    },
-    {
-      "datasetId": "132906",
-      "title": "臺北市總預算歲出機關別預算比較總表（經常門）",
-      "publisher": "臺北市政府主計處",
-      "publishedDate": "2020-11-13",
-      "updatedDate": "2026-10-13",
-      "format": "XML",
-      "datasetUrl": "https://data.gov.tw/dataset/132906",
-      "downloadUrl": "https://data.taipei/api/dataset/4f7c9a76-ce18-4e44-a797-99cbcd408c12/resource/abc22f05-4eeb-4f4f-959b-9d40e7d02b4d/download",
-      "description": "總預算歲出機關別預算比較總表（經常門）"
-    },
-    {
-      "datasetId": "132909",
-      "title": "臺北市總預算歲出政事別預算比較總表（經常門）",
-      "publisher": "臺北市政府主計處",
-      "publishedDate": "2020-11-13",
-      "updatedDate": "2026-10-13",
-      "format": "XML",
-      "datasetUrl": "https://data.gov.tw/dataset/132909",
-      "downloadUrl": "https://data.taipei/api/dataset/c9ab1063-20d7-418b-9b4b-3aa5a60e0395/resource/b2e5fc4c-f8bd-4ef0-9e82-c94b3ad06ce0/download",
-      "description": "總預算歲出政事別預算比較總表（經常門）"
-    },
-    {
-      "datasetId": "132913",
-      "title": "臺北市總預算歲出政事別預算總表",
-      "publisher": "臺北市政府主計處",
-      "publishedDate": "2020-11-13",
-      "updatedDate": "2026-10-13",
-      "format": "XML",
-      "datasetUrl": "https://data.gov.tw/dataset/132913",
-      "downloadUrl": "https://data.taipei/api/dataset/43560c2f-c9d9-4c41-8489-aa31d236ce8a/resource/905845c5-6ca2-40d4-9299-52fa61d0f0c7/download",
-      "description": "總預算歲出政事別預算總表"
-    },
-    {
-      "datasetId": "132920",
-      "title": "臺北市總預算歲入歲出簡明比較分析表",
-      "publisher": "臺北市政府主計處",
-      "publishedDate": "2020-11-13",
-      "updatedDate": "2026-10-13",
-      "format": "XML",
-      "datasetUrl": "https://data.gov.tw/dataset/132920",
-      "downloadUrl": "https://data.taipei/api/dataset/69d3f67e-9628-4090-a723-3fadcdf40c32/resource/e9bf7595-46b9-4395-97ec-14b57965a538/download",
-      "description": "總預算歲入歲出簡明比較分析表（單位：新臺幣千元）"
-    },
-    {
-      "datasetId": "132919",
-      "title": "臺北市總預算歲入歲出性質及餘絀簡明比較分析表",
-      "publisher": "臺北市政府主計處",
-      "publishedDate": "2020-11-13",
-      "updatedDate": "2026-10-13",
-      "format": "XML",
-      "datasetUrl": "https://data.gov.tw/dataset/132919",
-      "downloadUrl": "https://data.taipei/api/dataset/adf85bb3-3a20-4a13-afaa-5b37f3b2a5bc/resource/c7fde04e-7a8c-4e52-a22b-dd314abbeba3/download",
-      "description": "總預算歲入歲出性質及餘絀簡明比較分析表（單位：新臺幣千元）"
-    },
-    {
-      "datasetId": "132907",
-      "title": "臺北市總預算歲出機關別預算總表",
-      "publisher": "臺北市政府主計處",
-      "publishedDate": "2020-11-13",
-      "updatedDate": "2026-10-13",
-      "format": "XML",
-      "datasetUrl": "https://data.gov.tw/dataset/132907",
-      "downloadUrl": "https://data.taipei/api/dataset/5d3c107e-4c8e-469c-a094-e4ebb9b0945a/resource/7c57c08a-e949-471f-833b-3e28a78bd238/download",
-      "description": "總預算歲出機關別預算總表"
     }
   ],
   "sources": [
@@ -516,5 +516,5 @@
       "tier": "third_party"
     }
   ],
-  "updatedAt": "2026-11-30T11:22:16Z"
+  "updatedAt": "2026-12-07T11:15:49Z"
 }

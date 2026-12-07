@@ -1116,17 +1116,6 @@
       "description": "款、科目名稱、經常門（千元）、資本門（千元）、合計（千元）"
     },
     {
-      "datasetId": "168374",
-      "title": "南投縣總預算歲入來源別預算總表",
-      "publisher": "南投縣政府",
-      "publishedDate": "2024-04-23",
-      "updatedDate": "2026-09-14",
-      "format": "CSV",
-      "datasetUrl": "https://data.gov.tw/dataset/168374",
-      "downloadUrl": "https://data.nantou.gov.tw/dataset/228e4cea-c89a-455a-bdf5-57794a0aef84/resource/fa812fcd-233f-421a-9871-a5614ee4319f/download/65114.csv",
-      "description": "款、項、科目名稱、經常門（千元）、資本門（千元）、合計（千元）"
-    },
-    {
       "datasetId": "168464",
       "title": "南投縣總決算歲入歲出決算審定數簡明比較表",
       "publisher": "南投縣政府",
@@ -1136,6 +1125,17 @@
       "datasetUrl": "https://data.gov.tw/dataset/168464",
       "downloadUrl": "https://data.nantou.gov.tw/dataset/d3cf3453-cecf-4631-9e43-c7b7b1bfb62e/resource/f1664dca-892a-442e-befb-c6f3aad310a9/download/70.csv",
       "description": "科目、預算數（元）、決算數（元）、決算審定數（元）、決算審定數金額占總數百分比（%）、決算審定數與預算數比較增減金額（元）、決算審定數與預算數比較增減百分比（%）、決算審定數與決算數比較增減金額（元）、決算審定數與決算數比較百分比（%）"
+    },
+    {
+      "datasetId": "168374",
+      "title": "南投縣總預算歲入來源別預算總表",
+      "publisher": "南投縣政府",
+      "publishedDate": "2024-04-23",
+      "updatedDate": "2026-09-14",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/168374",
+      "downloadUrl": "https://data.nantou.gov.tw/dataset/228e4cea-c89a-455a-bdf5-57794a0aef84/resource/fa812fcd-233f-421a-9871-a5614ee4319f/download/65114.csv",
+      "description": "款、項、科目名稱、經常門（千元）、資本門（千元）、合計（千元）"
     },
     {
       "datasetId": "57505",
@@ -1182,5 +1182,5 @@
       "tier": "third_party"
     }
   ],
-  "updatedAt": "2026-11-30T11:22:16Z"
+  "updatedAt": "2026-12-07T11:15:49Z"
 }

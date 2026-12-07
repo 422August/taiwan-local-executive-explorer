@@ -176,15 +176,15 @@
               "tier": "official"
             },
             {
-              "datasetId": "127068",
-              "title": "高雄市就業人數",
+              "datasetId": "127079",
+              "title": "高雄市年底辦理身心障礙者就業促進運用人力",
               "publisher": "高雄市政府主計處",
               "publishedDate": "2019-07-02",
               "updatedDate": "2026-08-17",
               "format": "JSON",
-              "datasetUrl": "https://data.gov.tw/dataset/127068",
-              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/ec7d8d1a-9978-487a-9c86-777ca7277536",
-              "description": "年別、女性就業人數(千人)、男性就業人數(千人)、女性就業者性別比率、男性就業者性別比率、女性農林漁牧業就業者性別比率、男性農林漁牧業就業者性別比率、女性礦業及土石採取業就業者性別比率、男性礦業及土石採取業就業者性別比率、女性製造業就業者性別比率、男性製造業就業者性別比率、女性電力及燃氣供應業就業者性別比率、男性電力及燃氣供應業就業者性別比率、女性用水供應及汙染整治業就業者性別比率、男性用水供應及汙染整治業就業者性別比率、女性營業工程業就業者性別比率、男性營業工程業就業者性別",
+              "datasetUrl": "https://data.gov.tw/dataset/127079",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/d4e0fe56-77f0-4db3-a59c-0713ec8b1b02",
+              "description": "年別、女性年底辦理身心障礙者就業促進運用人力、男性年底辦理身心障礙者就業促進運用人力",
               "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：就業）",
               "matchedKeywords": [
                 "就業"
@@ -236,15 +236,15 @@
               "tier": "official"
             },
             {
-              "datasetId": "127128",
-              "title": "高雄市產業園區開發管理基金管理會委員人數",
+              "datasetId": "127129",
+              "title": "高雄市產業園區開發建設費用及計價審定小組委員人數",
               "publisher": "高雄市政府主計處",
               "publishedDate": "2019-07-01",
               "updatedDate": "2026-08-11",
               "format": "JSON",
-              "datasetUrl": "https://data.gov.tw/dataset/127128",
-              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/cbf024cb-ac6e-4f05-b382-7d8aa183a044",
-              "description": "產業園區開發管理基金管理會委員人數",
+              "datasetUrl": "https://data.gov.tw/dataset/127129",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/ce597b36-b587-47ff-b6a9-a68d31445d8f",
+              "description": "產業園區開發建設費用及計價審定小組委員人數",
               "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：產業）",
               "matchedKeywords": [
                 "產業"
@@ -280,22 +280,6 @@
               "tier": "official"
             },
             {
-              "datasetId": "127068",
-              "title": "高雄市就業人數",
-              "publisher": "高雄市政府主計處",
-              "publishedDate": "2019-07-02",
-              "updatedDate": "2026-08-17",
-              "format": "JSON",
-              "datasetUrl": "https://data.gov.tw/dataset/127068",
-              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/ec7d8d1a-9978-487a-9c86-777ca7277536",
-              "description": "年別、女性就業人數(千人)、男性就業人數(千人)、女性就業者性別比率、男性就業者性別比率、女性農林漁牧業就業者性別比率、男性農林漁牧業就業者性別比率、女性礦業及土石採取業就業者性別比率、男性礦業及土石採取業就業者性別比率、女性製造業就業者性別比率、男性製造業就業者性別比率、女性電力及燃氣供應業就業者性別比率、男性電力及燃氣供應業就業者性別比率、女性用水供應及汙染整治業就業者性別比率、男性用水供應及汙染整治業就業者性別比率、女性營業工程業就業者性別比率、男性營業工程業就業者性別",
-              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：就業）",
-              "matchedKeywords": [
-                "就業"
-              ],
-              "tier": "official"
-            },
-            {
               "datasetId": "127079",
               "title": "高雄市年底辦理身心障礙者就業促進運用人力",
               "publisher": "高雄市政府主計處",
@@ -305,6 +289,22 @@
               "datasetUrl": "https://data.gov.tw/dataset/127079",
               "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/d4e0fe56-77f0-4db3-a59c-0713ec8b1b02",
               "description": "年別、女性年底辦理身心障礙者就業促進運用人力、男性年底辦理身心障礙者就業促進運用人力",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：就業）",
+              "matchedKeywords": [
+                "就業"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "127068",
+              "title": "高雄市就業人數",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2019-07-02",
+              "updatedDate": "2026-08-17",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/127068",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/ec7d8d1a-9978-487a-9c86-777ca7277536",
+              "description": "年別、女性就業人數(千人)、男性就業人數(千人)、女性就業者性別比率、男性就業者性別比率、女性農林漁牧業就業者性別比率、男性農林漁牧業就業者性別比率、女性礦業及土石採取業就業者性別比率、男性礦業及土石採取業就業者性別比率、女性製造業就業者性別比率、男性製造業就業者性別比率、女性電力及燃氣供應業就業者性別比率、男性電力及燃氣供應業就業者性別比率、女性用水供應及汙染整治業就業者性別比率、男性用水供應及汙染整治業就業者性別比率、女性營業工程業就業者性別比率、男性營業工程業就業者性別",
               "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：就業）",
               "matchedKeywords": [
                 "就業"
@@ -889,15 +889,15 @@
           "tier": "official_bulletin",
           "governanceLinks": [
             {
-              "datasetId": "87073",
-              "title": "105年高雄市應變中心開設其他天然災害出動救災人員統計",
+              "datasetId": "122210",
+              "title": "高雄市應變中心開設震災人員傷亡、建物損失、搶救災民人數、出動救災人次、出動救災裝備統計",
               "publisher": "高雄市政府消防局",
-              "publishedDate": "2018-01-09",
-              "updatedDate": "2026-09-11",
+              "publishedDate": "2020-05-08",
+              "updatedDate": "2026-12-01",
               "format": "JSON",
-              "datasetUrl": "https://data.gov.tw/dataset/87073",
-              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/c6fcb1e8-178a-45b7-ab3a-71bcfd967356",
-              "description": "105年度應變中心開設其他天然災害出動救災人員統計",
+              "datasetUrl": "https://data.gov.tw/dataset/122210",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/ffe1d320-bbff-4f70-8be7-07059f3901e3",
+              "description": "'-高雄市應變中心開設震災人員傷亡、建物損失、搶救災民人數、出動救災人次、出動救災裝備統計",
               "matchMethod": "領域與關鍵字自動比對（領域：治安；比對關鍵字：救災）",
               "matchedKeywords": [
                 "救災"
@@ -905,15 +905,15 @@
               "tier": "official"
             },
             {
-              "datasetId": "167173",
-              "title": "105年高雄市應變中心開設水患災害出動救災人員統計",
+              "datasetId": "160471",
+              "title": "高雄市應變中心開設風災人員傷亡、建物損失、搶救災民人數、出動救災人次、出動救災裝備統計",
               "publisher": "高雄市政府消防局",
-              "publishedDate": "2024-01-09",
-              "updatedDate": "2025-06-30",
+              "publishedDate": "2023-01-12",
+              "updatedDate": "2026-12-01",
               "format": "JSON",
-              "datasetUrl": "https://data.gov.tw/dataset/167173",
-              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/e852dcab-c51d-4fc5-9a0f-fb53f48a3d03",
-              "description": "高雄市應變中心開設水患災害出動救災人員統計",
+              "datasetUrl": "https://data.gov.tw/dataset/160471",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/99f9c186-973e-47ce-b185-0d07ed9e8761",
+              "description": "高雄市應變中心開設風災人員傷亡、建物損失、搶救災民人數、出動救災人次、出動救災裝備統計資訊\nCSV",
               "matchMethod": "領域與關鍵字自動比對（領域：治安；比對關鍵字：救災）",
               "matchedKeywords": [
                 "救災"
@@ -921,15 +921,15 @@
               "tier": "official"
             },
             {
-              "datasetId": "167170",
-              "title": "105年高雄市應變中心開設水患災害搶救災民人數統計",
+              "datasetId": "160472",
+              "title": "高雄市應變中心開設水患人員傷亡、建物損失、搶救災民人數、出動救災人次、出動救災裝備統計",
               "publisher": "高雄市政府消防局",
-              "publishedDate": "2024-01-09",
-              "updatedDate": "2025-06-30",
+              "publishedDate": "2023-01-12",
+              "updatedDate": "2026-11-30",
               "format": "JSON",
-              "datasetUrl": "https://data.gov.tw/dataset/167170",
-              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/8601f636-3b4f-4772-8130-672cb5cf4a3e",
-              "description": "高雄市應變中心開設水患災害搶救災民人數統計",
+              "datasetUrl": "https://data.gov.tw/dataset/160472",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/785eedc6-60a8-4f99-9116-033c8f68c41f",
+              "description": "高雄市應變中心開設水患人員傷亡、建物損失、搶救災民人數、出動救災人次、出動救災裝備統計資訊",
               "matchMethod": "領域與關鍵字自動比對（領域：治安；比對關鍵字：救災）",
               "matchedKeywords": [
                 "救災"
@@ -1070,22 +1070,6 @@
           "tier": "official_bulletin",
           "governanceLinks": [
             {
-              "datasetId": "104294",
-              "title": "高雄市補助老人及身心障礙者全民健康保險保費自付額補助人數",
-              "publisher": "高雄市政府主計處",
-              "publishedDate": "2019-06-13",
-              "updatedDate": "2026-08-20",
-              "format": "JSON",
-              "datasetUrl": "https://data.gov.tw/dataset/104294",
-              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/473b663f-ce04-4e29-98d1-44a2f84c7b74",
-              "description": "補助老人及身心障礙者全民健康保險保費自付額補助人數",
-              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：老人）",
-              "matchedKeywords": [
-                "老人"
-              ],
-              "tier": "official"
-            },
-            {
               "datasetId": "104291",
               "title": "高雄市推展老人福利服務補助要點補助人數",
               "publisher": "高雄市政府主計處",
@@ -1095,6 +1079,22 @@
               "datasetUrl": "https://data.gov.tw/dataset/104291",
               "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/4c08092f-a77a-476d-8fb1-15bd213db17d",
               "description": "推展老人福利服務補助要點補助人數",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：老人）",
+              "matchedKeywords": [
+                "老人"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "104294",
+              "title": "高雄市補助老人及身心障礙者全民健康保險保費自付額補助人數",
+              "publisher": "高雄市政府主計處",
+              "publishedDate": "2019-06-13",
+              "updatedDate": "2026-08-20",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/104294",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/473b663f-ce04-4e29-98d1-44a2f84c7b74",
+              "description": "補助老人及身心障礙者全民健康保險保費自付額補助人數",
               "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：老人）",
               "matchedKeywords": [
                 "老人"
@@ -2219,6 +2219,17 @@
   ],
   "officialDocuments": [
     {
+      "datasetId": "101178",
+      "title": "高雄市總預算歲入歲出性質及餘絀簡明比較分析表",
+      "publisher": "高雄市政府主計處",
+      "publishedDate": "2019-04-11",
+      "updatedDate": "2026-12-01",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/101178",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/21565917-0c6c-4f36-9667-23111101e116",
+      "description": "高雄市總預算歲入歲出性質及餘絀簡明比較分析表，單位：新臺幣千元"
+    },
+    {
       "datasetId": "101171",
       "title": "高雄市總預算歲出機關別預算總表",
       "publisher": "高雄市政府主計處",
@@ -2228,17 +2239,6 @@
       "datasetUrl": "https://data.gov.tw/dataset/101171",
       "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/f2d04bf7-1682-460b-ba89-02f6fb52a5d5",
       "description": "高雄市總預算歲出機關別預算總表，單位：新臺幣千元，%"
-    },
-    {
-      "datasetId": "101178",
-      "title": "高雄市總預算歲入歲出性質及餘絀簡明比較分析表",
-      "publisher": "高雄市政府主計處",
-      "publishedDate": "2019-04-11",
-      "updatedDate": "2026-08-25",
-      "format": "JSON",
-      "datasetUrl": "https://data.gov.tw/dataset/101178",
-      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/c6db8c0c-1ae7-41cc-bcea-18c8a3a33f9c",
-      "description": "高雄市總預算歲入歲出性質及餘絀簡明比較分析表，單位：新臺幣千元"
     },
     {
       "datasetId": "101176",
@@ -2263,17 +2263,6 @@
       "description": "高雄市總預算歲出政事別預算總表，單位：新臺幣千元"
     },
     {
-      "datasetId": "101174",
-      "title": "高雄市總預算歲出機關別預算比較總表",
-      "publisher": "高雄市政府主計處",
-      "publishedDate": "2019-04-11",
-      "updatedDate": "2026-06-03",
-      "format": "JSON",
-      "datasetUrl": "https://data.gov.tw/dataset/101174",
-      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/6712fdb8-c0ff-4f0c-901f-03023c17e15d",
-      "description": "高雄市總預算歲出機關別預算比較總表，單位：新臺幣千元"
-    },
-    {
       "datasetId": "101177",
       "title": "高雄市總預算歲入歲出簡明比較分析表",
       "publisher": "高雄市政府主計處",
@@ -2285,15 +2274,15 @@
       "description": "高雄市總預算歲入歲出簡明比較分析表，單位：新臺幣千元"
     },
     {
-      "datasetId": "78312",
-      "title": "高雄市政府重要施政計畫實施性別影響評估案件一覽表",
-      "publisher": "高雄市政府研究發展考核委員會",
-      "publishedDate": "2018-03-23",
-      "updatedDate": "2025-06-30",
+      "datasetId": "101174",
+      "title": "高雄市總預算歲出機關別預算比較總表",
+      "publisher": "高雄市政府主計處",
+      "publishedDate": "2019-04-11",
+      "updatedDate": "2026-06-03",
       "format": "JSON",
-      "datasetUrl": "https://data.gov.tw/dataset/78312",
-      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/a6d75611-7e95-495b-99ee-1edd8e44cd70",
-      "description": "提供高雄市政府重要施政計畫實施性別影響評估案件一覽表"
+      "datasetUrl": "https://data.gov.tw/dataset/101174",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/6712fdb8-c0ff-4f0c-901f-03023c17e15d",
+      "description": "高雄市總預算歲出機關別預算比較總表，單位：新臺幣千元"
     },
     {
       "datasetId": "47082",
@@ -2305,6 +2294,17 @@
       "datasetUrl": "https://data.gov.tw/dataset/47082",
       "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/b3e8bb28-a06c-4488-8930-913e8337b4f4",
       "description": "提供高雄市政府所屬各機關106年度施政計畫列管案件總表"
+    },
+    {
+      "datasetId": "78312",
+      "title": "高雄市政府重要施政計畫實施性別影響評估案件一覽表",
+      "publisher": "高雄市政府研究發展考核委員會",
+      "publishedDate": "2018-03-23",
+      "updatedDate": "2025-06-30",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/78312",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/a6d75611-7e95-495b-99ee-1edd8e44cd70",
+      "description": "提供高雄市政府重要施政計畫實施性別影響評估案件一覽表"
     },
     {
       "datasetId": "138049",
@@ -2351,5 +2351,5 @@
       "tier": "third_party"
     }
   ],
-  "updatedAt": "2026-11-30T11:22:16Z"
+  "updatedAt": "2026-12-07T11:15:49Z"
 }

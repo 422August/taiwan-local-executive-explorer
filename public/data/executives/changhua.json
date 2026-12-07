@@ -1309,17 +1309,6 @@
       "description": "總決算歲入歲出決算審定數簡明比較表"
     },
     {
-      "datasetId": "27843",
-      "title": "歲出政事別預算總表",
-      "publisher": "彰化縣政府主計處",
-      "publishedDate": "2016-02-22",
-      "updatedDate": "2026-04-15",
-      "format": "CSV",
-      "datasetUrl": "https://data.gov.tw/dataset/27843",
-      "downloadUrl": "https://email.chcg.gov.tw/dr/ipgkaxi96uqlqqzw8ho4xtsuqo1qt4/8a387563701c3411050aa07d7efe9e6e",
-      "description": "歲出政事別預算總表。"
-    },
-    {
       "datasetId": "27839",
       "title": "歲入歲出性質及餘絀簡明比較分析表",
       "publisher": "彰化縣政府主計處",
@@ -1331,15 +1320,15 @@
       "description": "歲入歲出性質及餘絀簡明比較分析表。"
     },
     {
-      "datasetId": "27845",
-      "title": "歲出機關別預算總表",
+      "datasetId": "27843",
+      "title": "歲出政事別預算總表",
       "publisher": "彰化縣政府主計處",
       "publishedDate": "2016-02-22",
       "updatedDate": "2026-04-15",
       "format": "CSV",
-      "datasetUrl": "https://data.gov.tw/dataset/27845",
-      "downloadUrl": "https://email.chcg.gov.tw/dr/ipgkaxi96uqlqqzw8ho4xtsuqo1qt4/9552a4e977e4fa028f02d1141634f735",
-      "description": "歲出機關別預算總表。"
+      "datasetUrl": "https://data.gov.tw/dataset/27843",
+      "downloadUrl": "https://email.chcg.gov.tw/dr/ipgkaxi96uqlqqzw8ho4xtsuqo1qt4/8a387563701c3411050aa07d7efe9e6e",
+      "description": "歲出政事別預算總表。"
     },
     {
       "datasetId": "27842",
@@ -1351,6 +1340,17 @@
       "datasetUrl": "https://data.gov.tw/dataset/27842",
       "downloadUrl": "https://email.chcg.gov.tw/dr/ipgkaxi96uqlqqzw8ho4xtsuqo1qt4/db8a9d16b6cbb5102690199b3f78ed14",
       "description": "歲入歲出簡明比較分析表。"
+    },
+    {
+      "datasetId": "27845",
+      "title": "歲出機關別預算總表",
+      "publisher": "彰化縣政府主計處",
+      "publishedDate": "2016-02-22",
+      "updatedDate": "2026-04-15",
+      "format": "CSV",
+      "datasetUrl": "https://data.gov.tw/dataset/27845",
+      "downloadUrl": "https://email.chcg.gov.tw/dr/ipgkaxi96uqlqqzw8ho4xtsuqo1qt4/9552a4e977e4fa028f02d1141634f735",
+      "description": "歲出機關別預算總表。"
     }
   ],
   "sources": [
@@ -1375,5 +1375,5 @@
       "tier": "third_party"
     }
   ],
-  "updatedAt": "2026-11-30T11:22:16Z"
+  "updatedAt": "2026-12-07T11:15:49Z"
 }

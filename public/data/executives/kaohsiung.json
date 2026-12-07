@@ -76,7 +76,7 @@
       "candidates": [
         {
           "candNo": 5,
-          "candId": 209939,
+          "candId": 229434,
           "name": "賴瑞隆",
           "partyName": "民主進步黨",
           "partyCode": 16,
@@ -89,7 +89,7 @@
         },
         {
           "candNo": 3,
-          "candId": 209937,
+          "candId": 229432,
           "name": "柯志恩",
           "partyName": "中國國民黨",
           "partyCode": 1,
@@ -102,7 +102,7 @@
         },
         {
           "candNo": 1,
-          "candId": 209935,
+          "candId": 229430,
           "name": "張靜",
           "partyName": "司法改革黨",
           "partyCode": 382,
@@ -115,7 +115,7 @@
         },
         {
           "candNo": 4,
-          "candId": 209938,
+          "candId": 229433,
           "name": "洪方隆",
           "partyName": "無黨籍及未經政黨推薦",
           "partyCode": 999,
@@ -128,7 +128,7 @@
         },
         {
           "candNo": 2,
-          "candId": 209936,
+          "candId": 229431,
           "name": "王肇民",
           "partyName": "無黨籍及未經政黨推薦",
           "partyCode": 999,
@@ -381,18 +381,18 @@
               "tier": "official"
             },
             {
-              "datasetId": "128172",
-              "title": "人民團體-體育團體",
-              "publisher": "高雄市政府社會局",
-              "publishedDate": "2020-07-09",
+              "datasetId": "104437",
+              "title": "高雄市社區營造點補助經費一覽表",
+              "publisher": "高雄市政府文化局",
+              "publishedDate": "2019-07-01",
               "updatedDate": "2025-06-30",
               "format": "JSON",
-              "datasetUrl": "https://data.gov.tw/dataset/128172",
-              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/a3c723ca-53a4-472a-ade3-55f723b27d91",
-              "description": "體育團體",
-              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：體育）",
+              "datasetUrl": "https://data.gov.tw/dataset/104437",
+              "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/c2c58157-87b8-4d33-a5cd-05ad55d59724",
+              "description": "高雄市社區營造點補助經費",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：文化）",
               "matchedKeywords": [
-                "體育"
+                "文化"
               ],
               "tier": "official"
             }
@@ -748,6 +748,17 @@
   ],
   "officialDocuments": [
     {
+      "datasetId": "101178",
+      "title": "高雄市總預算歲入歲出性質及餘絀簡明比較分析表",
+      "publisher": "高雄市政府主計處",
+      "publishedDate": "2019-04-11",
+      "updatedDate": "2026-12-01",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/101178",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/21565917-0c6c-4f36-9667-23111101e116",
+      "description": "高雄市總預算歲入歲出性質及餘絀簡明比較分析表，單位：新臺幣千元"
+    },
+    {
       "datasetId": "101171",
       "title": "高雄市總預算歲出機關別預算總表",
       "publisher": "高雄市政府主計處",
@@ -757,17 +768,6 @@
       "datasetUrl": "https://data.gov.tw/dataset/101171",
       "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/f2d04bf7-1682-460b-ba89-02f6fb52a5d5",
       "description": "高雄市總預算歲出機關別預算總表，單位：新臺幣千元，%"
-    },
-    {
-      "datasetId": "101178",
-      "title": "高雄市總預算歲入歲出性質及餘絀簡明比較分析表",
-      "publisher": "高雄市政府主計處",
-      "publishedDate": "2019-04-11",
-      "updatedDate": "2026-08-25",
-      "format": "JSON",
-      "datasetUrl": "https://data.gov.tw/dataset/101178",
-      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/c6db8c0c-1ae7-41cc-bcea-18c8a3a33f9c",
-      "description": "高雄市總預算歲入歲出性質及餘絀簡明比較分析表，單位：新臺幣千元"
     },
     {
       "datasetId": "101176",
@@ -792,17 +792,6 @@
       "description": "高雄市總預算歲出政事別預算總表，單位：新臺幣千元"
     },
     {
-      "datasetId": "101174",
-      "title": "高雄市總預算歲出機關別預算比較總表",
-      "publisher": "高雄市政府主計處",
-      "publishedDate": "2019-04-11",
-      "updatedDate": "2026-06-03",
-      "format": "JSON",
-      "datasetUrl": "https://data.gov.tw/dataset/101174",
-      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/6712fdb8-c0ff-4f0c-901f-03023c17e15d",
-      "description": "高雄市總預算歲出機關別預算比較總表，單位：新臺幣千元"
-    },
-    {
       "datasetId": "101177",
       "title": "高雄市總預算歲入歲出簡明比較分析表",
       "publisher": "高雄市政府主計處",
@@ -814,15 +803,15 @@
       "description": "高雄市總預算歲入歲出簡明比較分析表，單位：新臺幣千元"
     },
     {
-      "datasetId": "78312",
-      "title": "高雄市政府重要施政計畫實施性別影響評估案件一覽表",
-      "publisher": "高雄市政府研究發展考核委員會",
-      "publishedDate": "2018-03-23",
-      "updatedDate": "2025-06-30",
+      "datasetId": "101174",
+      "title": "高雄市總預算歲出機關別預算比較總表",
+      "publisher": "高雄市政府主計處",
+      "publishedDate": "2019-04-11",
+      "updatedDate": "2026-06-03",
       "format": "JSON",
-      "datasetUrl": "https://data.gov.tw/dataset/78312",
-      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/a6d75611-7e95-495b-99ee-1edd8e44cd70",
-      "description": "提供高雄市政府重要施政計畫實施性別影響評估案件一覽表"
+      "datasetUrl": "https://data.gov.tw/dataset/101174",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/6712fdb8-c0ff-4f0c-901f-03023c17e15d",
+      "description": "高雄市總預算歲出機關別預算比較總表，單位：新臺幣千元"
     },
     {
       "datasetId": "47082",
@@ -834,6 +823,17 @@
       "datasetUrl": "https://data.gov.tw/dataset/47082",
       "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/b3e8bb28-a06c-4488-8930-913e8337b4f4",
       "description": "提供高雄市政府所屬各機關106年度施政計畫列管案件總表"
+    },
+    {
+      "datasetId": "78312",
+      "title": "高雄市政府重要施政計畫實施性別影響評估案件一覽表",
+      "publisher": "高雄市政府研究發展考核委員會",
+      "publishedDate": "2018-03-23",
+      "updatedDate": "2025-06-30",
+      "format": "JSON",
+      "datasetUrl": "https://data.gov.tw/dataset/78312",
+      "downloadUrl": "https://openapi.kcg.gov.tw/Api/Service/Get/a6d75611-7e95-495b-99ee-1edd8e44cd70",
+      "description": "提供高雄市政府重要施政計畫實施性別影響評估案件一覽表"
     },
     {
       "datasetId": "138049",
@@ -880,5 +880,5 @@
       "tier": "third_party"
     }
   ],
-  "updatedAt": "2026-11-30T11:22:16Z"
+  "updatedAt": "2026-12-07T11:15:49Z"
 }

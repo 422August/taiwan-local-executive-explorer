@@ -13,8 +13,8 @@
   "termEnd": "2030-12-25",
   "termNote": null,
   "latestElectionYear": 2026,
-  "latestVotes": 781312,
-  "latestVotePercent": 53.72,
+  "latestVotes": 781665,
+  "latestVotePercent": 53.74,
   "latestTurnoutPercent": 72.14,
   "electionYears": [
     2026,
@@ -73,8 +73,8 @@
       "office": "臺北市市長",
       "constituency": "臺北市",
       "isElected": true,
-      "votes": 781312,
-      "votePercent": 53.72,
+      "votes": 781665,
+      "votePercent": 53.74,
       "turnoutPercent": 72.14,
       "validVotes": 1454408,
       "invalidVotes": 11090,
@@ -83,20 +83,20 @@
       "candidates": [
         {
           "candNo": 5,
-          "candId": 209933,
+          "candId": 229428,
           "name": "蔣萬安",
           "partyName": "中國國民黨",
           "partyCode": 1,
           "partyColor": "#6B6BE4",
-          "votes": 781312,
-          "votePercent": 53.72,
+          "votes": 781665,
+          "votePercent": 53.74,
           "isElected": true,
           "birthYear": "1978",
           "education": "博士"
         },
         {
           "candNo": 3,
-          "candId": 209931,
+          "candId": 229426,
           "name": "沈伯洋",
           "partyName": "民主進步黨",
           "partyCode": 16,
@@ -109,7 +109,7 @@
         },
         {
           "candNo": 6,
-          "candId": 209934,
+          "candId": 229429,
           "name": "唐新民",
           "partyName": "三勢團結促進聯盟",
           "partyCode": 203,
@@ -122,7 +122,7 @@
         },
         {
           "candNo": 1,
-          "candId": 209929,
+          "candId": 229424,
           "name": "郭璽",
           "partyName": "台灣麻將最大黨",
           "partyCode": 379,
@@ -135,20 +135,20 @@
         },
         {
           "candNo": 4,
-          "candId": 209932,
+          "candId": 229427,
           "name": "蕭文乾",
           "partyName": "臺灣SoR無法黨",
           "partyCode": 366,
           "partyColor": "#6B7280",
-          "votes": 2017,
-          "votePercent": 0.14,
+          "votes": 1664,
+          "votePercent": 0.11,
           "isElected": false,
           "birthYear": "1974",
           "education": "碩士"
         },
         {
           "candNo": 2,
-          "candId": 209930,
+          "candId": 229425,
           "name": "林志成",
           "partyName": "無黨籍及未經政黨推薦",
           "partyCode": 999,
@@ -193,32 +193,32 @@
               "tier": "official"
             },
             {
-              "datasetId": "133060",
-              "title": "臺北市市民醫療補助",
+              "datasetId": "130969",
+              "title": "臺北市生育健康篩檢補助及健康服務概況",
               "publisher": "臺北市政府主計處",
-              "publishedDate": "2020-11-14",
+              "publishedDate": "2020-10-13",
               "updatedDate": "2026-10-13",
               "format": "CSV",
-              "datasetUrl": "https://data.gov.tw/dataset/133060",
-              "downloadUrl": "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=5700&kind=21&type=0&funid=a05027601&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1",
-              "description": "臺北市市民醫療補助時間數列統計資料",
-              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：補助、醫療）",
+              "datasetUrl": "https://data.gov.tw/dataset/130969",
+              "downloadUrl": "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=10400&kind=21&type=0&funid=a05041801&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1",
+              "description": "臺北市生育健康篩檢補助及健康服務概況時間數列統計資料",
+              "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：生育、補助）",
               "matchedKeywords": [
-                "補助",
-                "醫療"
+                "生育",
+                "補助"
               ],
               "tier": "official"
             },
             {
-              "datasetId": "121368",
-              "title": "社會福利統計_臺北市弱勢兒童及少年醫療補助",
-              "publisher": "臺北市政府社會局",
-              "publishedDate": "2020-05-04",
+              "datasetId": "132450",
+              "title": "臺北市身心障礙者醫療輔具及醫療費用補助申請方式",
+              "publisher": "臺北市政府衛生局",
+              "publishedDate": "2020-11-05",
               "updatedDate": "2026-10-13",
               "format": "CSV",
-              "datasetUrl": "https://data.gov.tw/dataset/121368",
-              "downloadUrl": "https://data.taipei/api/dataset/3fd97cfd-7410-4d32-a870-38ec50e0a2f0/resource/85094d5b-2d37-4084-a73b-6766e7a3f8b0/download",
-              "description": "社會福利統計_臺北市弱勢兒童及少年醫療補助資料呈現於【社會局局網> 兒童與少年服務 > 統計資料】",
+              "datasetUrl": "https://data.gov.tw/dataset/132450",
+              "downloadUrl": "https://data.taipei/api/dataset/92d6b7b1-6df1-4644-b17b-f4d371d13d31/resource/6cf0b3a3-1d2d-4ff5-9a38-997dfa0cc1e2/download",
+              "description": "臺北市身心障礙者醫療輔具及醫療費用補助申請方式。",
               "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：補助、醫療）",
               "matchedKeywords": [
                 "補助",
@@ -387,6 +387,22 @@
           "tier": "official_bulletin",
           "governanceLinks": [
             {
+              "datasetId": "155949",
+              "title": "臺北市交通事件裁決所本年度交通違規入案件數統計表",
+              "publisher": "臺北市交通事件裁決所",
+              "publishedDate": "2022-06-27",
+              "updatedDate": "2026-12-03",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/155949",
+              "downloadUrl": "https://data.taipei/api/dataset/600001c4-f4f8-49e7-85a3-d3a73a3ba9ef/resource/71d63d39-50e2-4ee9-a52a-74edb2dcfe84/download",
+              "description": "入案件數統計表(依月份分列)",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通）",
+              "matchedKeywords": [
+                "交通"
+              ],
+              "tier": "official"
+            },
+            {
               "datasetId": "156673",
               "title": "臺北市交通事件裁決所駕牌照吊扣銷件數統計表",
               "publisher": "臺北市交通事件裁決所",
@@ -396,22 +412,6 @@
               "datasetUrl": "https://data.gov.tw/dataset/156673",
               "downloadUrl": "https://data.taipei/api/dataset/ee582f24-d3c1-422e-badd-d948cf6bf9a1/resource/5e209562-544d-4b66-8bc2-c8b99be5a1e2/download",
               "description": "駕牌照吊扣銷件數統計表（依駕牌照吊扣銷分列）",
-              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通）",
-              "matchedKeywords": [
-                "交通"
-              ],
-              "tier": "official"
-            },
-            {
-              "datasetId": "155949",
-              "title": "臺北市交通事件裁決所本年度交通違規入案件數統計表",
-              "publisher": "臺北市交通事件裁決所",
-              "publishedDate": "2022-06-27",
-              "updatedDate": "2026-11-03",
-              "format": "CSV",
-              "datasetUrl": "https://data.gov.tw/dataset/155949",
-              "downloadUrl": "https://data.taipei/api/dataset/600001c4-f4f8-49e7-85a3-d3a73a3ba9ef/resource/71d63d39-50e2-4ee9-a52a-74edb2dcfe84/download",
-              "description": "入案件數統計表(依月份分列)",
               "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通）",
               "matchedKeywords": [
                 "交通"
@@ -451,11 +451,27 @@
               "title": "臺北市批發市場質譜化學快檢不合格統計資料",
               "publisher": "臺北市市場處",
               "publishedDate": "2020-10-05",
-              "updatedDate": "2026-10-27",
+              "updatedDate": "2026-11-30",
               "format": "CSV",
               "datasetUrl": "https://data.gov.tw/dataset/130552",
               "downloadUrl": "https://data.taipei/api/dataset/ad63197e-217c-472b-a63f-94b0d29d0e7a/resource/617777b1-5082-4efb-b372-1a57951bd6aa/download",
               "description": "臺北市批發市場質譜化學快檢不合格資料統計",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：市場）",
+              "matchedKeywords": [
+                "市場"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "145841",
+              "title": "臺北市公有零售市場行情",
+              "publisher": "臺北市市場處",
+              "publishedDate": "2019-08-23",
+              "updatedDate": "2026-11-30",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/145841",
+              "downloadUrl": "https://data.taipei/api/dataset/54d9d492-1e2e-40d1-ae7b-fbce6f271bf1/resource/ec91d16e-a9f5-4d60-82fe-935c92d10b9c/download",
+              "description": "公有零售市場臺北市行情",
               "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：市場）",
               "matchedKeywords": [
                 "市場"
@@ -475,22 +491,6 @@
               "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：市場）",
               "matchedKeywords": [
                 "市場"
-              ],
-              "tier": "official"
-            },
-            {
-              "datasetId": "121537",
-              "title": "臺北市青年創業融資貸款",
-              "publisher": "臺北市政府青年局",
-              "publishedDate": "2015-08-20",
-              "updatedDate": "2026-11-20",
-              "format": "CSV",
-              "datasetUrl": "https://data.gov.tw/dataset/121537",
-              "downloadUrl": "https://data.taipei/api/dataset/8d7527ee-1998-4101-9f96-6fe60137c266/resource/6e66d5ea-250e-4078-ac99-6247973a0ddd/download",
-              "description": "臺北市青年創業融資貸款。",
-              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：創業）",
-              "matchedKeywords": [
-                "創業"
               ],
               "tier": "official"
             }
@@ -539,15 +539,15 @@
               "tier": "official"
             },
             {
-              "datasetId": "145603",
-              "title": "「臺北防災  立即go」防災手冊",
-              "publisher": "臺北市政府消防局",
-              "publishedDate": "2020-12-14",
+              "datasetId": "145823",
+              "title": "臺北市防災公園",
+              "publisher": "臺北市政府工務局公園路燈工程管理處",
+              "publishedDate": "2016-11-03",
               "updatedDate": "2026-10-13",
-              "format": "CSV",
-              "datasetUrl": "https://data.gov.tw/dataset/145603",
-              "downloadUrl": "https://data.taipei/api/dataset/fc5c9391-873e-4a34-9ba9-7350cabd1442/resource/be663c1f-fc3b-4b52-9941-ee57c8e4da66/download",
-              "description": "有鑑於日本東京發行的「東京防災」手冊，本局意識到要提升民眾對災害風險的認知，首先必需改善與民眾溝通的方式，故本局致力改進生硬無趣的宣導文宣，以消除溝通上的障礙為目標，採取最有效率的溝通方式，進而達成宣導效益。\n全國首創文青風「臺北防災 立即go」漫畫防災手冊，首度與畫家郭正宏先生合作，用一般民眾視角切入，實際到消防分隊模擬各種防災避災動作，以手繪漫畫圖像，視覺化傳達防災資訊，並搭配淺顯易懂的文字，讓民眾能以準確的方式學習防災知能，讓生硬的防救災知識，轉化為輕鬆易學的防災技能。",
+              "format": "JSON",
+              "datasetUrl": "https://data.gov.tw/dataset/145823",
+              "downloadUrl": "https://parks.gov.taipei/parks/json/",
+              "description": "臺北市公園裡各項設施說明。",
               "matchMethod": "領域與關鍵字自動比對（領域：治安；比對關鍵字：防災）",
               "matchedKeywords": [
                 "防災"
@@ -582,11 +582,11 @@
               "title": "臺北捷運興建中路網各線工程進度累計百分比",
               "publisher": "臺北市政府捷運工程局",
               "publishedDate": "2020-09-14",
-              "updatedDate": "2026-11-24",
+              "updatedDate": "2026-11-30",
               "format": "CSV",
               "datasetUrl": "https://data.gov.tw/dataset/130096",
               "downloadUrl": "https://data.taipei/api/dataset/cf845b34-7c78-48dc-a5e8-456c33ae82be/resource/3535f460-c939-42b0-8a9d-1e732114a3a5/download",
-              "description": "本局截至2026年10月底計算興建中捷運路網各線工程進度並依預定進度執行完成各月執行項目",
+              "description": "本局截至2026年11月底計算興建中捷運路網各線工程進度並依預定進度執行完成各月執行項目",
               "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：捷運）",
               "matchedKeywords": [
                 "捷運"
@@ -825,6 +825,22 @@
           "tier": "official_bulletin",
           "governanceLinks": [
             {
+              "datasetId": "155949",
+              "title": "臺北市交通事件裁決所本年度交通違規入案件數統計表",
+              "publisher": "臺北市交通事件裁決所",
+              "publishedDate": "2022-06-27",
+              "updatedDate": "2026-12-03",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/155949",
+              "downloadUrl": "https://data.taipei/api/dataset/600001c4-f4f8-49e7-85a3-d3a73a3ba9ef/resource/71d63d39-50e2-4ee9-a52a-74edb2dcfe84/download",
+              "description": "入案件數統計表(依月份分列)",
+              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通）",
+              "matchedKeywords": [
+                "交通"
+              ],
+              "tier": "official"
+            },
+            {
               "datasetId": "156673",
               "title": "臺北市交通事件裁決所駕牌照吊扣銷件數統計表",
               "publisher": "臺北市交通事件裁決所",
@@ -834,22 +850,6 @@
               "datasetUrl": "https://data.gov.tw/dataset/156673",
               "downloadUrl": "https://data.taipei/api/dataset/ee582f24-d3c1-422e-badd-d948cf6bf9a1/resource/5e209562-544d-4b66-8bc2-c8b99be5a1e2/download",
               "description": "駕牌照吊扣銷件數統計表（依駕牌照吊扣銷分列）",
-              "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通）",
-              "matchedKeywords": [
-                "交通"
-              ],
-              "tier": "official"
-            },
-            {
-              "datasetId": "155949",
-              "title": "臺北市交通事件裁決所本年度交通違規入案件數統計表",
-              "publisher": "臺北市交通事件裁決所",
-              "publishedDate": "2022-06-27",
-              "updatedDate": "2026-11-03",
-              "format": "CSV",
-              "datasetUrl": "https://data.gov.tw/dataset/155949",
-              "downloadUrl": "https://data.taipei/api/dataset/600001c4-f4f8-49e7-85a3-d3a73a3ba9ef/resource/71d63d39-50e2-4ee9-a52a-74edb2dcfe84/download",
-              "description": "入案件數統計表(依月份分列)",
               "matchMethod": "領域與關鍵字自動比對（領域：交通；比對關鍵字：交通）",
               "matchedKeywords": [
                 "交通"
@@ -889,11 +889,27 @@
               "title": "臺北市批發市場質譜化學快檢不合格統計資料",
               "publisher": "臺北市市場處",
               "publishedDate": "2020-10-05",
-              "updatedDate": "2026-10-27",
+              "updatedDate": "2026-11-30",
               "format": "CSV",
               "datasetUrl": "https://data.gov.tw/dataset/130552",
               "downloadUrl": "https://data.taipei/api/dataset/ad63197e-217c-472b-a63f-94b0d29d0e7a/resource/617777b1-5082-4efb-b372-1a57951bd6aa/download",
               "description": "臺北市批發市場質譜化學快檢不合格資料統計",
+              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：市場）",
+              "matchedKeywords": [
+                "市場"
+              ],
+              "tier": "official"
+            },
+            {
+              "datasetId": "145841",
+              "title": "臺北市公有零售市場行情",
+              "publisher": "臺北市市場處",
+              "publishedDate": "2019-08-23",
+              "updatedDate": "2026-11-30",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/145841",
+              "downloadUrl": "https://data.taipei/api/dataset/54d9d492-1e2e-40d1-ae7b-fbce6f271bf1/resource/ec91d16e-a9f5-4d60-82fe-935c92d10b9c/download",
+              "description": "公有零售市場臺北市行情",
               "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：市場）",
               "matchedKeywords": [
                 "市場"
@@ -913,22 +929,6 @@
               "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：市場）",
               "matchedKeywords": [
                 "市場"
-              ],
-              "tier": "official"
-            },
-            {
-              "datasetId": "121537",
-              "title": "臺北市青年創業融資貸款",
-              "publisher": "臺北市政府青年局",
-              "publishedDate": "2015-08-20",
-              "updatedDate": "2026-11-20",
-              "format": "CSV",
-              "datasetUrl": "https://data.gov.tw/dataset/121537",
-              "downloadUrl": "https://data.taipei/api/dataset/8d7527ee-1998-4101-9f96-6fe60137c266/resource/6e66d5ea-250e-4078-ac99-6247973a0ddd/download",
-              "description": "臺北市青年創業融資貸款。",
-              "matchMethod": "領域與關鍵字自動比對（領域：經濟與產業；比對關鍵字：創業）",
-              "matchedKeywords": [
-                "創業"
               ],
               "tier": "official"
             }
@@ -1041,7 +1041,7 @@
               "title": "臺北市觀光遊憩按月別",
               "publisher": "臺北市政府主計處",
               "publishedDate": "2021-09-17",
-              "updatedDate": "2026-10-30",
+              "updatedDate": "2026-11-30",
               "format": "CSV",
               "datasetUrl": "https://data.gov.tw/dataset/145783",
               "downloadUrl": "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=8701&kind=21&type=0&funid=a04001201&cycle=1&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1",
@@ -1205,6 +1205,22 @@
               "tier": "official"
             },
             {
+              "datasetId": "131247",
+              "title": "臺北市藝文推廣處各場館開放時間",
+              "publisher": "臺北市藝文推廣處",
+              "publishedDate": "2020-10-14",
+              "updatedDate": "2026-11-30",
+              "format": "CSV",
+              "datasetUrl": "https://data.gov.tw/dataset/131247",
+              "downloadUrl": "https://data.taipei/api/dataset/51c0b43e-8c03-4085-8a9e-ae3301125780/resource/0d539502-1268-49dc-aa6c-4802f881ea7f/download",
+              "description": "臺北市藝文推廣處轄下各場館(藝文大樓、城市舞台、親子劇場、文山劇場、大稻埕戲苑)開放時間",
+              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：藝文）",
+              "matchedKeywords": [
+                "藝文"
+              ],
+              "tier": "official"
+            },
+            {
               "datasetId": "130824",
               "title": "臺北市文化局文化藝術財團法人一覽表",
               "publisher": "臺北市政府文化局",
@@ -1217,22 +1233,6 @@
               "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：藝術）",
               "matchedKeywords": [
                 "藝術"
-              ],
-              "tier": "official"
-            },
-            {
-              "datasetId": "121272",
-              "title": "臺北市藝文館所",
-              "publisher": "臺北市政府文化局",
-              "publishedDate": "2012-01-04",
-              "updatedDate": "2026-10-13",
-              "format": "CSV",
-              "datasetUrl": "https://data.gov.tw/dataset/121272",
-              "downloadUrl": "https://data.taipei/api/dataset/f058688f-1fd0-40d4-85e6-18267484cd18/resource/e290a9e2-1c97-4bfc-b720-b640153a3c1d/download",
-              "description": "文化局藝文館所基本資料",
-              "matchMethod": "領域與關鍵字自動比對（領域：文化；比對關鍵字：藝文）",
-              "matchedKeywords": [
-                "藝文"
               ],
               "tier": "official"
             }
@@ -1277,15 +1277,15 @@
               "tier": "official"
             },
             {
-              "datasetId": "121490",
-              "title": "臺北市低收入戶暨中低收入戶生育補助申請",
-              "publisher": "臺北市政府社會局",
-              "publishedDate": "2020-05-04",
+              "datasetId": "130969",
+              "title": "臺北市生育健康篩檢補助及健康服務概況",
+              "publisher": "臺北市政府主計處",
+              "publishedDate": "2020-10-13",
               "updatedDate": "2026-10-13",
               "format": "CSV",
-              "datasetUrl": "https://data.gov.tw/dataset/121490",
-              "downloadUrl": "https://data.taipei/api/dataset/40391121-1f09-4aff-8978-8a38aa65bf86/resource/67c2951e-4187-4e1e-8dce-174b11f6caf5/download",
-              "description": "低收入戶暨中低收入戶生育補助申請資料呈現於【社會局局網> 社會救助 > 健保及醫療補助】",
+              "datasetUrl": "https://data.gov.tw/dataset/130969",
+              "downloadUrl": "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=10400&kind=21&type=0&funid=a05041801&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1",
+              "description": "臺北市生育健康篩檢補助及健康服務概況時間數列統計資料",
               "matchMethod": "領域與關鍵字自動比對（領域：社會福利；比對關鍵字：生育、補助）",
               "matchedKeywords": [
                 "生育",
@@ -1773,6 +1773,94 @@
   ],
   "officialDocuments": [
     {
+      "datasetId": "132909",
+      "title": "臺北市總預算歲出政事別預算比較總表（經常門）",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-12-01",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132909",
+      "downloadUrl": "https://data.taipei/api/dataset/c9ab1063-20d7-418b-9b4b-3aa5a60e0395/resource/b2e5fc4c-f8bd-4ef0-9e82-c94b3ad06ce0/download",
+      "description": "總預算歲出政事別預算比較總表（經常門）"
+    },
+    {
+      "datasetId": "132906",
+      "title": "臺北市總預算歲出機關別預算比較總表（經常門）",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-12-01",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132906",
+      "downloadUrl": "https://data.taipei/api/dataset/4f7c9a76-ce18-4e44-a797-99cbcd408c12/resource/abc22f05-4eeb-4f4f-959b-9d40e7d02b4d/download",
+      "description": "總預算歲出機關別預算比較總表（經常門）"
+    },
+    {
+      "datasetId": "132908",
+      "title": "臺北市總預算歲出政事別預算比較總表（資本門）",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-12-01",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132908",
+      "downloadUrl": "https://data.taipei/api/dataset/2d93e360-ebd8-4974-97ae-d5c277276734/resource/e85ae726-3d8e-41d2-b116-6a8728ec134d/download",
+      "description": "總預算歲出政事別預算比較總表（資本門）"
+    },
+    {
+      "datasetId": "132913",
+      "title": "臺北市總預算歲出政事別預算總表",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-12-01",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132913",
+      "downloadUrl": "https://data.taipei/api/dataset/43560c2f-c9d9-4c41-8489-aa31d236ce8a/resource/905845c5-6ca2-40d4-9299-52fa61d0f0c7/download",
+      "description": "總預算歲出政事別預算總表"
+    },
+    {
+      "datasetId": "132907",
+      "title": "臺北市總預算歲出機關別預算總表",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-12-01",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132907",
+      "downloadUrl": "https://data.taipei/api/dataset/5d3c107e-4c8e-469c-a094-e4ebb9b0945a/resource/7c57c08a-e949-471f-833b-3e28a78bd238/download",
+      "description": "總預算歲出機關別預算總表"
+    },
+    {
+      "datasetId": "132919",
+      "title": "臺北市總預算歲入歲出性質及餘絀簡明比較分析表",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-12-01",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132919",
+      "downloadUrl": "https://data.taipei/api/dataset/adf85bb3-3a20-4a13-afaa-5b37f3b2a5bc/resource/c7fde04e-7a8c-4e52-a22b-dd314abbeba3/download",
+      "description": "總預算歲入歲出性質及餘絀簡明比較分析表（單位：新臺幣千元）"
+    },
+    {
+      "datasetId": "132920",
+      "title": "臺北市總預算歲入歲出簡明比較分析表",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-12-01",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132920",
+      "downloadUrl": "https://data.taipei/api/dataset/69d3f67e-9628-4090-a723-3fadcdf40c32/resource/e9bf7595-46b9-4395-97ec-14b57965a538/download",
+      "description": "總預算歲入歲出簡明比較分析表（單位：新臺幣千元）"
+    },
+    {
+      "datasetId": "132905",
+      "title": "臺北市總預算歲出機關別預算比較總表（資本門）",
+      "publisher": "臺北市政府主計處",
+      "publishedDate": "2020-11-13",
+      "updatedDate": "2026-12-01",
+      "format": "XML",
+      "datasetUrl": "https://data.gov.tw/dataset/132905",
+      "downloadUrl": "https://data.taipei/api/dataset/220ff3ca-b4ad-49a9-b065-c7db91eee990/resource/2fc3c5a6-ab34-4cbc-b813-ec1eac68a3a7/download",
+      "description": "總預算歲出機關別預算比較總表（資本門）"
+    },
+    {
       "datasetId": "134816",
       "title": "臺北市政府年度施政計畫",
       "publisher": "臺北市政府研究發展考核委員會",
@@ -1793,94 +1881,6 @@
       "datasetUrl": "https://data.gov.tw/dataset/146743",
       "downloadUrl": "https://data.taipei/api/dataset/3b2a2bc4-b88e-4f83-b0aa-ff3a420c193f/resource/361e2fec-3280-4ece-9693-f03e1237b73c/download",
       "description": "警察局施政計畫"
-    },
-    {
-      "datasetId": "132908",
-      "title": "臺北市總預算歲出政事別預算比較總表（資本門）",
-      "publisher": "臺北市政府主計處",
-      "publishedDate": "2020-11-13",
-      "updatedDate": "2026-10-13",
-      "format": "XML",
-      "datasetUrl": "https://data.gov.tw/dataset/132908",
-      "downloadUrl": "https://data.taipei/api/dataset/2d93e360-ebd8-4974-97ae-d5c277276734/resource/e85ae726-3d8e-41d2-b116-6a8728ec134d/download",
-      "description": "總預算歲出政事別預算比較總表（資本門）"
-    },
-    {
-      "datasetId": "121470",
-      "title": "社會福利統計_臺北市政府社會局施政計畫",
-      "publisher": "臺北市政府社會局",
-      "publishedDate": "2020-05-04",
-      "updatedDate": "2026-10-13",
-      "format": "CSV",
-      "datasetUrl": "https://data.gov.tw/dataset/121470",
-      "downloadUrl": "https://data.taipei/api/dataset/19adc309-3655-4d87-af96-b18093a27891/resource/7b3459e8-41ef-4e16-95fa-75349b19ae9d/download",
-      "description": "社會福利統計_施政計畫資料呈現於【社會局局網> 定期報告 > 施政計畫】"
-    },
-    {
-      "datasetId": "132906",
-      "title": "臺北市總預算歲出機關別預算比較總表（經常門）",
-      "publisher": "臺北市政府主計處",
-      "publishedDate": "2020-11-13",
-      "updatedDate": "2026-10-13",
-      "format": "XML",
-      "datasetUrl": "https://data.gov.tw/dataset/132906",
-      "downloadUrl": "https://data.taipei/api/dataset/4f7c9a76-ce18-4e44-a797-99cbcd408c12/resource/abc22f05-4eeb-4f4f-959b-9d40e7d02b4d/download",
-      "description": "總預算歲出機關別預算比較總表（經常門）"
-    },
-    {
-      "datasetId": "132909",
-      "title": "臺北市總預算歲出政事別預算比較總表（經常門）",
-      "publisher": "臺北市政府主計處",
-      "publishedDate": "2020-11-13",
-      "updatedDate": "2026-10-13",
-      "format": "XML",
-      "datasetUrl": "https://data.gov.tw/dataset/132909",
-      "downloadUrl": "https://data.taipei/api/dataset/c9ab1063-20d7-418b-9b4b-3aa5a60e0395/resource/b2e5fc4c-f8bd-4ef0-9e82-c94b3ad06ce0/download",
-      "description": "總預算歲出政事別預算比較總表（經常門）"
-    },
-    {
-      "datasetId": "132913",
-      "title": "臺北市總預算歲出政事別預算總表",
-      "publisher": "臺北市政府主計處",
-      "publishedDate": "2020-11-13",
-      "updatedDate": "2026-10-13",
-      "format": "XML",
-      "datasetUrl": "https://data.gov.tw/dataset/132913",
-      "downloadUrl": "https://data.taipei/api/dataset/43560c2f-c9d9-4c41-8489-aa31d236ce8a/resource/905845c5-6ca2-40d4-9299-52fa61d0f0c7/download",
-      "description": "總預算歲出政事別預算總表"
-    },
-    {
-      "datasetId": "132920",
-      "title": "臺北市總預算歲入歲出簡明比較分析表",
-      "publisher": "臺北市政府主計處",
-      "publishedDate": "2020-11-13",
-      "updatedDate": "2026-10-13",
-      "format": "XML",
-      "datasetUrl": "https://data.gov.tw/dataset/132920",
-      "downloadUrl": "https://data.taipei/api/dataset/69d3f67e-9628-4090-a723-3fadcdf40c32/resource/e9bf7595-46b9-4395-97ec-14b57965a538/download",
-      "description": "總預算歲入歲出簡明比較分析表（單位：新臺幣千元）"
-    },
-    {
-      "datasetId": "132919",
-      "title": "臺北市總預算歲入歲出性質及餘絀簡明比較分析表",
-      "publisher": "臺北市政府主計處",
-      "publishedDate": "2020-11-13",
-      "updatedDate": "2026-10-13",
-      "format": "XML",
-      "datasetUrl": "https://data.gov.tw/dataset/132919",
-      "downloadUrl": "https://data.taipei/api/dataset/adf85bb3-3a20-4a13-afaa-5b37f3b2a5bc/resource/c7fde04e-7a8c-4e52-a22b-dd314abbeba3/download",
-      "description": "總預算歲入歲出性質及餘絀簡明比較分析表（單位：新臺幣千元）"
-    },
-    {
-      "datasetId": "132907",
-      "title": "臺北市總預算歲出機關別預算總表",
-      "publisher": "臺北市政府主計處",
-      "publishedDate": "2020-11-13",
-      "updatedDate": "2026-10-13",
-      "format": "XML",
-      "datasetUrl": "https://data.gov.tw/dataset/132907",
-      "downloadUrl": "https://data.taipei/api/dataset/5d3c107e-4c8e-469c-a094-e4ebb9b0945a/resource/7c57c08a-e949-471f-833b-3e28a78bd238/download",
-      "description": "總預算歲出機關別預算總表"
     }
   ],
   "sources": [
@@ -1905,5 +1905,5 @@
       "tier": "third_party"
     }
   ],
-  "updatedAt": "2026-11-30T11:22:16Z"
+  "updatedAt": "2026-12-07T11:15:49Z"
 }
